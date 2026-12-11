@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bir Çıkış Yolu Var — Doğru bilgi, doğru destek, yeni bir başlangıç</title>
+<meta name="description" content="Türkiye'de sosyal destek, burs, haklar ve kurumlara ulaşmayı kolaylaştıran bağımsız bilgilendirme ve yönlendirme platformu. Resmî kurum değildir; kaynaklar ve son kontrol tarihleri gösterilir.">
+<meta name="theme-color" content="#18364B">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Bir Çıkış Yolu Var — Yalnız değilsin. Bir yol mutlaka var.">
+<meta property="og:description" content="İhtiyacın olan desteği keşfet, haklarını öğren ve sana yardımcı olabilecek kurumlara ulaş.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2318364B'/%3E%3Cpath d='M14 50c10-2 8-16 18-20s12-10 18-18' fill='none' stroke='%2336A69A' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='12' r='5' fill='%23F2766B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Bir Çıkış Yolu Var","inLanguage":"tr","description":"Sosyal destek, haklar ve kurumlara erişim için bağımsız bilgilendirme ve yönlendirme platformu."}</script>
+<style>
+:root{--navy:#18364B;--petrol:#245B72;--teal:#36A69A;--teal-d:#1d7c72;--cream:#F7F6F0;--white:#fff;--mist:#E9EEF0;--coral:#F2766B;--coral-d:#b8453b;--ink:#10222f;--muted:#4b6270;--bg:#F7F6F0;--card:#fff;--line:#d9e2e6;--shadow:0 10px 30px -12px rgba(24,54,75,.25);--shadow-lg:0 24px 60px -20px rgba(24,54,75,.35);--r:22px;--fs:100%;--ease:cubic-bezier(.2,.8,.2,1)}
+[data-theme=dark]{--bg:#0d1b26;--card:#14293a;--ink:#e8f0f4;--muted:#a9bcc7;--line:#26435a;--mist:#1b3448;--cream:#0d1b26;--white:#14293a;--shadow:0 10px 30px -12px rgba(0,0,0,.6);--teal-d:#5fd0c3;--coral-d:#ff9f95}
+*{box-sizing:border-box}html{font-size:var(--fs);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Manrope,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
+img,svg{max-width:100%}a{color:var(--petrol);text-underline-offset:3px}[data-theme=dark] a{color:#8fd3e8}
+h1,h2,h3,h4{font-weight:800;line-height:1.15;letter-spacing:-.02em;margin:0 0 .5em;color:var(--navy)}[data-theme=dark] h1,[data-theme=dark] h2,[data-theme=dark] h3,[data-theme=dark] h4{color:#fff}
+p{margin:0 0 1em}ul{padding-left:1.2em}
+:is(h1,main):focus{outline:none}:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--navy);color:#fff;padding:.7rem 1rem;border-radius:10px;z-index:200}.skip:focus{left:8px}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:min(1240px,100% - 2.4rem);margin-inline:auto}
+svg.i{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.2em}
+/* header */
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--teal),var(--coral));z-index:120}
+header.top{position:sticky;top:0;z-index:100;background:rgba(247,246,240,.82);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--line)}
+[data-theme=dark] header.top{background:rgba(13,27,38,.85)}
+.nav{display:flex;align-items:center;gap:1rem;min-height:72px}
+.brand{display:flex;align-items:center;gap:.65rem;text-decoration:none;color:var(--navy);font-weight:800;letter-spacing:.04em;font-size:.95rem;line-height:1.1;white-space:nowrap}[data-theme=dark] .brand{color:#fff}
+.brand .logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--navy),var(--petrol));display:grid;place-items:center;box-shadow:var(--shadow)}
+.menu{display:flex;gap:.2rem;margin-left:auto;align-items:center}
+.menu a.l{white-space:nowrap;color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem;padding:.55rem .75rem;border-radius:999px;transition:.25s var(--ease);position:relative}
+.menu a.l:hover{background:var(--mist)}.menu a.l[aria-current=page]{background:var(--navy);color:#fff}
+[data-theme=dark] .menu a.l[aria-current=page]{background:var(--teal);color:#06202a}
+.tools{display:flex;gap:.4rem;align-items:center}
+.ib{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;position:relative;transition:.25s var(--ease)}.ib:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.ib .b{position:absolute;top:-4px;right:-4px;background:var(--coral);color:#1a0b09;font-size:.68rem;font-weight:800;border-radius:99px;min-width:19px;height:19px;display:grid;place-items:center;padding:0 4px}
+.burger{display:none}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:.5rem;font:inherit;font-weight:700;font-size:.95rem;padding:.8rem 1.25rem;border-radius:999px;border:0;cursor:pointer;text-decoration:none;transition:.3s var(--ease);line-height:1.2;justify-content:center}
+.btn.p{background:linear-gradient(135deg,var(--navy),var(--petrol));color:#fff;box-shadow:0 8px 20px -8px rgba(24,54,75,.6)}.btn.p:hover{transform:translateY(-2px);box-shadow:0 14px 28px -10px rgba(24,54,75,.7)}
+.btn.t{background:var(--teal);color:#05202a}.btn.t:hover{transform:translateY(-2px);background:#43b9ac}
+.btn.c{background:var(--coral);color:#2a0d09}.btn.c:hover{transform:translateY(-2px)}
+.btn.o{background:transparent;border:2px solid var(--line);color:var(--ink)}.btn.o:hover{border-color:var(--teal);transform:translateY(-2px)}
+.btn.w{background:#fff;color:var(--navy)}.btn.w:hover{transform:translateY(-2px)}
+.btn.s{padding:.5rem .9rem;font-size:.85rem}.btn[disabled]{opacity:.5;cursor:not-allowed}
+/* hero */
+.hero{position:relative;overflow:hidden;background:#12293a;color:#fff;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 15% 20%,rgba(54,166,154,.55),transparent 60%),radial-gradient(50% 60% at 90% 10%,rgba(36,91,114,.9),transparent 60%),radial-gradient(40% 50% at 70% 100%,rgba(242,118,107,.35),transparent 60%);z-index:-2}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.5;z-index:-1;animation:float 14s ease-in-out infinite}
+.blob.a{width:340px;height:340px;background:#36A69A;left:-80px;top:40px}.blob.b{width:280px;height:280px;background:#F2766B;right:8%;bottom:-100px;opacity:.28;animation-delay:-5s}
+@keyframes float{50%{transform:translate(30px,-30px) scale(1.08)}}
+.hero-in{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding:4.5rem 0 5.5rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:.4rem .9rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.03em}
+.hero h1{color:#fff;font-size:clamp(2.3rem,5.4vw,4.2rem);margin:1rem 0}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#7ee0d3,#ffb4aa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:1.15rem;color:#d3e4ec;max-width:36rem}
+.searchbox{position:relative;margin-top:1.6rem;max-width:640px}
+.searchbox .f{display:flex;align-items:center;background:#fff;border-radius:999px;padding:.35rem .35rem .35rem 1.2rem;box-shadow:var(--shadow-lg);gap:.6rem;color:var(--navy)}
+.searchbox input{flex:1;border:0!important;box-shadow:none!important;outline:0;font:inherit;font-size:1.05rem;padding:.8rem 0;background:transparent;color:#10222f;min-width:0}
+.searchbox:focus-within .f{box-shadow:0 0 0 4px rgba(54,166,154,.5),var(--shadow-lg)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.chip{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;padding:.45rem .85rem;border-radius:999px;font:inherit;font-size:.85rem;cursor:pointer;transition:.25s}.chip:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.sug{position:absolute;left:0;right:0;top:calc(100% + 10px);background:var(--card);color:var(--ink);border-radius:20px;box-shadow:var(--shadow-lg);padding:.6rem;z-index:30;max-height:70vh;overflow:auto;text-align:left}
+.sug h4{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:.6rem .6rem .2rem}
+.sug a{display:flex;gap:.7rem;align-items:center;padding:.6rem .7rem;border-radius:12px;text-decoration:none;color:var(--ink)}.sug a:hover,.sug a:focus{background:var(--mist)}
+.sug small{color:var(--muted)}
+.hero-art{position:relative;aspect-ratio:1/1;max-width:520px;margin-left:auto;width:100%}
+.hero-art svg.art{width:100%;height:100%}
+.fchip{position:absolute;background:rgba(255,255,255,.14);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.3);padding:.55rem .9rem;border-radius:16px;font-weight:700;font-size:.85rem;display:flex;gap:.5rem;align-items:center;animation:bob 6s ease-in-out infinite;color:#fff;text-decoration:none}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.wave{position:absolute;bottom:-1px;left:0;width:100%;height:60px;display:block}
+/* sections */
+section.sec{padding:4.5rem 0}
+.sec-h{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap;margin-bottom:2rem}
+.sec-h .tag{display:inline-block;color:var(--teal-d);font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.5rem}
+.sec-h h2{font-size:clamp(1.7rem,3.4vw,2.6rem);margin:0}.sec-h p{max-width:34rem;color:var(--muted);margin:.5rem 0 0}
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);border:1px solid var(--line);padding:1.5rem;transition:.35s var(--ease)}
+.lift:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--navy);color:#fff;border-radius:28px;overflow:hidden;margin-top:-3.2rem;position:relative;z-index:5;box-shadow:var(--shadow-lg)}
+.stat{padding:1.6rem 1.5rem;border-right:1px solid rgba(255,255,255,.12)}.stat:last-child{border:0}
+.stat b{display:block;font-size:2.4rem;font-weight:800;color:#7ee0d3;line-height:1}.stat span{font-size:.85rem;color:#c3d6df}
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(170px,auto);gap:1rem}
+.bt{position:relative;border-radius:26px;padding:1.4rem;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transition:.4s var(--ease);box-shadow:var(--shadow)}
+.bt:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:var(--shadow-lg)}
+.bt .ic{width:50px;height:50px;border-radius:16px;display:grid;place-items:center;font-size:1.4rem;background:var(--mist);color:var(--petrol)}
+.bt h3{font-size:1.15rem;margin:.9rem 0 .3rem;color:inherit}.bt p{font-size:.9rem;color:var(--muted);margin:0}
+.bt .go{display:inline-flex;gap:.4rem;align-items:center;font-weight:700;font-size:.88rem;margin-top:.8rem;color:var(--teal-d)}
+.bt .ghost{position:absolute;right:-18px;bottom:-22px;font-size:7rem;opacity:.07}
+.bt.big{grid-column:span 2;grid-row:span 2;background:linear-gradient(150deg,var(--navy),var(--petrol));color:#fff;border:0}.bt.big h3{font-size:1.9rem;color:#fff}.bt.big p{color:#cfe2ea;font-size:1rem}.bt.big .ic{background:rgba(255,255,255,.16);color:#fff;width:64px;height:64px;font-size:1.8rem}.bt.big .go{color:#7ee0d3}
+.bt.wide{grid-column:span 2;background:linear-gradient(120deg,#e3f4f1,#fdeceA)}[data-theme=dark] .bt.wide{background:linear-gradient(120deg,#17414a,#3a2a2c)}
+.bt.t2{background:linear-gradient(160deg,#e3f4f1,#fff)}.bt.c2{background:linear-gradient(160deg,#fde9e6,#fff)}[data-theme=dark] .bt.t2,[data-theme=dark] .bt.c2{background:var(--card)}
+/* help cards row */
+.help{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.hc{display:flex;gap:1.2rem;align-items:center;padding:1.6rem;border-radius:26px;text-decoration:none;color:#fff;position:relative;overflow:hidden;min-height:170px;transition:.4s var(--ease)}
+.hc:hover{transform:translateY(-6px) scale(1.01)}
+.hc:nth-child(1){background:linear-gradient(135deg,#245B72,#36A69A)}.hc:nth-child(2){background:linear-gradient(135deg,#18364B,#245B72)}.hc:nth-child(3){background:linear-gradient(135deg,#b8453b,#F2766B);color:#23090a}
+.hc .n{font-size:3.4rem;font-weight:800;opacity:.35;line-height:1}.hc h3{color:inherit;font-size:1.2rem;margin:0 0 .3rem}.hc p{margin:0;font-size:.9rem;opacity:.9}
+/* carousel */
+.rail{display:flex;gap:1.1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.5rem .2rem 1.4rem;scrollbar-width:thin;scrollbar-color:var(--teal) transparent}
+.rail>*{scroll-snap-align:start;flex:0 0 min(330px,82%)}
+.gc{border-radius:26px;padding:1.5rem;min-height:260px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;color:#fff;position:relative;overflow:hidden;transition:.4s var(--ease)}
+.gc:hover{transform:translateY(-6px)}.gc h3{color:#fff;font-size:1.25rem}.gc p{opacity:.9;font-size:.92rem}
+.gc .num{position:absolute;right:14px;top:4px;font-size:6rem;font-weight:800;opacity:.14;line-height:1}
+.g0{background:linear-gradient(150deg,#18364B,#36A69A)}.g1{background:linear-gradient(150deg,#245B72,#18364B)}.g2{background:linear-gradient(150deg,#1d7c72,#245B72)}.g3{background:linear-gradient(150deg,#b8453b,#245B72)}.g4{background:linear-gradient(150deg,#36A69A,#18364B)}.g5{background:linear-gradient(150deg,#5a4a8a,#245B72)}.g6{background:linear-gradient(150deg,#18364B,#b8453b)}
+.railbtns{display:flex;gap:.5rem}
+/* roadmap */
+.road{display:flex;gap:0;overflow-x:auto;padding:1rem 0 2rem;scroll-snap-type:x mandatory}
+.rs{flex:1 0 240px;position:relative;padding:3rem 1.2rem 0 0;scroll-snap-align:start}
+.rs::before{content:"";position:absolute;top:1.1rem;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--teal),var(--petrol));border-radius:4px}
+.rs .dot{position:absolute;top:0;left:0;width:36px;height:36px;border-radius:50%;background:var(--coral);color:#2a0d09;font-weight:800;display:grid;place-items:center;box-shadow:0 0 0 6px var(--bg)}
+.rs h3{font-size:1.1rem}.rs p{color:var(--muted);font-size:.92rem}
+/* trust */
+.trust{background:linear-gradient(135deg,var(--navy),#10283a);color:#fff;border-radius:34px;padding:3rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;position:relative;overflow:hidden}
+.trust h2{color:#fff;font-size:clamp(1.6rem,3vw,2.4rem)}.trust::after{content:"“";position:absolute;right:20px;top:-40px;font-size:16rem;color:rgba(255,255,255,.06);font-weight:800}
+.trust ul{list-style:none;padding:0;margin:0;display:grid;gap:.8rem}.trust li{display:flex;gap:.7rem;background:rgba(255,255,255,.08);padding:.8rem 1rem;border-radius:16px;align-items:flex-start}
+.hot{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem}
+.hot a{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1rem;text-decoration:none;color:var(--ink);display:block;transition:.3s var(--ease)}.hot a:hover{transform:translateY(-4px);border-color:var(--coral)}
+.hot b{font-size:1.5rem;color:var(--coral-d);display:block;line-height:1.1}.hot small{color:var(--muted)}
+/* pages */
+.page-in{animation:pin .55s var(--ease) both}@keyframes pin{from{opacity:0;transform:translateY(14px)}}
+.phead{background:linear-gradient(135deg,var(--navy),var(--petrol));color:#fff;padding:3rem 0 4rem;position:relative;overflow:hidden}
+.phead::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(54,166,154,.5),transparent 65%);right:-100px;top:-160px}
+.phead h1{color:#fff;font-size:clamp(1.9rem,4vw,3rem);margin:.4rem 0}.phead p{color:#cfe2ea;max-width:44rem;margin:0}
+.crumb{font-size:.85rem;color:#b9d2dc;margin-bottom:.8rem}.crumb a{color:#fff}
+.pbody{margin-top:-2.2rem;position:relative;z-index:2;padding-bottom:4rem}
+.reveal{opacity:0;transform:translateY(24px);transition:.8s var(--ease)}.reveal.in{opacity:1;transform:none}
+.split{display:grid;grid-template-columns:300px 1fr;gap:1.4rem;align-items:start}.split>*,.dgrid>*,.wiz>*{min-width:0}.split.c2{grid-template-columns:1fr 1fr}.split.c340{grid-template-columns:1fr 340px}
+.side{position:sticky;top:90px;display:grid;gap:1rem}
+.fg{margin-bottom:1rem}.fg label,.lab{display:block;font-weight:700;font-size:.82rem;margin-bottom:.3rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+select,input[type=text],input[type=date],input[type=search],textarea{width:100%;font:inherit;padding:.7rem .85rem;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+select:focus,input:focus,textarea:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 3px rgba(54,166,154,.3)}
+.fg label.opt,label.opt{text-transform:none;letter-spacing:0;font-size:.92rem;font-weight:600;color:var(--ink);margin:0}.opts{display:grid;gap:.4rem}.opt{display:flex;gap:.6rem;align-items:center;padding:.5rem .7rem;border-radius:12px;cursor:pointer;border:1.5px solid transparent}.opt:hover{background:var(--mist)}.opt input{accent-color:var(--teal);width:18px;height:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(290px,100%),1fr));gap:1.1rem}
+.grid.list{grid-template-columns:1fr}.grid.list .kc{flex-direction:row;align-items:center;flex-wrap:wrap}.grid.list .kc .kb{flex:1 1 320px}
+.kc{display:flex;flex-direction:column;gap:.8rem;position:relative;padding:1.3rem}
+.kc h3{font-size:1.1rem;margin:0}.kc p{font-size:.9rem;color:var(--muted);margin:0}
+.kc .ko{display:flex;gap:.6rem;align-items:center}.kc .av{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--petrol),var(--teal));flex:none}
+.tg{display:inline-flex;font-size:.74rem;font-weight:700;background:var(--mist);color:var(--petrol);padding:.2rem .6rem;border-radius:99px;gap:.3rem;align-items:center}[data-theme=dark] .tg{color:#9fd8e8}
+.tg.c{background:#fde4e0;color:#8a2c23}.tg.g{background:#dcf3ef;color:#14594f}.tg.y{background:#fdf1d3;color:#7a5200}.tg.gr{background:#e6e9eb;color:#4b5760}
+[data-theme=dark] .tg.c{background:#4a2420;color:#ffb4aa}[data-theme=dark] .tg.g{background:#12423d;color:#8fe5d8}[data-theme=dark] .tg.y{background:#463a14;color:#ffe08a}[data-theme=dark] .tg.gr{background:#2a3a46;color:#c3d0d8}
+.row{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}.sp{flex:1}
+.act{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto}
+.fav.on{background:var(--coral);color:#2a0d09;border-color:var(--coral)}
+.note{border-left:5px solid var(--coral);background:#fff5f3;color:#4a1b16;padding:1rem 1.2rem;border-radius:0 16px 16px 0;font-size:.92rem}[data-theme=dark] .note{background:#3a2422;color:#ffd5cf}
+.note.g{border-color:var(--teal);background:#eaf7f5;color:#103d37}[data-theme=dark] .note.g{background:#12332f;color:#bfeee7}
+.empty{text-align:center;padding:3rem 1rem}.empty .big{font-size:3rem}
+/* assistant */
+.wiz{display:grid;grid-template-columns:260px 1fr;gap:1.4rem}
+.steps{display:grid;gap:.4rem;align-content:start}.stp{display:flex;gap:.7rem;align-items:center;padding:.8rem;border-radius:16px;font-weight:600;font-size:.9rem;color:var(--muted);background:transparent;border:0;font-family:inherit;text-align:left;cursor:default}
+.stp b{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--mist);color:var(--petrol);flex:none}
+.stp.on{background:var(--card);color:var(--ink);box-shadow:var(--shadow)}.stp.on b{background:var(--coral);color:#2a0d09}.stp.done b{background:var(--teal);color:#05202a}.stp.done{cursor:pointer}
+.bar{height:8px;background:var(--mist);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--coral));border-radius:99px;transition:width .6s var(--ease)}
+.choices{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.8rem;margin:1.2rem 0}
+.ch{display:flex;gap:.8rem;align-items:center;text-align:left;padding:1rem;border-radius:18px;border:2px solid var(--line);background:var(--card);font:inherit;color:var(--ink);cursor:pointer;transition:.3s var(--ease);font-weight:600}
+.ch:hover{border-color:var(--teal);transform:translateY(-3px)}.ch.sel{border-color:var(--coral);background:#fff5f3;color:#4a1b16}[data-theme=dark] .ch.sel{background:#3a2422;color:#ffd5cf}
+.ch .ic{width:42px;height:42px;border-radius:13px;background:var(--mist);display:grid;place-items:center;color:var(--petrol);flex:none}
+/* detail */
+.dgrid{display:grid;grid-template-columns:1fr 340px;gap:1.4rem;align-items:start}
+.pane{border-radius:20px;padding:1.4rem;margin-bottom:1rem}.pane.ours{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--teal)}.pane.off{background:#f1f6fb;border:1px dashed var(--petrol);border-top:5px solid var(--petrol)}[data-theme=dark] .pane.off{background:#12283a}
+.pane h3{font-size:1rem;display:flex;align-items:center;gap:.5rem}
+.svc{display:flex;gap:.8rem;align-items:center;justify-content:space-between;padding:.8rem 1rem;border:1px solid var(--line);border-radius:14px;margin-bottom:.5rem;background:var(--card);flex-wrap:wrap}
+.kv{display:grid;gap:.8rem}.kv div{padding-bottom:.8rem;border-bottom:1px dashed var(--line)}.kv div:last-child{border:0}.kv small{display:block;color:var(--muted);font-weight:700;text-transform:uppercase;font-size:.7rem;letter-spacing:.08em}
+/* checklist */
+.cl{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}.cl label{display:flex;gap:.7rem;align-items:center;padding:.8rem 1rem;border:1.5px solid var(--line);border-radius:14px;cursor:pointer;background:var(--card);transition:.25s}.cl label:hover{border-color:var(--teal)}
+.cl input{width:20px;height:20px;accent-color:var(--teal)}.cl input:checked+span{text-decoration:line-through;color:var(--muted)}
+.stlist{counter-reset:s;list-style:none;padding:0;display:grid;gap:.7rem}.stlist li{counter-increment:s;display:flex;gap:.9rem;padding:1rem;background:var(--card);border:1px solid var(--line);border-radius:16px}.stlist li::before{content:counter(s);width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
+.tabs{display:flex;flex-direction:column;gap:.4rem}.tabs button{display:flex;gap:.6rem;align-items:center;text-align:left;font:inherit;font-weight:700;padding:.8rem 1rem;border-radius:14px;border:0;background:transparent;color:var(--ink);cursor:pointer;transition:.25s}.tabs button:hover{background:var(--mist)}.tabs button[aria-selected=true]{background:var(--navy);color:#fff}
+/* kanban */
+.kan{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,1fr);gap:1rem;overflow-x:auto;padding-bottom:1rem;scroll-snap-type:x proximity}
+.col{background:var(--mist);border-radius:20px;padding:.8rem;min-height:200px;scroll-snap-align:start}.col h4{display:flex;justify-content:space-between;font-size:.9rem;margin:.2rem .3rem .8rem}
+.ac{background:var(--card);border-radius:16px;padding:1rem;margin-bottom:.7rem;box-shadow:var(--shadow);font-size:.9rem}.ac b{display:block}
+.steps5{display:flex;gap:4px;margin:.6rem 0}.steps5 i{flex:1;height:6px;border-radius:9px;background:var(--line)}.steps5 i.on{background:var(--teal)}
+/* calendar */
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.cal .dn{font-size:.72rem;font-weight:800;text-align:center;color:var(--muted);padding:.4rem 0;text-transform:uppercase}
+.cd{min-height:78px;border-radius:12px;background:var(--card);border:1px solid var(--line);padding:.35rem;font-size:.8rem;position:relative;overflow:hidden}.cd.o{opacity:.4}.cd.td{border:2px solid var(--coral)}.cd.in{background:#e8f6f3}[data-theme=dark] .cd.in{background:#14403c}
+.cd .ev{display:block;font-size:.66rem;font-weight:700;border-radius:6px;padding:1px 5px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:var(--petrol);color:#fff;cursor:pointer;border:0;width:100%;text-align:left;font-family:inherit}.cd .ev.past{background:#9aa8b1}.cd .ev.act{background:var(--teal);color:#05202a}.cd .ev.soon{background:var(--coral);color:#2a0d09}
+.cal.mini .cd{min-height:48px}
+/* compare */
+.cmp{overflow-x:auto}.cmp table{width:100%;border-collapse:separate;border-spacing:0;min-width:640px}.cmp th,.cmp td{padding:1rem;vertical-align:top;border-bottom:1px solid var(--line);text-align:left;font-size:.92rem}.cmp th{background:var(--mist);position:sticky;left:0;width:150px;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.tray{position:fixed;left:50%;transform:translate(-50%,150%);bottom:16px;background:var(--navy);color:#fff;padding:.7rem .8rem .7rem 1.2rem;border-radius:999px;z-index:90;display:flex;gap:.8rem;align-items:center;box-shadow:var(--shadow-lg);transition:.5s var(--ease);max-width:calc(100% - 24px)}.tray.show{transform:translate(-50%,0)}
+/* faq */
+details.q{background:var(--card);border:1px solid var(--line);border-radius:18px;margin-bottom:.7rem;overflow:hidden;transition:.3s}details.q[open]{box-shadow:var(--shadow);border-color:var(--teal)}
+details.q summary{cursor:pointer;list-style:none;padding:1.1rem 1.3rem;font-weight:700;display:flex;justify-content:space-between;gap:1rem;align-items:center}details.q summary::-webkit-details-marker{display:none}details.q summary svg{transition:.3s}details.q[open] summary svg{transform:rotate(180deg)}
+details.q .a{padding:0 1.3rem 1.2rem;color:var(--muted)}
+/* footer */
+footer{background:#0f2433;color:#c3d6df;padding:3.5rem 0 2rem;margin-top:2rem}footer a{color:#fff}footer h4{color:#fff;font-size:.9rem;text-transform:uppercase;letter-spacing:.1em}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}footer li a{text-decoration:none;opacity:.9}footer li a:hover{text-decoration:underline}
+.legal{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem}
+.quote{font-size:clamp(1.2rem,2.4vw,1.7rem);font-weight:700;text-align:center;max-width:46rem;margin:0 auto;color:var(--navy)}[data-theme=dark] .quote{color:#fff}
+/* modal, panel, toast */
+.ov{position:fixed;inset:0;background:rgba(10,24,34,.6);backdrop-filter:blur(4px);z-index:150;display:none;align-items:flex-start;justify-content:center;padding:6vh 1rem}.ov.show{display:flex;animation:pin .3s both}
+.dlg{background:var(--card);border-radius:24px;max-width:640px;width:100%;padding:1.6rem;box-shadow:var(--shadow-lg);max-height:88vh;overflow:auto}
+#a11y{position:fixed;top:0;right:0;height:100%;width:min(360px,100%);background:var(--card);z-index:160;padding:1.5rem;box-shadow:var(--shadow-lg);transform:translateX(105%);transition:.4s var(--ease);overflow:auto}#a11y.show{transform:none}
+.sw{display:flex;justify-content:space-between;align-items:center;padding:.8rem 0;border-bottom:1px solid var(--line);gap:1rem}
+.tgl{width:52px;height:30px;border-radius:99px;background:var(--line);border:0;position:relative;cursor:pointer;flex:none}.tgl::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:.3s;box-shadow:0 2px 5px rgba(0,0,0,.3)}.tgl[aria-pressed=true]{background:var(--teal)}.tgl[aria-pressed=true]::after{left:25px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,200%);background:var(--navy);color:#fff;padding:.8rem 1.3rem;border-radius:14px;z-index:300;transition:.4s var(--ease);box-shadow:var(--shadow-lg);max-width:92%}#toast.show{transform:translate(-50%,0)}
+.totop{position:fixed;right:16px;bottom:16px;z-index:80;opacity:0;pointer-events:none;transition:.3s}.totop.show{opacity:1;pointer-events:auto}
+.sosbar{background:var(--navy);color:#dfeaf0;font-size:.82rem}.sosbar .wrap{display:flex;gap:1rem;align-items:center;justify-content:center;flex-wrap:wrap;padding:.45rem 0}.sosbar a{color:#fff;font-weight:800}
+/* high contrast / text opts */
+html.hc{--bg:#000;--card:#000;--ink:#fff;--muted:#fff;--line:#fff;--mist:#1a1a1a;--navy:#000;--petrol:#00e5ff;--teal-d:#00ffd5;--coral-d:#ffd400}
+html.hc body{background:#000;color:#fff}html.hc a{color:#ffeb3b}html.hc .btn.p,html.hc .btn.t,html.hc .btn.c{background:#ffeb3b;color:#000}html.hc .hero,html.hc .phead,html.hc .trust,html.hc .stats,html.hc footer{background:#000;border:2px solid #fff}html.hc .hero::before,html.hc .blob{display:none}html.hc .bt.big,html.hc .hc,html.hc .gc{background:#000!important;border:2px solid #fff;color:#fff!important}html.hc header.top{background:#000}html.hc .menu a.l[aria-current=page]{background:#ffeb3b;color:#000}
+html.ul a{text-decoration:underline!important}html.nomo *,html.nomo *::before,html.nomo *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html.nomo .reveal{opacity:1;transform:none}
+html.dys body{font-family:Verdana,Tahoma,sans-serif;letter-spacing:.03em;word-spacing:.12em;line-height:1.85}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+/* responsive */
+@media (max-width:1180px){.split.c2,.split.c340{grid-template-columns:1fr}.menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);flex-direction:column;align-items:stretch;padding:1rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);gap:.2rem;max-height:80vh;overflow:auto}.menu.open{display:flex}.menu a.l{padding:.9rem 1rem}.burger{display:grid}.tools{margin-left:auto}.hero-in{grid-template-columns:1fr}.hero-art{max-width:380px;margin:0 auto}.split,.dgrid,.wiz{grid-template-columns:1fr}.side{position:static}.bento{grid-template-columns:repeat(2,1fr)}.bt.big,.bt.wide{grid-column:span 2}.bt.big{grid-row:span 1}.help{grid-template-columns:1fr}.trust{grid-template-columns:1fr;padding:2rem}.fgrid{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border:0}.steps{grid-auto-flow:column;overflow-x:auto}.stp span{display:none}.stp.on span{display:inline}}
+@media (max-width:600px){.wrap{width:calc(100% - 1.6rem)}.bento{grid-template-columns:1fr}.bt.big,.bt.wide{grid-column:auto}.fgrid{grid-template-columns:1fr}.hero-in{padding:2.5rem 0 4.5rem}.brand span.t{display:none}.cd{min-height:58px;font-size:.7rem}.cd .ev{font-size:0;height:6px;padding:0;margin-top:3px}.tray{border-radius:22px;flex-wrap:wrap;justify-content:center}.stats{margin-top:-2.4rem}.stat b{font-size:1.9rem}.trust{padding:1.5rem}section.sec{padding:3rem 0}.fchip{display:none}}
+@media print{header.top,footer,.sosbar,.tray,.totop,#a11y,.noprint,.hero,.phead .btn,#prog{display:none!important}body{background:#fff;color:#000}.phead{background:none;color:#000;padding:0}.phead h1,.phead p,.crumb{color:#000}.pbody{margin:0}.card{box-shadow:none;border:1px solid #999}.reveal{opacity:1;transform:none}.split,.dgrid{display:block}}
+</style>
+</head>
+<body>
+<a class="skip" href="#app">İçeriğe geç</a>
+<div id="prog" aria-hidden="true"></div>
+<div class="sosbar noprint" role="note"><div class="wrap"><span>Acil bir durumdaysan site üzerinden işlem yapılamaz.</span><span>Acil durum: <a href="tel:112">112</a></span><span>Sosyal destek hattı: <a href="tel:183">ALO 183</a></span><a href="#/acil">Tüm resmî hatlar</a></div></div>
+<header class="top noprint"><div class="wrap nav">
+<a class="brand" href="#/" aria-label="Bir Çıkış Yolu Var — Ana sayfa"><span class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" width="30" height="30"><path d="M12 52c10-2 8-16 18-20s12-10 20-20" fill="none" stroke="#36A69A" stroke-width="7" stroke-linecap="round"/><circle cx="51" cy="12" r="6" fill="#F2766B"/></svg></span><span class="t">BİR ÇIKIŞ<br>YOLU VAR</span></a>
+<nav class="menu" id="menu" aria-label="Ana menü"></nav>
+<div class="tools">
+<button class="ib" data-act="search" aria-label="Ara (Ctrl+K)" title="Ara (Ctrl+K)"></button>
+<a class="ib" href="#/favoriler" aria-label="Favorilerim" title="Favorilerim" id="favlink"></a>
+<button class="ib" data-act="a11y" aria-label="Erişilebilirlik ayarları" title="Erişilebilirlik"></button>
+<button class="ib burger" data-act="burger" aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="menu"></button>
+</div></div></header>
+<main id="app" tabindex="-1"><noscript><div class="wrap" style="padding:3rem 0"><h1>Bir Çıkış Yolu Var</h1><p>Bu site JavaScript gerektirir. Acil durumda 112'yi, sosyal destek için ALO 183'ü arayabilirsin. Resmî bilgi: <a href="https://www.aile.gov.tr">aile.gov.tr</a></p></div></noscript></main>
+<div class="tray noprint" id="tray" role="region" aria-label="Karşılaştırma tepsisi"></div>
+<button class="ib totop noprint" id="totop" aria-label="Sayfanın başına dön"></button>
+<aside id="a11y" aria-label="Erişilebilirlik ayarları" aria-hidden="true"></aside>
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Pencere"><div class="dlg" id="dlg"></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<style>
+.dd{position:relative}.dd>button{font:inherit;font-weight:600;font-size:.92rem;padding:.55rem .75rem;border-radius:999px;border:0;background:transparent;color:var(--ink);cursor:pointer;display:flex;gap:.3rem;align-items:center}.dd>button:hover{background:var(--mist)}
+.dd .pn{display:none;position:absolute;right:0;top:calc(100% + 8px);background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow-lg);padding:.5rem;min-width:240px;z-index:50}.dd.open .pn{display:block;animation:pin .25s both}
+.dd .pn a{display:flex;gap:.6rem;align-items:center;padding:.65rem .8rem;border-radius:12px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.9rem}.dd .pn a:hover{background:var(--mist)}
+@media(max-width:1050px){.dd .pn{position:static;box-shadow:none;border:0;display:none;padding:0 0 0 .5rem}.dd.open .pn{display:block}.dd>button{width:100%;padding:.9rem 1rem}}
+.flip{perspective:900px;min-height:200px;cursor:pointer;background:none;border:0;padding:0;font:inherit;text-align:left;color:inherit}.flip .in2{position:relative;width:100%;height:100%;min-height:200px;transition:transform .7s var(--ease);transform-style:preserve-3d}.flip[aria-pressed=true] .in2{transform:rotateY(180deg)}
+.flip .fc{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:1.4rem;display:flex;flex-direction:column;justify-content:center;overflow:auto}.flip .fr{background:linear-gradient(140deg,var(--navy),var(--petrol));color:#fff}.flip .bk{background:var(--card);border:2px solid var(--teal);transform:rotateY(180deg)}.flip .fr h3{color:#fff}
+.hbar{display:grid;grid-template-columns:150px 1fr 36px;gap:.7rem;align-items:center;margin:.5rem 0;font-size:.86rem}.hbar .tr{background:var(--mist);height:14px;border-radius:99px;overflow:hidden}.hbar .tr i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--petrol));border-radius:99px;width:0;transition:width 1.1s var(--ease)}
+.lk{display:flex;gap:.6rem;align-items:center;padding:.55rem .8rem;border:1px solid var(--line);border-radius:12px;margin-bottom:.4rem;font-size:.85rem;flex-wrap:wrap}.lk .u{word-break:break-all;color:var(--muted);flex:1 1 220px}
+.lk .st{font-weight:800;font-size:.75rem}.ok{color:#1d7c72}.bad{color:#b8453b}
+.hlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:1rem}
+.cpill{display:inline-flex;gap:.4rem;align-items:center;padding:.5rem .9rem;border-radius:99px;border:2px solid var(--line);background:var(--card);cursor:pointer;font:inherit;font-weight:700;font-size:.88rem;color:var(--ink);transition:.25s}.cpill:hover{border-color:var(--teal)}.cpill[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.cd2{font-size:.78rem;font-weight:800}
+.tl{display:flex;gap:1rem;overflow-x:auto;padding:1rem .2rem 1.5rem;position:relative;scroll-snap-type:x proximity}.tl::before{content:"";position:absolute;left:0;right:0;top:2.1rem;height:4px;background:var(--line);border-radius:4px}
+.tli{flex:0 0 220px;position:relative;padding-top:2.2rem;scroll-snap-align:start}.tli::before{content:"";position:absolute;top:.55rem;left:0;width:20px;height:20px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 5px var(--bg)}.tli.late::before{background:#9aa8b1}.tli.soon::before{background:var(--coral)}
+.tli .card{padding:1rem;font-size:.86rem}
+form .row2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}@media(max-width:600px){form .row2{grid-template-columns:1fr}.hbar{grid-template-columns:100px 1fr 30px}}
+.legend{display:flex;gap:.8rem;flex-wrap:wrap;font-size:.8rem}.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:.3rem;vertical-align:-1px}
+.big-num{font-size:2.2rem;font-weight:800;color:var(--teal-d);line-height:1}
+.spin{width:22px;height:22px;border:3px solid var(--line);border-top-color:var(--teal);border-radius:50%;animation:sp 1s linear infinite;display:inline-block}@keyframes sp{to{transform:rotate(360deg)}}
+</style>
+<footer class="noprint"><div class="wrap">
+<div class="fgrid">
+<div><a class="brand" href="#/" style="color:#fff"><span class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" width="30" height="30"><path d="M12 52c10-2 8-16 18-20s12-10 20-20" fill="none" stroke="#36A69A" stroke-width="7" stroke-linecap="round"/><circle cx="51" cy="12" r="6" fill="#F2766B"/></svg></span><span>BİR ÇIKIŞ<br>YOLU VAR</span></a>
+<p style="margin-top:1rem">Doğru bilgi, doğru destek, yeni bir başlangıç.</p>
+<p style="font-size:.85rem">Bu site <b>resmî bir devlet kurumu değildir</b>. Bağımsız bir bilgilendirme ve yönlendirme platformudur; başvuru almaz, hak kazanma kararı vermez.</p></div>
+<div><h4>Platform</h4><ul><li><a href="#/hakkimizda">Hakkımızda</a></li><li><a href="#/iletisim">İletişim</a></li><li><a href="#/kaynaklar">Kaynaklarımız</a></li><li><a href="#/gizlilik">Gizlilik ve veri güvenliği</a></li><li><a href="#/erisilebilirlik">Erişilebilirlik</a></li><li><a href="#/sss">Sık sorulan sorular</a></li></ul></div>
+<div><h4>Keşfet</h4><ul><li><a href="#/destek-bul">Destek Bul</a></li><li><a href="#/kurum-rehberi">Kurum Rehberi</a></li><li><a href="#/basvuru-rehberi">Başvuru Rehberi</a></li><li><a href="#/basvurularim">Başvurularım</a></li><li><a href="#/takvim">Destek Takvimi</a></li><li><a href="#/yakinimda">Yakınımdaki Destek Noktaları</a></li></ul></div>
+<div><h4>Resmî kaynaklar</h4><ul>
+<li><a href="https://www.aile.gov.tr" target="_blank" rel="noopener noreferrer">Aile ve Sosyal Hizmetler Bakanlığı</a></li>
+<li><a href="https://www.turkiye.gov.tr/" target="_blank" rel="noopener noreferrer">e-Devlet Kapısı</a></li>
+<li><a href="https://www.iskur.gov.tr" target="_blank" rel="noopener noreferrer">İŞKUR</a></li>
+<li><a href="https://www.afad.gov.tr" target="_blank" rel="noopener noreferrer">AFAD</a></li>
+<li><a href="https://www.cimer.gov.tr/" target="_blank" rel="noopener noreferrer">CİMER</a></li>
+<li><a href="#/acil">Acil durum ve yardım hatları</a></li></ul></div>
+</div>
+<div class="legal">Acil durumda <a href="tel:112">112</a>. Bilgiler resmî kaynaklardan derlenmiştir; kesin ve güncel bilgi için her zaman kurumun kendi sayfasını kontrol et. Son kaynak kontrolü: <span id="lastcheck"></span>. Bu platform kimlik numarası, şifre, banka, gelir veya sağlık bilgisi istemez.</div>
+</div></footer>
+<script>
+"use strict";
+/* ============================================================
+   BİR ÇIKIŞ YOLU VAR — tek dosyalık uygulama
+   BÖLÜM 1: VERİ  (yeni kurum eklemek için KURUMLAR dizisine kayıt ekle)
+   Tüm bağlantılar resmî/doğrulanmış sayfalardandır. Doğrulanmamış
+   hiçbir tarih, adres veya koşul yazılmamıştır.
+   ============================================================ */
+const CONTACT_EMAIL = ""; // İstersen kendi e-posta adresini yaz: geri bildirim e-postası bu adrese hazırlanır.
+const SON_KONTROL = "9 Aralık 2026";
+const U = {
+ aile:'https://www.aile.gov.tr', rehber:'https://www.aile.gov.tr/sgbd/hizmetler-basvuru-rehberi/1-kapak/',
+ sydvDir:'https://www.aile.gov.tr/iletisim/bakanlik-iletisim-bilgileri/sydv/', shmDir:'https://www.aile.gov.tr/iletisim/bakanlik-iletisim-bilgileri/shm/',
+ sonimDir:'https://www.aile.gov.tr/iletisim/bakanlik-iletisim-bilgileri/sonim/', tasraDir:'https://www.aile.gov.tr/iletisim/bakanlik-iletisim-bilgileri/tasra-teskilati/',
+ merkezDir:'https://www.aile.gov.tr/iletisim/bakanlik-iletisim-bilgileri/merkez-teskilati/',
+ syE:'https://aile.gov.tr/btgmd/e-hizmetler-yeni/sosyal-yardim-basvuru-hizmeti/', sss3294:'https://aile.gov.tr/sss/sosyal-yardimlar-genel-mudurlugu/3294-sayili-sosyal-yardimlar/',
+ syProg:'https://www.aile.gov.tr/sygm/programlarimiz/sosyal-yardim-programlarimiz/', alo183:'https://alo183.aile.gov.tr/', alo183b:'https://www.aile.gov.tr/alo-183', alo144:'https://alo144.aile.gov.tr/',
+ koruyucu:'https://aile.gov.tr/koruyucuaile', siddet:'https://www.aile.gov.tr/ksgm/siddete-maruz-kalindiginda/', otizm:'https://otizm.gov.tr/', iyilik:'https://iyilikvar.gov.tr/',
+ cg:'https://cocuklarguvende.gov.tr/', cimer:'https://www.cimer.gov.tr/', engKimlikSss:'https://aile.gov.tr/sss/engelli-ve-yasli-hizmetleri-genel-mudurlugu/engelliler-icin-kimlik-karti/',
+ ed:'https://www.turkiye.gov.tr/', edSY:'https://www.turkiye.gov.tr/aile-ve-sosyal-hizmetler-sosyal-yardim-basvuru-hizmeti', edSYs:'https://www.turkiye.gov.tr/ashb-sosyal-yardim-bilgileri-sorgulama',
+ edKor:'https://www.turkiye.gov.tr/ashb-koruyucu-aile-ilk-gorusme-talebi', edEvde:'https://www.turkiye.gov.tr/aile-ve-sosyal-hizmetler-bakim-ihtiyaci-olan-engellilerin-evde-bakim-taleplerinin-on-basvurusu',
+ edEngK:'https://www.turkiye.gov.tr/ashb-engelliler-icin-kimlik-karti-basvurusu', edYok:'https://www.turkiye.gov.tr/yuksekogretim-kurulu-baskanligi', edKyk:'https://www.turkiye.gov.tr/kyk-krediburs-basvurusu',
+ edAfad:'https://www.turkiye.gov.tr/afet-ve-acil-durum-yonetimi-baskanligi', edIskur:'https://www.turkiye.gov.tr/iskur-is-arayan-uyelik',
+ iskur:'https://www.iskur.gov.tr', iskE:'https://esube.iskur.gov.tr/', iskKayit:'https://iskur.gov.tr/is-arayan/kayit/', iskArama:'https://iskur.gov.tr/is-arayan/is-arama/',
+ iskKurs:'https://iskur.gov.tr/is-arayan/aktif-isgucu-programlari/mesleki-egitim-kurslari/', iskOd:'https://iskur.gov.tr/is-arayan/issizlik-sigortasi/issizlik-odenegi/',
+ iskDan:'https://iskur.gov.tr/is-arayan/is-ve-meslek-danismanligi/', iskIlan:'https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx',
+ tev:'https://www.tev.org.tr', obigenc:'https://www.tev.org.tr/obigenc', kygm:'https://kygm.gsb.gov.tr/', gsbEdu:'https://edu.gsb.gov.tr', gy:'https://gonulluyuzbiz.gov.tr', gsb:'https://www.gsb.gov.tr',
+ eyaygin:'https://e-yaygin.meb.gov.tr/', kizilay:'https://www.kizilay.org.tr', afad:'https://www.afad.gov.tr', afadG:'https://gonullu.afad.gov.tr', yesilay:'https://www.yesilay.org.tr',
+ yedam:'https://www.yedam.org.tr', tugva:'http://www.tugva.org', ibb:'https://sosyalyardim.ibb.gov.tr', ibbOgr:'https://ogrencidestek.ibb.istanbul/',
+ tema:'https://www.tema.org.tr', haytap:'https://www.haytap.org', acev:'https://www.acev.org', morcati:'https://morcati.org.tr'
+};
+const CATS = [
+ {id:'egitim',n:'Eğitim ve Burs',ic:'cap',d:'Burs, kredi, öğrenci destekleri ve ücretsiz eğitim imkânları.',cls:'big'},
+ {id:'maddi',n:'Maddi ve Sosyal Yardım',ic:'heart',d:'Sosyal yardım programları ve başvuru kanalları.',cls:'t2'},
+ {id:'aile',n:'Kadın, Aile ve Çocuk',ic:'users',d:'Koruma, danışmanlık ve koruyucu aile hizmetleri.',cls:'c2'},
+ {id:'engelli',n:'Engelli Bireylere Destek',ic:'access',d:'Kimlik kartı, evde bakım ön başvurusu ve haklar.',cls:''},
+ {id:'yasli',n:'Yaşlı Bireylere Destek',ic:'home',d:'Bakım, danışma ve sosyal hizmet merkezleri.',cls:''},
+ {id:'istihdam',n:'İş ve İstihdam',ic:'brief',d:'İş arama, meslek kursları ve işsizlik ödeneği bilgisi.',cls:'wide'},
+ {id:'barinma',n:'Barınma ve Temel İhtiyaçlar',ic:'roof',d:'Temel ihtiyaçlar, afet ve belediye destekleri.',cls:''},
+ {id:'gonullu',n:'Gönüllülük ve Sosyal Katılım',ic:'sprout',d:'İyiliğin bir parçası ol: gönüllülük platformları.',cls:''}
+];
+const CAT = Object.fromEntries(CATS.map(c=>[c.id,c]));
+const KIND = {basvuru:'Resmî başvuru sayfası',hat:'Danışma / yardım hattı',dizin:'Yüz yüze başvuru noktası',bilgi:'Genel bilgi',gonullu:'Gönüllü katılım'};
+const TYPES = ['Bakanlık / kamu kurumu','E-hizmet','Yerel yönetim','Vakıf / sivil toplum','Yardım hattı'];
+const AUD = {ogrenci:'Öğrenciler',genc:'Gençler',aile:'Aileler',cocuk:'Çocuklar',kadin:'Kadınlar',engelli:'Engelli bireyler',yasli:'Yaşlılar',issiz:'İş arayanlar',genel:'Herkes',gonullu:'Gönüllüler'};
+const S = (n,u,k)=>({n,u,k}); // hizmet bağlantısı
+const KURUMLAR = [
+{id:'ashb',name:'T.C. Aile ve Sosyal Hizmetler Bakanlığı',short:'ASHB',type:TYPES[0],cats:['maddi','aile','engelli','yasli','barinma'],aud:['genel','aile','cocuk','kadin','engelli','yasli'],methods:['Yüz yüze','e-Devlet','Telefon'],city:'Türkiye geneli',
+ tags:['gelir-dusuk','ani-kriz','genel-haklar','aile-danisma','bilgi-sorgu'],kinds:['bilgi','dizin'],kw:'bakanlik sosyal yardim sosyal hizmet engelli yasli cocuk aile kadin',
+ desc:'Sosyal yardım, sosyal hizmet, çocuk, kadın, engelli ve yaşlı hizmetlerinin ana kamu kuruluşudur. Bu sayfa, hangi birimin hangi hizmeti verdiğini bulman için bir başlangıç noktasıdır.',
+ cond:'Koşullar hizmete ve programa göre değişir. Güncel koşullar için kurumun "Hizmetler ve Başvuru Rehberi" sayfasına bak.',docs:'Belge listesi hizmete göre değişir; resmî başvuru rehberinde yer alır.',
+ process:['İhtiyacına uygun hizmeti bul.','Resmî başvuru rehberinde koşulları ve belgeleri oku.','Başvuru kanalını seç (e-Devlet, il müdürlüğü, SYDV, SHM).','Başvurunu yap ve sonucu takip et.'],
+ services:[S('Hizmetler ve Başvuru Rehberi',U.rehber,'bilgi'),S('Sosyal yardım programları',U.syProg,'bilgi'),S('İl müdürlükleri (taşra teşkilatı) iletişim',U.tasraDir,'dizin'),S('Merkez teşkilatı iletişim',U.merkezDir,'bilgi')],
+ site:U.aile,phones:[{n:'ALO 183 Sosyal Destek Hattı',t:'183'},{n:'ALO 144 Sosyal Yardım Hattı',t:'144'}],srcName:'aile.gov.tr — Sosyal yardım programlarımız',srcUrl:U.syProg},
+{id:'sy-ebasvuru',name:'Sosyal Yardım Başvuru Hizmeti (e-Devlet)',short:'e-SY',type:TYPES[1],cats:['maddi','barinma'],aud:['genel','aile'],methods:['e-Devlet'],city:'Türkiye geneli',
+ tags:['gelir-dusuk','ani-kriz','temel-ihtiyac'],kinds:['basvuru'],kw:'sosyal yardim basvuru e-devlet maddi destek ihtiyac',
+ desc:'Sosyal yardım başvurusunu e-Devlet üzerinden yapabileceğin resmî hizmet. Başvurunun sonucu hakkında bu sitede karar verilmez; değerlendirme yetkili kurumlarca yapılır.',
+ cond:'Başvuru ve değerlendirme koşulları ASHB tarafından belirlenir. Kesin hak kazanma bilgisi bu sitede verilmez.',docs:'İstenen bilgi ve belgeler başvuru ekranında ve ASHB sayfasında yer alır.',
+ process:['e-Devlet hesabınla giriş yap (şifreni yalnızca e-Devlet sayfasına gir).','Başvuru formundaki bilgileri oku ve doldur.','Başvuruyu tamamla; başvuru kaydını sakla.','Durumu "Sosyal Yardım Bilgileri Sorgulama" ile takip et.'],
+ services:[S('e-Devlet: Sosyal Yardım Başvurusu',U.edSY,'basvuru'),S('ASHB: Hizmetin tanıtım sayfası',U.syE,'bilgi'),S('e-Devlet: Sosyal Yardım Bilgileri Sorgulama',U.edSYs,'bilgi')],
+ site:U.syE,phones:[],srcName:'aile.gov.tr — Sosyal Yardım Başvuru Hizmeti',srcUrl:U.syE},
+{id:'sydv',name:'Sosyal Yardımlaşma ve Dayanışma Vakıfları (SYDV)',short:'SYDV',type:TYPES[0],cats:['maddi','barinma'],aud:['genel','aile'],methods:['Yüz yüze'],city:'Türkiye geneli',
+ tags:['gelir-dusuk','ani-kriz','temel-ihtiyac','belediye'],kinds:['dizin','bilgi'],kw:'sydv vakif sosyal yardimlasma dayanisma kaymakamlik yardim',
+ desc:'Sosyal yardım başvurularının yüz yüze yapılabildiği yerel birimlerdir. Hangi SYDV\'nin sana bağlı olduğunu resmî iletişim dizininden bulabilirsin.',
+ cond:'3294 sayılı Kanun çerçevesindeki programlar için koşullar ASHB tarafından belirlenir; ayrıntı için resmî SSS sayfasına bak.',docs:'Belgeler SYDV\'ye ve programa göre değişir; başvuru yapacağın birimden öğren.',
+ process:['İkamet ettiğin ilçedeki SYDV\'yi iletişim dizininden bul.','Aramadan veya giderek istenen belgeleri sor.','Başvurunu yap.','Süreç ve sonuç için birimle iletişimde kal.'],
+ services:[S('SYDV iletişim dizini (resmî)',U.sydvDir,'dizin'),S('3294 sayılı sosyal yardımlar — SSS',U.sss3294,'bilgi')],
+ site:U.sydvDir,phones:[],srcName:'aile.gov.tr — SSS: 3294 sayılı sosyal yardımlar',srcUrl:U.sss3294},
+{id:'shm',name:'Sosyal Hizmet Merkezleri (SHM)',short:'SHM',type:TYPES[0],cats:['aile','engelli','yasli','maddi'],aud:['aile','cocuk','engelli','yasli','kadin'],methods:['Yüz yüze'],city:'Türkiye geneli',
+ tags:['aile-danisma','cocuk-koruma','genel-haklar','evde-bakim','danisma'],kinds:['dizin'],kw:'sosyal hizmet merkezi shm sosyal inceleme danismanlik bakim',
+ desc:'Aile, çocuk, engelli ve yaşlılara yönelik sosyal hizmetlerin yerelde yürütüldüğü birimlerdir. Adres ve telefonlar resmî dizinde il il listelenir.',
+ cond:'Hizmetlere erişim koşulları hizmete göre değişir; birimle görüşerek öğrenilir.',docs:'Hizmete göre değişir.',
+ process:['Bulunduğun ilçedeki SHM\'yi resmî dizinden bul.','Telefonla veya yüz yüze başvurunun uygun olup olmadığını sor.','İstenen belgeleri hazırla.','Sosyal çalışmacı görüşmesine katıl.'],
+ services:[S('SHM iletişim dizini (resmî)',U.shmDir,'dizin')],site:U.shmDir,phones:[],srcName:'aile.gov.tr — SHM iletişim bilgileri',srcUrl:U.shmDir},
+{id:'sonim',name:'Şiddet Önleme ve İzleme Merkezleri (ŞÖNİM)',short:'ŞÖNİM',type:TYPES[0],cats:['aile'],aud:['kadin','aile','cocuk'],methods:['Yüz yüze','Telefon'],city:'Türkiye geneli',
+ tags:['kadin-siddet'],kinds:['dizin','hat'],kw:'siddet kadin sonim koruma siginma 6284 aile ici siddet',
+ desc:'Şiddete uğrayan veya uğrama riski taşıyan kişilere yönelik destek birimleridir. Acil tehlikede önce 112\'yi ara.',
+ cond:'Başvuru için resmî yönlendirmeyi izle; acil tehlikede 112, destek için ALO 183.',docs:'Acil durumda belge aranmaz; önce güvenliğin önemlidir.',
+ process:['Acil tehlikedeysen 112\'yi ara.','ALO 183 ile destek hattına ulaş.','Bölgendeki ŞÖNİM\'ü resmî dizinden bul.'],
+ services:[S('ŞÖNİM iletişim dizini (resmî)',U.sonimDir,'dizin'),S('Şiddete maruz kalındığında — resmî bilgi',U.siddet,'bilgi')],
+ site:U.siddet,phones:[{n:'Acil durum',t:'112'},{n:'ALO 183 Sosyal Destek Hattı',t:'183'}],srcName:'aile.gov.tr — Şiddete maruz kalındığında',srcUrl:U.siddet},
+{id:'alo183',name:'ALO 183 Sosyal Destek Hattı',short:'183',type:TYPES[4],cats:['aile','engelli','yasli','maddi'],aud:['genel','kadin','cocuk','engelli','yasli','aile'],methods:['Telefon'],city:'Türkiye geneli',
+ tags:['kadin-siddet','cocuk-koruma','aile-danisma','genel-haklar','danisma','hat'],kinds:['hat'],kw:'183 alo hat destek hatti danisma sosyal destek',
+ desc:'Aile ve sosyal hizmetlerle ilgili bilgi ve yönlendirme için resmî telefon hattı. İşitme engelliler için işaret dili hattı da bulunur.',
+ cond:'Hat bilgi ve yönlendirme içindir; başvuru sonucu garantisi yoktur.',docs:'Belge gerekmez.',
+ process:['183\'ü ara.','Durumunu kısaca anlat.','Yönlendirildiğin birime başvur.'],
+ services:[S('ALO 183 resmî sayfası',U.alo183,'hat'),S('ASHB: ALO 183 tanıtımı',U.alo183b,'bilgi')],
+ site:U.alo183,phones:[{n:'ALO 183',t:'183'},{n:'İşaret dili hattı',t:'05493810183'}],srcName:'alo183.aile.gov.tr',srcUrl:U.alo183},
+{id:'alo144',name:'ALO 144 Sosyal Yardım Hattı',short:'144',type:TYPES[4],cats:['maddi'],aud:['genel','aile'],methods:['Telefon'],city:'Türkiye geneli',
+ tags:['gelir-dusuk','bilgi-sorgu','hat'],kinds:['hat'],kw:'144 alo sosyal yardim hatti sorgulama',
+ desc:'Sosyal yardımlar hakkında bilgi almak için resmî hat.',cond:'Bilgi hattıdır; karar vermez.',docs:'Belge gerekmez.',
+ process:['144\'ü ara.','Sorunu açıkça anlat.','Yönlendirmeyi izle.'],services:[S('ALO 144 resmî sayfası',U.alo144,'hat')],site:U.alo144,phones:[{n:'ALO 144',t:'144'}],srcName:'alo144.aile.gov.tr',srcUrl:U.alo144},
+{id:'koruyucu',name:'Koruyucu Aile Hizmeti',short:'KA',type:TYPES[0],cats:['aile'],aud:['aile','cocuk'],methods:['e-Devlet','Yüz yüze'],city:'Türkiye geneli',
+ tags:['koruyucu','cocuk-koruma'],kinds:['basvuru','bilgi'],kw:'koruyucu aile cocuk koruma bakim ilk gorusme',
+ desc:'Korunmaya ihtiyacı olan çocukların bir aile ortamında yetişmesini sağlayan resmî sistem. İlk görüşme talebi e-Devlet\'ten yapılabilir.',
+ cond:'Koruyucu aile olma şartları resmî koruyucu aile sayfasında yer alır; bu sitede yorumlanmaz.',docs:'Belgeler resmî koruyucu aile sayfasında listelenir.',
+ process:['Koruyucu aile sayfasındaki şartları ve belgeleri oku.','e-Devlet\'ten ilk görüşme talebini oluştur.','Bakanlık birimleriyle görüşmelere katıl.'],
+ services:[S('Koruyucu aile — resmî sayfa',U.koruyucu,'bilgi'),S('e-Devlet: Koruyucu Aile İlk Görüşme Talebi',U.edKor,'basvuru')],site:U.koruyucu,phones:[],srcName:'aile.gov.tr/koruyucuaile',srcUrl:U.koruyucu},
+{id:'evde-bakim',name:'Evde Bakım Ön Başvurusu (Bakım İhtiyacı Olan Engelliler)',short:'EB',type:TYPES[1],cats:['engelli'],aud:['engelli','aile'],methods:['e-Devlet'],city:'Türkiye geneli',
+ tags:['evde-bakim'],kinds:['basvuru'],kw:'evde bakim engelli bakim maasi on basvuru',
+ desc:'Bakım ihtiyacı olan engelli bireyler için evde bakım talebinin ön başvurusu e-Devlet üzerinden yapılır. Ön başvuru, sürecin ilk adımıdır; sonuç yetkili birimlerin değerlendirmesine bağlıdır.',
+ cond:'Koşullar ve değerlendirme süreci resmî sayfada yer alır.',docs:'Belge/bilgi gereksinimleri başvuru ekranında görünür.',
+ process:['e-Devlet hizmet sayfasını aç.','Ön başvuru formunu oku ve doldur.','Başvuruyu tamamla ve kaydını sakla.','Sonraki adımlar için yetkili birimin bilgilendirmesini bekle.'],
+ services:[S('e-Devlet: Evde bakım ön başvurusu',U.edEvde,'basvuru')],site:U.edEvde,phones:[],srcName:'turkiye.gov.tr — Evde Bakım Ön Başvurusu',srcUrl:U.edEvde},
+{id:'engelli-kimlik',name:'Engelliler İçin Kimlik Kartı',short:'EKK',type:TYPES[1],cats:['engelli'],aud:['engelli'],methods:['e-Devlet'],city:'Türkiye geneli',
+ tags:['kimlik','genel-haklar'],kinds:['basvuru','bilgi'],kw:'engelli kimlik karti engelli karti basvuru',
+ desc:'Engelli bireylerin haklardan yararlanırken kullandığı resmî kimlik kartının başvuru ve bilgi sayfaları.',cond:'Koşullar resmî SSS sayfasında yer alır.',docs:'e-Devlet başvuru ekranında belirtilir.',
+ process:['SSS sayfasında kartı oku.','e-Devlet başvuru sayfasını aç.','Başvuruyu tamamla.'],
+ services:[S('e-Devlet: Engelliler için kimlik kartı başvurusu',U.edEngK,'basvuru'),S('ASHB SSS: Engelliler için kimlik kartı',U.engKimlikSss,'bilgi')],site:U.engKimlikSss,phones:[],srcName:'aile.gov.tr — SSS: Engelliler için kimlik kartı',srcUrl:U.engKimlikSss},
+{id:'otizm',name:'Otizm Resmî Bilgi Sitesi (otizm.gov.tr)',short:'OTİZM',type:TYPES[0],cats:['engelli','aile'],aud:['engelli','aile','cocuk'],methods:['Çevrimiçi'],city:'Türkiye geneli',
+ tags:['otizm','genel-haklar'],kinds:['bilgi'],kw:'otizm otizmli cocuk spektrum bilgi destek',desc:'Otizm hakkında resmî bilgi için kamu (gov.tr) bilgi sitesi.',cond:'İçerik sitenin kendisindedir.',docs:'Belge gerekmez.',
+ process:['Siteyi aç.','İhtiyacın olan bilgi başlıklarını incele.'],services:[S('otizm.gov.tr',U.otizm,'bilgi')],site:U.otizm,phones:[],srcName:'otizm.gov.tr',srcUrl:U.otizm},
+{id:'cocuklar-guvende',name:'Çocuklar Güvende',short:'ÇG',type:TYPES[0],cats:['aile'],aud:['cocuk','aile'],methods:['Çevrimiçi'],city:'Türkiye geneli',
+ tags:['cocuk-koruma'],kinds:['bilgi'],kw:'cocuk guvenligi cocuk koruma bildirim cocuklar guvende',desc:'Çocukların korunmasıyla ilgili resmî (gov.tr) bilgi sayfası. Acil tehlike durumunda 112\'yi ara.',cond:'İçerik sitenin kendisindedir.',docs:'Belge gerekmez.',
+ process:['Siteyi aç.','Yönlendirmeleri oku.','Acil durumda 112.'],services:[S('cocuklarguvende.gov.tr',U.cg,'bilgi')],site:U.cg,phones:[{n:'Acil durum',t:'112'}],srcName:'cocuklarguvende.gov.tr',srcUrl:U.cg},
+{id:'iyilikvar',name:'İyilik Var',short:'İV',type:TYPES[0],cats:['gonullu','maddi'],aud:['genel','gonullu'],methods:['Çevrimiçi'],city:'Türkiye geneli',
+ tags:['sosyal','insani'],kinds:['gonullu','bilgi'],kw:'iyilik var gonullu dayanisma iyilik bagis',desc:'Dayanışma ve iyilik faaliyetleri için resmî (gov.tr) platform. Ayrıntılar sitenin kendisindedir.',cond:'Katılım koşulları platformda yer alır.',docs:'Belge gerekmez.',
+ process:['Platformu aç.','Katılım seçeneklerini incele.'],services:[S('iyilikvar.gov.tr',U.iyilik,'gonullu')],site:U.iyilik,phones:[],srcName:'iyilikvar.gov.tr',srcUrl:U.iyilik},
+{id:'cimer',name:'CİMER — Cumhurbaşkanlığı İletişim Merkezi',short:'CİMER',type:TYPES[0],cats:['maddi','aile','engelli','yasli','istihdam','barinma'],aud:['genel'],methods:['Çevrimiçi'],city:'Türkiye geneli',
+ tags:['danisma','genel-haklar'],kinds:['basvuru'],kw:'cimer sikayet basvuru dilek talep cumhurbaskanligi',desc:'Kamu hizmetleriyle ilgili talep, öneri ve şikâyetlerini resmî olarak iletebileceğin kanal.',cond:'Başvuru kuralları CİMER sitesindedir.',docs:'CİMER sitesinde belirtilir.',
+ process:['CİMER sitesini aç.','Başvuru türünü seç.','Talebini yaz ve gönder.'],services:[S('CİMER resmî sitesi',U.cimer,'basvuru')],site:U.cimer,phones:[],srcName:'cimer.gov.tr',srcUrl:U.cimer},
+{id:'iskur',name:'İŞKUR — Türkiye İş Kurumu',short:'İŞKUR',type:TYPES[0],cats:['istihdam'],aud:['issiz','genc','genel'],methods:['Çevrimiçi','e-Devlet','Telefon','Yüz yüze'],city:'Türkiye geneli',
+ tags:['is-ariyorum','kurs','issizlik','danismanlik','meslek'],kinds:['basvuru','bilgi','hat'],kw:'iskur is arama kurs meslek issizlik odenegi danismanlik istihdam is ilani',
+ desc:'İş arama kaydı, açık iş ilanları, mesleki eğitim kursları, işsizlik ödeneği bilgisi ve iş-meslek danışmanlığı için resmî kurum.',
+ cond:'Her hizmetin koşulları İŞKUR sayfalarında ayrı yazılıdır; işsizlik ödeneği gibi hizmetlerde uygunluk kararı İŞKUR\'undur.',docs:'Hizmete göre İŞKUR sayfalarında belirtilir.',
+ process:['İş arayan kaydını oluştur.','Açık iş ilanlarına veya kurslara bak.','İş-meslek danışmanlığı için başvur.','İşsizlik ödeneği için resmî koşulları oku.'],
+ services:[S('İş arayan kaydı',U.iskKayit,'basvuru'),S('e-Devlet: İŞKUR iş arayan üyelik',U.edIskur,'basvuru'),S('Açık iş ilanları (e-Şube)',U.iskIlan,'bilgi'),S('İş arama',U.iskArama,'bilgi'),S('Mesleki eğitim kursları',U.iskKurs,'bilgi'),S('İşsizlik ödeneği — bilgi',U.iskOd,'bilgi'),S('İş ve meslek danışmanlığı',U.iskDan,'bilgi'),S('İŞKUR e-Şube',U.iskE,'basvuru')],
+ site:U.iskur,phones:[{n:'İŞKUR Çağrı Merkezi',t:'4447587'}],srcName:'iskur.gov.tr',srcUrl:U.iskur},
+{id:'kyk',name:'KYK Burs ve Kredi',short:'KYK',type:TYPES[0],cats:['egitim'],aud:['ogrenci','genc'],methods:['e-Devlet'],city:'Türkiye geneli',
+ tags:['universite','burs','ogrenci-destek'],kinds:['basvuru','bilgi'],kw:'kyk burs kredi yurt ogrenci universite gsb kredi yurtlar',
+ desc:'Yükseköğretim öğrencilerine yönelik burs ve kredi başvurusu e-Devlet üzerinden alınır. Dönemlik tarihler her yıl değişir; Destek Takvimi\'ndeki tarihler yalnızca doğrulanmış duyurulardır.',
+ cond:'Koşullar her dönemin resmî duyurusunda yer alır.',docs:'Başvuru e-Devlet üzerinden yapılır; ek belge gereksinimleri duyuruda belirtilir.',
+ process:['Dönem duyurusunu resmî sitede oku.','Başvuru tarihini takvimine ekle.','e-Devlet\'ten başvur.','Sonucu e-Devlet/resmî duyurudan takip et.'],
+ services:[S('e-Devlet: KYK Kredi/Burs Başvurusu',U.edKyk,'basvuru'),S('KYK Genel Müdürlüğü resmî sitesi',U.kygm,'bilgi')],site:U.kygm,phones:[],srcName:'turkiye.gov.tr — KYK Kredi/Burs Başvurusu',srcUrl:U.edKyk},
+{id:'tev',name:'Türk Eğitim Vakfı (TEV) — Obigenç',short:'TEV',type:TYPES[3],cats:['egitim'],aud:['ogrenci','genc'],methods:['Çevrimiçi'],city:'Türkiye geneli',
+ tags:['universite','burs','ogrenci-destek'],kinds:['basvuru','bilgi'],kw:'tev turk egitim vakfi burs obigenc universite',desc:'TEV\'in üniversite öğrencilerine burs başvurusunu aldığı Obigenç sistemi. Tarihler her yıl değişir.',
+ cond:'Koşullar TEV\'in dönemlik duyurusunda yer alır.',docs:'Obigenç başvuru ekranında belirtilir.',
+ process:['TEV burs duyurusunu oku.','Obigenç\'te hesap/başvuru adımlarını izle.','Başvuruyu süre içinde tamamla.'],
+ services:[S('TEV Obigenç (burs başvurusu)',U.obigenc,'basvuru'),S('TEV ana sayfa',U.tev,'bilgi')],site:U.tev,phones:[{n:'TEV',t:'4440838'}],srcName:'tev.org.tr/obigenc',srcUrl:U.obigenc},
+{id:'gsb',name:'Gençlik ve Spor Bakanlığı',short:'GSB',type:TYPES[0],cats:['egitim','gonullu'],aud:['genc','ogrenci','gonullu'],methods:['Çevrimiçi','Telefon'],city:'Türkiye geneli',
+ tags:['genclik','universite','gonullu'],kinds:['bilgi','gonullu'],kw:'genclik spor bakanligi gsb gonullu yuz biz genclik hizmetleri',desc:'Gençlik hizmetleri, KYK ve gönüllülük platformu "Gönüllü Yüz Bİz" için resmî kurum.',cond:'Programların koşulları kurum sayfalarındadır.',docs:'Programa göre değişir.',
+ process:['İlgili programı resmî sayfada bul.','Koşulları oku.','Gönüllülük için platformdan ilerle.'],
+ services:[S('Gençlik ve Spor Bakanlığı',U.gsb,'bilgi'),S('GSB Eğitim (edu.gsb.gov.tr)',U.gsbEdu,'bilgi'),S('Gönüllü Yüz Bİz',U.gy,'gonullu')],site:U.gsb,phones:[{n:'ALO GSB',t:'4440472'}],srcName:'gsb.gov.tr',srcUrl:U.gsb},
+{id:'meb-yaygin',name:'MEB Yaygın Eğitim (e-Yaygın)',short:'MEB',type:TYPES[0],cats:['egitim','istihdam'],aud:['genel','issiz'],methods:['Çevrimiçi'],city:'Türkiye geneli',
+ tags:['yetiskin','meslek','kurs'],kinds:['basvuru','bilgi'],kw:'meb yaygin egitim e-yaygin kurs halk egitimi meslek yetiskin',desc:'Milli Eğitim Bakanlığı yaygın eğitim kurslarının çevrimiçi sistemi.',cond:'Kurs koşulları sistemde yer alır.',docs:'Kursa göre değişir.',
+ process:['e-Yaygın\'ı aç.','Kursları incele.','Kayıt koşullarını oku.'],services:[S('e-Yaygın',U.eyaygin,'basvuru')],site:U.eyaygin,phones:[],srcName:'e-yaygin.meb.gov.tr',srcUrl:U.eyaygin},
+{id:'afad',name:'AFAD — Afet ve Acil Durum Yönetimi Başkanlığı',short:'AFAD',type:TYPES[0],cats:['barinma','gonullu'],aud:['genel','gonullu'],methods:['Çevrimiçi','e-Devlet'],city:'Türkiye geneli',
+ tags:['afet','ani-kriz','gonullu-afet','gonullu'],kinds:['bilgi','gonullu','basvuru'],kw:'afad afet acil durum deprem gonullu yardim barinma',desc:'Afet ve acil durum hizmetleri ile afet gönüllüğü için resmî kurum.',cond:'Gönüllülük koşulları AFAD gönüllü sayfasındadır.',docs:'Hizmete göre değişir.',
+ process:['AFAD sayfalarını incele.','Gönüllülük için kayıt adımlarını oku.','Acil durumda 112.'],
+ services:[S('AFAD ana sayfa',U.afad,'bilgi'),S('AFAD Gönüllü',U.afadG,'gonullu'),S('e-Devlet: AFAD hizmetleri',U.edAfad,'basvuru')],site:U.afad,phones:[{n:'Acil durum',t:'112'}],srcName:'afad.gov.tr',srcUrl:U.afad},
+{id:'kizilay',name:'Türk Kızılay',short:'KIZILAY',type:TYPES[3],cats:['barinma','maddi','gonullu'],aud:['genel','gonullu'],methods:['Çevrimiçi','Telefon'],city:'Türkiye geneli',
+ tags:['insani','ani-kriz','gonullu-insani','gonullu','temel-ihtiyac'],kinds:['bilgi','gonullu'],kw:'kizilay insani yardim gonullu afet kan bagis',desc:'İnsani yardım ve gönüllülük alanında faaliyet gösteren kuruluş.',cond:'Kurumun sayfalarında belirtilir.',docs:'Programa göre değişir.',
+ process:['Kızılay sitesini aç.','İlgili hizmeti veya gönüllülük bilgisini bul.'],services:[S('Türk Kızılay',U.kizilay,'gonullu')],site:U.kizilay,phones:[{n:'Kızılay Çağrı Merkezi',t:'168'}],srcName:'kizilay.org.tr',srcUrl:U.kizilay},
+{id:'yesilay',name:'Yeşilay ve YEDAM',short:'YEŞİLAY',type:TYPES[3],cats:['gonullu','aile'],aud:['genel','genc','aile','gonullu'],methods:['Çevrimiçi','Telefon'],city:'Türkiye geneli',
+ tags:['bagimlilik','gonullu','danisma','aile-danisma'],kinds:['bilgi','hat','gonullu'],kw:'yesilay yedam bagimlilik danismanlik 115 gonullu',desc:'Bağımlılıkla mücadele ve danışmanlık alanında çalışan kuruluş; YEDAM danışma hattı 115\'tir.',cond:'Kurumun sayfalarında belirtilir.',docs:'Belge gerekmez.',
+ process:['Yeşilay veya YEDAM sayfasını aç.','Danışmanlık için 115\'i ara.'],services:[S('Yeşilay',U.yesilay,'gonullu'),S('YEDAM',U.yedam,'hat')],site:U.yesilay,phones:[{n:'YEDAM',t:'115'}],srcName:'yesilay.org.tr',srcUrl:U.yesilay},
+{id:'tugva',name:'Türkiye Gençlik Vakfı (TÜGVA)',short:'TÜGVA',type:TYPES[3],cats:['egitim','gonullu'],aud:['genc','ogrenci','gonullu'],methods:['Çevrimiçi'],city:'Türkiye geneli',
+ tags:['genclik','gonullu','universite'],kinds:['bilgi','gonullu'],kw:'tugva genclik vakfi gonullu ogrenci',desc:'Gençlik alanında faaliyet gösteren vakıf.',cond:'Vakfın sayfasında belirtilir.',docs:'Programa göre değişir.',
+ process:['Vakıf sitesini aç.','Programları incele.'],services:[S('TÜGVA',U.tugva,'gonullu')],site:U.tugva,phones:[],srcName:'tugva.org',srcUrl:U.tugva},
+{id:'ibb',name:'İstanbul Büyükşehir Belediyesi — Sosyal Destekler',short:'İBB',type:TYPES[2],cats:['maddi','barinma','egitim'],aud:['genel','aile','ogrenci'],methods:['Çevrimiçi','Telefon'],city:'İstanbul',
+ tags:['belediye','gelir-dusuk','ani-kriz','universite','ogrenci-destek'],kinds:['basvuru','bilgi','hat'],kw:'ibb istanbul belediye sosyal yardim ogrenci destek alo 153',desc:'İstanbul\'da yaşayanlar için belediyenin sosyal yardım ve öğrenci destek sayfaları. Öğrenci desteği tarih bilgisi haber kaynaklıdır; resmî sayfadan doğrula.',cond:'Belediye koşulları sayfalarında yer alır.',docs:'Programa göre değişir.',
+ process:['İBB sosyal yardım sayfasını aç.','Program koşullarını oku.','Başvuru adımlarını izle.'],services:[S('İBB Sosyal Yardım',U.ibb,'basvuru'),S('İBB Öğrenci Destek',U.ibbOgr,'basvuru')],site:U.ibb,phones:[{n:'Alo 153 (İstanbul)',t:'153'}],srcName:'sosyalyardim.ibb.gov.tr',srcUrl:U.ibb},
+{id:'edevlet',name:'e-Devlet Kapısı',short:'e-Devlet',type:TYPES[1],cats:['egitim','maddi','istihdam','engelli'],aud:['genel'],methods:['e-Devlet'],city:'Türkiye geneli',
+ tags:['bilgi-sorgu'],kinds:['basvuru','bilgi'],kw:'e-devlet turkiye.gov.tr ogrenci belgesi yok transkript',desc:'Kamu hizmetlerine tek kapıdan ulaşım. Bu sitede e-Devlet şifreni asla girmezsin; yalnızca resmî sayfaya yönlendirilirsin.',cond:'Hizmete göre değişir.',docs:'—',
+ process:['turkiye.gov.tr\'yi aç.','Hizmeti ara.','Giriş bilgilerini yalnızca resmî sayfada kullan.'],services:[S('e-Devlet Kapısı',U.ed,'basvuru'),S('YÖK e-Devlet hizmetleri',U.edYok,'bilgi')],site:U.ed,phones:[],srcName:'turkiye.gov.tr',srcUrl:U.ed}
+];
+const KUR = Object.fromEntries(KURUMLAR.map(k=>[k.id,k]));
+
+/* Destek Bul asistanı: kategoriye göre durum seçenekleri (etiket → kurum "tags") */
+const DURUM = {
+ egitim:[['Üniversite öğrencisiyim',['universite','burs','ogrenci-destek']],['Meslek/beceri kursu arıyorum',['meslek','kurs']],['Yetişkin eğitimi arıyorum',['yetiskin']],['Gençlik programlarına ilgi duyuyorum',['genclik']]],
+ maddi:[['Gelirim düşük, yardım arıyorum',['gelir-dusuk','temel-ihtiyac']],['Ani bir zor durum yaşıyorum',['ani-kriz']],['Yaptığım başvuruyu sorgulamak istiyorum',['bilgi-sorgu']],['Belediye desteklerine bakmak istiyorum',['belediye']]],
+ aile:[['Şiddet veya güvenlik riski var',['kadin-siddet']],['Çocuğun korunmasıyla ilgili bilgi arıyorum',['cocuk-koruma']],['Koruyucu aile olmak istiyorum',['koruyucu']],['Aile danışmanlığı/destek arıyorum',['aile-danisma']]],
+ engelli:[['Engelli kimlik kartı',['kimlik']],['Evde bakım desteği',['evde-bakim']],['Otizmle ilgili bilgi',['otizm']],['Haklarımı öğrenmek istiyorum',['genel-haklar']]],
+ yasli:[['Evde bakım bilgisi arıyorum',['evde-bakim']],['Danışma / yönlendirme istiyorum',['danisma','hat']],['Haklarımı öğrenmek istiyorum',['genel-haklar']],['Yakınım için sosyal hizmet merkezi arıyorum',['aile-danisma']]],
+ istihdam:[['İş arıyorum',['is-ariyorum']],['Meslek kursu arıyorum',['kurs','meslek']],['İşsizlik ödeneği bilgisi',['issizlik']],['İş-meslek danışmanlığı',['danismanlik']]],
+ barinma:[['Temel ihtiyaçlarım için destek',['temel-ihtiyac']],['Afet/acil durum kaynaklı ihtiyaç',['afet','ani-kriz']],['Belediye desteklerine bakıyorum',['belediye']],['Gelirim düşük',['gelir-dusuk']]],
+ gonullu:[['Afet ve acil durum gönüllüğü',['gonullu-afet','afet']],['İnsani yardım gönüllüğü',['gonullu-insani','insani']],['Gençlik ve toplum',['genclik']],['Bağımlılıkla mücadele',['bagimlilik']]]
+};
+const TURLER = [['basvuru','Resmî bir başvuru sayfası'],['hat','Danışma / yardım hattı'],['dizin','Yüz yüze başvuru noktası'],['bilgi','Genel bilgi ve kaynak'],['gonullu','Gönüllü katılım']];
+const ILLER = ['Adana','Adıyaman','Afyonkarahisar','Ağrı','Aksaray','Amasya','Ankara','Antalya','Ardahan','Artvin','Aydın','Balıkesir','Bartın','Batman','Bayburt','Bilecik','Bingöl','Bitlis','Bolu','Burdur','Bursa','Çanakkale','Çankırı','Çorum','Denizli','Diyarbakır','Düzce','Edirne','Elazığ','Erzincan','Erzurum','Eskişehir','Gaziantep','Giresun','Gümüşhane','Hakkâri','Hatay','Iğdır','Isparta','İstanbul','İzmir','Kahramanmaraş','Karabük','Karaman','Kars','Kastamonu','Kayseri','Kilis','Kırıkkale','Kırklareli','Kırşehir','Kocaeli','Konya','Kütahya','Malatya','Manisa','Mardin','Mersin','Muğla','Muş','Nevşehir','Niğde','Ordu','Osmaniye','Rize','Sakarya','Samsun','Şanlıurfa','Siirt','Sinop','Sivas','Şırnak','Tekirdağ','Tokat','Trabzon','Tunceli','Uşak','Van','Yalova','Yozgat','Zonguldak'];
+
+/* Başvuru rehberleri */
+const REHBERLER = [
+{id:'burs',n:'Burs başvurusu',ic:'cap',kurum:['kyk','tev','edevlet'],steps:['Başvuru koşullarını resmî duyurudan incele.','Gerekli belgeleri ve bilgileri öğren.','Resmî başvuru sayfasına ulaş (e-Devlet veya kurumun kendi sistemi).','Formu doldur.','Başvurunu tamamla ve kaydını sakla.','Sonuç açıklanma sürecini resmî kanaldan takip et.'],
+ docs:['Başvuru koşullarını resmî duyurudan okudum','Başvuru tarih aralığını kontrol ettim','e-Devlet girişimi hazırladım (şifre yalnızca resmî sayfaya girilir)','Güncel öğrencilik durumumu doğruladım','Duyuruda istenen ek belge var mı kontrol ettim','Başvuru sonrası kaydı/ekran görüntüsünü sakladım'],note:'Belge listesi kurumdan kuruma ve dönemden döneme değişir; asıl liste kurumun duyurusundadır.'},
+{id:'sosyal-yardim',n:'Sosyal yardım başvurusu',ic:'heart',kurum:['sy-ebasvuru','sydv','ashb','alo144'],steps:['Resmî başvuru rehberinde hangi programın sana uygun olabileceğini oku.','e-Devlet veya yakındaki SYDV ile başvuru yolunu belirle.','İstenen bilgi/belgeleri öğren.','Başvurunu yap.','Başvuru durumunu "Sosyal Yardım Bilgileri Sorgulama" ile takip et.','Gerekirse ALO 144 / ALO 183\'ten bilgi al.'],
+ docs:['Resmî başvuru rehberini okudum','Başvuru yolunu seçtim (e-Devlet / SYDV)','SYDV\'den istenen belgeleri sordum','Başvuru kaydımı sakladım','Sorgulama sayfasını yer imine ekledim'],note:'Bu sitede hak kazanma kararı verilmez; değerlendirme yetkili birimlerce yapılır.'},
+{id:'belediye',n:'Belediye yardımları',ic:'roof',kurum:['ibb'],steps:['Yaşadığın belediyenin resmî sitesinde sosyal destek/yardım sayfasını bul.','Program koşullarını oku.','Başvuru yöntemini (çevrimiçi/yüz yüze) öğren.','İstenen belgeleri hazırla.','Başvur ve süreci takip et.'],
+ docs:['Belediyenin sosyal destek sayfasını buldum','Koşulları okudum','Başvuru yöntemini öğrendim','İstenen belgeleri sordum'],note:'Belediye destekleri belediyeden belediyeye değişir. Bu sitede yalnızca İBB için doğrulanmış bağlantı vardır.'},
+{id:'engelli',n:'Engelli destekleri',ic:'access',kurum:['engelli-kimlik','evde-bakim','otizm','shm'],steps:['Engelli kimlik kartı ve haklar hakkında resmî SSS sayfasını oku.','Kimlik kartı başvurusunu e-Devlet\'ten yap.','Evde bakım gibi hizmetler için ön başvuru sayfasını incele.','Yakınındaki SHM ile iletişime geç.','Başvuru kayıtlarını sakla.'],
+ docs:['Resmî SSS sayfasını okudum','e-Devlet girişimi hazırladım','Başvuru ekranındaki bilgileri okudum','Başvuru kaydını sakladım'],note:'Raporlar ve sağlık bilgileri bu sitede istenmez ve saklanmaz.'},
+{id:'evde-bakim',n:'Evde bakım desteği hakkında bilgi',ic:'home',kurum:['evde-bakim','shm','alo183'],steps:['Evde bakım hizmetinin ne olduğunu oku.','e-Devlet ön başvuru sayfasını incele.','Ön başvuruyu tamamla.','Sürecin devamı için yetkili birimin bilgilendirmesini bekle.','Sorular için ALO 183 veya SHM.'],
+ docs:['Hizmet tanımını okudum','Ön başvuru sayfasını inceledim','Başvuru kaydını sakladım'],note:'Ön başvuru, sonucun garantisi değildir.'},
+{id:'meslek',n:'Meslek kursları',ic:'brief',kurum:['iskur','meb-yaygin'],steps:['İŞKUR iş arayan kaydını oluştur.','Mesleki eğitim kursları sayfasını incele.','MEB e-Yaygın kurslarına bak.','Kurs koşullarını oku.','Başvur.'],
+ docs:['İş arayan kaydımı oluşturdum','Kurs sayfasını inceledim','Kurs koşullarını okudum','Başvuru yaptım'],note:'Kurs açılma ve kontenjan bilgileri değişkendir; resmî sayfadan doğrula.'},
+{id:'gonulluluk',n:'Gönüllülük başvuruları',ic:'sprout',kurum:['afad','kizilay','gsb','iyilikvar','yesilay'],steps:['İlgi alanını belirle.','Kurumun gönüllülük sayfasını bul.','Katılım koşullarını oku.','Kurumun kendi sisteminden başvur.'],
+ docs:['İlgi alanımı belirledim','Kurumun gönüllülük sayfasına girdim','Koşulları okudum'],note:'Bu sitede başvuru yapılmaz; kurumun resmî sayfasına yönlendirilirsin.'}
+];
+const GR = Object.fromEntries(REHBERLER.map(g=>[g.id,g]));
+
+/* Haklarımı Bil: 12 konu */
+const HAKLAR = [
+{id:'sosyal-hizmet',n:'Sosyal hizmet nedir?',s:'Birey ve ailelerin ihtiyaçlarını karşılamaya ve sorunlarını çözmeye yönelik profesyonel hizmetler.',d:'Sosyal hizmet; birey, aile, grup ve topluluğun sosyal işlevselliğini güçlendirmeyi amaçlayan mesleki bir alandır. Türkiye\'de bu hizmetler çeşitli kurumlarca yürütülür.',k:['shm','ashb'],src:U.shmDir,g:'sosyal-yardim'},
+{id:'sosyal-yardim',n:'Sosyal yardım nedir?',s:'Temel ihtiyaçları karşılamaya yönelik maddi veya ayni destekler.',d:'Sosyal yardımların önemli bir bölümü 3294 sayılı Kanun çerçevesinde SYDV\'ler eliyle yürütülür. Programlar ve koşullar resmî sayfalarda yer alır.',k:['sydv','sy-ebasvuru'],src:U.sss3294,g:'sosyal-yardim'},
+{id:'cocuk',n:'Çocuk hakları',s:'Çocuğun yaşama, korunma, gelişme ve katılım hakları.',d:'Türkiye, BM Çocuk Haklarına Dair Sözleşme\'ye taraftır. Çocuğun korunmasıyla ilgili güvenli bilgi için resmî sayfalar ve acil durumda 112 vardır.',k:['cocuklar-guvende','alo183'],src:U.cg,g:'sosyal-yardim'},
+{id:'kadin',n:'Kadın hakları ve destek mekanizmaları',s:'Şiddetten korunma ve destek birimleri.',d:'6284 sayılı Kanun kapsamında koruma ve destek mekanizmaları vardır. Acil tehlikede 112, destek için ALO 183, bölgendeki ŞÖNİM için resmî dizin.',k:['sonim','alo183'],src:U.siddet,g:'sosyal-yardim'},
+{id:'engelli',n:'Engelli bireylerin hakları',s:'Kimlik kartı, bakım ve erişim hakları.',d:'Engelli bireylere yönelik hizmetler ve kimlik kartı resmî kurumlarca yürütülür. Ayrıntılar ASHB ve e-Devlet sayfalarında yer alır.',k:['engelli-kimlik','evde-bakim','otizm'],src:U.engKimlikSss,g:'engelli'},
+{id:'yasli',n:'Yaşlı bireylerin hakları',s:'Bakım, danışma ve sosyal hizmet erişimi.',d:'Yaşlılara yönelik hizmetler için ASHB birimleri, SHM ve ALO 183 başlangıç noktalarıdır.',k:['shm','alo183'],src:U.shmDir,g:'evde-bakim'},
+{id:'koruyucu',n:'Koruyucu aile sistemi',s:'Çocukların aile ortamında bakımı.',d:'İlk görüşme talebi e-Devlet\'ten yapılabilir. Şartlar ve belgeler resmî sayfada yer alır.',k:['koruyucu'],src:U.koruyucu,g:'sosyal-yardim'},
+{id:'evde-bakim',n:'Evde bakım hizmetleri',s:'Bakım ihtiyacı olan engelli bireyler için ön başvuru.',d:'Ön başvuru e-Devlet üzerinden yapılır; sonraki değerlendirme yetkili birimlerce yürütülür.',k:['evde-bakim'],src:U.edEvde,g:'evde-bakim'},
+{id:'shm',n:'Sosyal hizmet merkezleri',s:'Yerelde sosyal hizmet sunan birimler.',d:'SHM\'ler aile, çocuk, engelli ve yaşlılara yönelik hizmetleri yerelde yürütür. İletişim bilgileri resmî dizindedir.',k:['shm'],src:U.shmDir,g:'engelli'},
+{id:'inceleme',n:'Sosyal inceleme nedir?',s:'Yaşam koşullarının profesyonel olarak değerlendirilmesi.',d:'Sosyal inceleme, bir kişinin veya ailenin durumunun görüşme ve değerlendirmeyle ortaya konulmasıdır. İnceleme, kesin hak kazanma garantisi vermez.',k:['sydv','shm'],src:U.sss3294,g:'sosyal-yardim'},
+{id:'belediye',n:'Belediyelerin sosyal hizmetleri',s:'Yerel yönetimlerin destekleri.',d:'Belediyeler kendi imkânlarıyla sosyal destek sunabilir; türü ve koşulu belediyeye göre değişir.',k:['ibb'],src:U.ibb,g:'belediye'},
+{id:'genc',n:'Gençlerin eğitim ve istihdam olanakları',s:'Burs, kurs ve iş arama kanalları.',d:'KYK, TEV, İŞKUR ve Gençlik ve Spor Bakanlığı gençler için başlıca kaynaklardır.',k:['kyk','tev','iskur','gsb'],src:U.iskur,g:'burs'}
+];
+
+/* Gönüllülük fırsatları */
+const GCAT = [['cocuk','Çocuklar'],['kadin','Kadınlar'],['yasli','Yaşlılar'],['engelli','Engelli bireyler'],['egitim','Eğitim'],['cevre','Çevre'],['hayvan','Hayvan hakları'],['afet','Afet ve dayanışma']];
+const GONULLU = [
+{id:'g-afad',n:'AFAD Gönüllülük',cats:['afet'],alan:'Afet ve acil durum hizmetleri',kosul:'Koşullar AFAD gönüllü sayfasında.',yas:'Sayfada belirtilir',url:U.afadG,city:'Türkiye geneli'},
+{id:'g-kizilay',n:'Türk Kızılay',cats:['afet'],alan:'İnsani yardım ve afet',kosul:'Koşullar Kızılay sayfasında.',yas:'Sayfada belirtilir',url:U.kizilay,city:'Türkiye geneli'},
+{id:'g-gy',n:'Gönüllü Yüz Bİz (GSB)',cats:['egitim'],alan:'Gençlik ve toplum gönüllülüğü',kosul:'Platformda belirtilir.',yas:'Platformda belirtilir',url:U.gy,city:'Türkiye geneli'},
+{id:'g-iyilik',n:'İyilik Var',cats:['afet'],alan:'Dayanışma ve iyilik faaliyetleri',kosul:'Platformda belirtilir.',yas:'Platformda belirtilir',url:U.iyilik,city:'Türkiye geneli'},
+{id:'g-yesilay',n:'Yeşilay',cats:['egitim','cocuk'],alan:'Bağımlılıkla mücadele ve toplumsal farkındalık',kosul:'Kurum sayfasında.',yas:'Sayfada belirtilir',url:U.yesilay,city:'Türkiye geneli'},
+{id:'g-tema',n:'TEMA Vakfı',cats:['cevre'],alan:'Doğa ve çevre koruma',kosul:'Gönüllülük bilgisi vakıf sitesinin "gönüllülük" bölümündedir.',yas:'Sayfada belirtilir',url:U.tema,city:'Türkiye geneli'},
+{id:'g-haytap',n:'HAYTAP',cats:['hayvan'],alan:'Hayvan hakları',kosul:'Gönüllülük bilgisi için kurum sitesine bak.',yas:'Sayfada belirtilir',url:U.haytap,city:'Türkiye geneli'},
+{id:'g-acev',n:'AÇEV — Anne Çocuk Eğitim Vakfı',cats:['cocuk','egitim'],alan:'Çocuk ve aile eğitimi',kosul:'Gönüllülük bilgisi için kurum sitesine bak.',yas:'Sayfada belirtilir',url:U.acev,city:'Türkiye geneli'},
+{id:'g-morcati',n:'Mor Çatı Kadın Sığınağı Vakfı',cats:['kadin'],alan:'Kadına yönelik şiddetle mücadele',kosul:'Gönüllülük bilgisi için kurum sitesine bak.',yas:'Sayfada belirtilir',url:U.morcati,city:'Türkiye geneli'},
+{id:'g-tugva',n:'TÜGVA',cats:['egitim'],alan:'Gençlik',kosul:'Vakıf sayfasında.',yas:'Sayfada belirtilir',url:U.tugva,city:'Türkiye geneli'}
+];
+
+/* Destek Takvimi: YALNIZCA doğrulanmış tarihler. Tarihi doğrulanmamış hiçbir program takvime konmadı. */
+const TAKVIM = [
+{id:'e-kyk-26',t:'KYK burs/kredi başvurusu 2026-27',kurum:'kyk',cat:'egitim',s:'2026-10-12',e:'2026-10-16',saat:'son gün 23:59',url:U.edKyk,src:'e-Devlet / KYK duyurusu',not:'Dönem başvurusu. Sonuçlar için resmî kanalı izle.'},
+{id:'e-tev-26',t:'TEV Üniversite Eğitim Bursu 2026-27',kurum:'tev',cat:'egitim',s:'2026-09-14',e:'2026-10-08',saat:'',url:U.obigenc,src:'tev.org.tr/obigenc',not:'Obigenç üzerinden başvuru.'},
+{id:'e-ibb-26',t:'İBB öğrenci desteği (haber kaynaklı)',kurum:'ibb',cat:'egitim',s:'',e:'2026-12-31',saat:'',url:U.ibbOgr,src:'Basın kaynaklı; resmî sayfadan doğrula',not:'Bitiş tarihi haber kaynaklıdır. Başlangıç tarihi doğrulanmadı.'},
+{id:'e-kyk-25',t:'KYK burs/kredi başvurusu 2025-26 (geçmiş dönem)',kurum:'kyk',cat:'egitim',s:'2025-10-13',e:'2025-10-17',saat:'',url:U.edKyk,src:'Geçmiş dönem referansı',not:'Geçmiş dönem. Tarihler her yıl değişir.'},
+{id:'e-tev-25',t:'TEV Üniversite Eğitim Bursu 2025-26 (geçmiş dönem)',kurum:'tev',cat:'egitim',s:'2025-09-15',e:'2025-10-09',saat:'',url:U.obigenc,src:'Geçmiş dönem referansı',not:'Geçmiş dönem. Tarihler her yıl değişir.'}
+];
+
+/* ============================================================
+   BÖLÜM 2: YARDIMCILAR, DEPO, İKONLAR
+   ============================================================ */
+const $ = (s,r=document)=>r.querySelector(s), $$ = (s,r=document)=>[...r.querySelectorAll(s)];
+const esc = s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm = s=>String(s||'').toLocaleLowerCase('tr').replace(/ı/g,'i').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9\s]/g,' ').replace(/\s+/g,' ').trim();
+const store = {
+ get(k,d){try{const v=localStorage.getItem('bcyv_'+k);return v?JSON.parse(v):d}catch(e){return d}},
+ set(k,v){try{localStorage.setItem('bcyv_'+k,JSON.stringify(v));return true}catch(e){return false}}
+};
+const IC = {
+ cap:'M22 10 12 5 2 10l10 5 10-5z M6 12v5c3 2 9 2 12 0v-5',heart:'M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z',
+ users:'M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2 M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M23 21v-2a4 4 0 0 0-3-3.9 M16 3.1a4 4 0 0 1 0 7.8',
+ access:'M12 5.5a1.5 1.5 0 1 0 0-.01 M5 9l7 1 7-1 M12 10v4 M9 21l3-7 3 7',home:'M3 11l9-8 9 8 M5 10v10h14V10 M9 20v-6h6v6',brief:'M3 7h18v13H3z M8 7V4h8v3 M3 13h18',
+ roof:'M2 12 12 3l10 9 M5 10v11h14V10 M10 21v-6h4v6',sprout:'M12 21v-8 M12 13c0-4 3-6 7-6 0 4-3 6-7 6z M12 15c0-3-2-5-6-5 0 3 2 5 6 5z',
+ search:'M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16z M21 21l-4.3-4.3',pin:'M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z',
+ cal:'M3 5h18v16H3z M3 10h18 M8 3v4 M16 3v4',book:'M4 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4z M20 4h-6a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h7z',
+ check:'M20 6 9 17l-5-5',arrow:'M5 12h14 M13 6l6 6-6 6',back:'M19 12H5 M11 6l-6 6 6 6',ext:'M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5',
+ star:'M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z',phone:'M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z',
+ shield:'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z',scale:'M12 3v18 M5 21h14 M5 7h14 M5 7l-3 7a3.5 3.5 0 0 0 6 0z M19 7l-3 7a3.5 3.5 0 0 0 6 0z',
+ print:'M6 9V3h12v6 M6 18H4v-7h16v7h-2 M6 14h12v7H6z',share:'M4 12v8h16v-8 M12 3v13 M7 8l5-5 5 5',menu:'M3 6h18M3 12h18M3 18h18',x:'M18 6 6 18M6 6l12 12',
+ info:'M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z M12 16v-5 M12 8h.01',trash:'M3 6h18 M8 6V4h8v2 M6 6l1 14h10l1-14',down:'M6 9l6 6 6-6',plus:'M12 5v14M5 12h14',
+ alert:'M12 9v4 M12 17h.01 M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z',clock:'M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z M12 6v6l4 2',
+ file:'M14 3H6v18h12V7z M14 3v4h4 M9 12h6 M9 16h6',eye:'M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z',up:'M18 15l-6-6-6 6',
+ flag:'M4 22V4 M4 4h13l-2 4 2 4H4',download:'M12 3v12 M7 10l5 5 5-5 M4 21h16',upload:'M12 15V3 M7 8l5-5 5 5 M4 21h16',moon:'M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z',
+ link:'M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1 M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1',map:'M1 6l7-3 8 3 7-3v15l-7 3-8-3-7 3z M8 3v15 M16 6v15'
+};
+const ic = (n,extra='')=>`<svg class="i ${extra}" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${IC[n]||IC.info}"/></svg>`;
+const fmtD = (d,o={day:'numeric',month:'long',year:'numeric'})=>d.toLocaleDateString('tr-TR',o);
+const pd = s=>{if(!s)return null;const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const sod = d=>{const x=new Date(d);x.setHours(0,0,0,0);return x};
+const TELD = {'4447587':'444 75 87','4440838':'444 0 838','4440472':'444 0 472','05493810183':'0 549 381 0 183'};
+const telTxt = t=>TELD[t]||t;
+const ext = (url,label,cls='btn o s')=>`<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label} ${ic('ext')}<span class="sr"> (yeni sekmede açılır)</span></a>`;
+const debounce=(f,ms=120)=>{let t;return(...a)=>{clearTimeout(t);t=setTimeout(()=>f(...a),ms)}};
+let toastT;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),3200)}
+
+/* Durum (state) */
+const ST = {
+ fav:new Set(store.get('fav',[])), apps:store.get('apps',[]), chk:store.get('chk',{}), cmp:store.get('cmp',[]),
+ set:Object.assign({theme:'light',hc:false,ul:false,dys:false,nomo:false,fs:100},store.get('set',{})),
+ fb:store.get('fb',[])
+};
+const saveFav=()=>store.set('fav',[...ST.fav]), saveApps=()=>store.set('apps',ST.apps), saveChk=()=>store.set('chk',ST.chk), saveCmp=()=>store.set('cmp',ST.cmp), saveSet=()=>store.set('set',ST.set);
+const DUR = ['Başvurulacak','Hazırlanıyor','Başvuru tamamlandı','Sonuç bekleniyor','Sonuçlandı'];
+
+function applySettings(){
+ const r=document.documentElement,s=ST.set;
+ r.dataset.theme=s.theme;r.classList.toggle('hc',!!s.hc);r.classList.toggle('ul',!!s.ul);r.classList.toggle('dys',!!s.dys);r.classList.toggle('nomo',!!s.nomo);
+ r.style.setProperty('--fs',s.fs+'%');
+}
+
+/* ============================================================
+   BÖLÜM 3: ARAMA (Türkçe duyarlı, kısmi eşleşme, öneri)
+   ============================================================ */
+const CATKW = {egitim:'burs kredi universite okul ogrenci kurs egitim yurt',maddi:'maddi yardim para destek sosyal yardim gelir ihtiyac',aile:'aile cocuk kadin siddet koruyucu',engelli:'engelli engelsiz kimlik karti evde bakim otizm',yasli:'yasli yaslilik bakim huzurevi',istihdam:'is istihdam meslek kurs issizlik calisma',barinma:'barinma baris ev afet gida temel ihtiyac',gonullu:'gonullu gonulluluk iyilik katilim'};
+const STOP = new Set('ariyorum arıyorum istiyorum almak icin ile ve bir bu su ne nereden nasil nasıl bana benim hakkinda hakkında olmak yapmak ogrenmek öğrenmek ogrenmek bilgi var mi mı midir lazim lazım'.split(' ').map(norm));
+let IDX=[];
+function buildIndex(){
+ IDX=[];
+ CATS.forEach(c=>IDX.push({t:'Kategori',id:c.id,title:c.n,sub:c.d,href:'#/kurum-rehberi?cat='+c.id,hay:norm(c.n+' '+c.d+' '+CATKW[c.id]),ic:c.ic}));
+ KURUMLAR.forEach(k=>IDX.push({t:'Kurum',id:k.id,title:k.name,sub:k.type+' · '+k.cats.map(c=>CAT[c].n).join(', '),href:'#/kurum/'+k.id,hay:norm(k.name+' '+k.short+' '+k.kw+' '+k.desc+' '+k.cats.map(c=>CATKW[c]).join(' ')),ic:'pin'}));
+ REHBERLER.forEach(g=>IDX.push({t:'Başvuru rehberi',id:g.id,title:g.n+' rehberi',sub:'Adım adım rehber ve belge listesi',href:'#/basvuru-rehberi?g='+g.id,hay:norm(g.n+' '+g.steps.join(' ')),ic:'file'}));
+ HAKLAR.forEach(h=>IDX.push({t:'Haklarımı Bil',id:h.id,title:h.n,sub:h.s,href:'#/haklarimi-bil?h='+h.id,hay:norm(h.n+' '+h.s+' '+h.d),ic:'book'}));
+ GONULLU.forEach(g=>IDX.push({t:'Gönüllülük',id:g.id,title:g.n,sub:g.alan,href:'#/gonullu-ol',hay:norm(g.n+' '+g.alan+' gonullu'),ic:'sprout'}));
+}
+function tokMatch(hay,t){
+ if(hay.includes(t))return true;
+ for(let k=1;k<=4;k++){let s=t.slice(0,t.length-k);if(s.length<4)break;if(hay.includes(s))return true;if(s.endsWith('g')&&hay.includes(s.slice(0,-1)+'k'))return true}
+ return false;
+}
+function searchAll(q){
+ const toks=norm(q).split(' ').filter(t=>t&&!STOP.has(t));
+ if(!toks.length)return {res:[],partial:false,toks};
+ const score=(it,req)=>{let m=0;toks.forEach(t=>{if(tokMatch(it.hay,t))m++});if(req&&m<toks.length)return 0;let s=m*10;toks.forEach(t=>{if(norm(it.title).includes(t))s+=5});return m?s:0};
+ let res=IDX.map(it=>({it,s:score(it,true)})).filter(x=>x.s>0);
+ let partial=false;
+ if(!res.length&&toks.length>1){res=IDX.map(it=>({it,s:score(it,false)})).filter(x=>x.s>0);partial=true}
+ res.sort((a,b)=>b.s-a.s);
+ return {res:res.map(x=>x.it),partial,toks};
+}
+function sugHTML(q){
+ const {res,partial}=searchAll(q);
+ if(!norm(q))return '';
+ if(!res.length)return `<div style="padding:1rem"><b>"${esc(q)}" için sonuç bulunamadı.</b><p style="margin:.4rem 0 .8rem;color:var(--muted);font-size:.9rem">Şunlara göz atabilirsin:</p>${CATS.slice(0,4).map(c=>`<a href="#/kurum-rehberi?cat=${c.id}">${ic(c.ic)}<span>${esc(c.n)}</span></a>`).join('')}<a href="#/destek-bul">${ic('search')}<span><b>Destek Bul asistanını dene</b><br><small>Sorularla ihtiyacını belirle</small></span></a><a href="#/acil">${ic('phone')}<span><b>Resmî yardım hatları</b></span></a></div>`;
+ const groups={};res.slice(0,14).forEach(r=>{(groups[r.t]=groups[r.t]||[]).push(r)});
+ return (partial?'<p style="padding:.5rem .8rem;color:var(--muted);font-size:.85rem;margin:0">Tam eşleşme yok; kısmi eşleşmeler gösteriliyor.</p>':'')+Object.entries(groups).map(([g,a])=>`<h4>${g}</h4>`+a.slice(0,5).map(r=>`<a href="${r.href}">${ic(r.ic)}<span><b>${esc(r.title)}</b><br><small>${esc(r.sub)}</small></span></a>`).join('')).join('')+`<a href="#/ara?q=${encodeURIComponent(q)}">${ic('arrow')}<span><b>Tüm sonuçları gör (${res.length})</b></span></a>`;
+}
+
+/* ============================================================
+   BÖLÜM 4: ORTAK BİLEŞENLER
+   ============================================================ */
+const isFav=id=>ST.fav.has(id);
+const favBtn=(id,name)=>`<button class="ib fav ${isFav(id)?'on':''}" data-act="fav" data-id="${esc(id)}" aria-pressed="${isFav(id)}" aria-label="Favorilere ekle / çıkar: ${esc(name)}" title="Favorilerim">${ic('star')}</button>`;
+const cmpBtn=id=>`<button class="btn o s" data-act="cmp" data-id="${esc(id)}" aria-pressed="${ST.cmp.includes(id)}">${ic('scale')} <span>${ST.cmp.includes(id)?'Seçildi':'Karşılaştır'}</span></button>`;
+const catTags=k=>k.cats.map(c=>`<span class="tg">${esc(CAT[c].n)}</span>`).join('');
+function nextDate(k){
+ const t=sod(new Date());
+ const ev=TAKVIM.filter(e=>e.kurum===k.id&&pd(e.e)>=t).sort((a,b)=>pd(a.e)-pd(b.e))[0];
+ return ev?ev:null;
+}
+function dateLine(k){
+ const ev=nextDate(k);
+ if(ev)return `<b>${esc(ev.t)}</b>: ${ev.s?fmtD(pd(ev.s)):'Başlangıç doğrulanmadı'} – ${fmtD(pd(ev.e))} <span class="tg y">kaynak: ${esc(ev.src)}</span>`;
+ return 'Doğrulanmış güncel başvuru tarihi yok. Tarih için resmî sayfaya bak.';
+}
+function kurumCard(k,o={}){
+ return `<article class="card kc lift reveal"><div class="ko"><span class="av" aria-hidden="true">${esc(k.short.slice(0,3))}</span><div><h3><a href="#/kurum/${k.id}">${esc(k.name)}</a></h3><div class="row"><span class="tg g">${esc(k.type)}</span><span class="tg gr">${esc(k.city)}</span></div></div></div>
+ <div class="kb"><p>${esc(k.desc.length>170?k.desc.slice(0,168)+'…':k.desc)}</p><div class="row" style="margin-top:.5rem">${catTags(k)}</div>${o.reason?`<p style="margin-top:.6rem;font-size:.82rem"><b>Neden önerildi:</b> ${esc(o.reason)}</p>`:''}</div>
+ <div class="act"><a class="btn p s" href="#/kurum/${k.id}">Ayrıntılar ${ic('arrow')}</a>${ext(k.site,'Resmî site')}${favBtn('k:'+k.id,k.name)}${cmpBtn(k.id)}</div></article>`;
+}
+function resultCard(k,reason){
+ return `<article class="card kc lift reveal" style="gap:1rem"><div class="ko"><span class="av" aria-hidden="true">${esc(k.short.slice(0,3))}</span><div><h3><a href="#/kurum/${k.id}">${esc(k.name)}</a></h3><div class="row"><span class="tg g">${esc(k.type)}</span>${catTags(k)}</div></div><span class="sp"></span>${favBtn('k:'+k.id,k.name)}</div>
+ <div class="kv" style="font-size:.9rem"><div><small>Destek alanı</small>${k.cats.map(c=>esc(CAT[c].n)).join(', ')}</div><div><small>Kimler için</small>${k.aud.map(a=>esc(AUD[a])).join(', ')}</div><div><small>Başvuru koşulları</small>${esc(k.cond)}</div><div><small>Başvuru yöntemi</small>${esc(k.methods.join(', '))}</div><div><small>Gerekli belgeler</small>${esc(k.docs)}</div><div><small>Son başvuru tarihi</small>${dateLine(k)}</div><div><small>Son kontrol</small>${SON_KONTROL} · Kaynak: ${esc(k.srcName)}</div></div>
+ ${reason?`<div class="note g"><b>Neden önerildi:</b> ${esc(reason)}</div>`:''}
+ <div class="act"><a class="btn p s" href="#/kurum/${k.id}">Ayrıntılar ${ic('arrow')}</a>${ext(k.services.find(s=>s.k==='basvuru')?.u||k.site,'Resmî bağlantı','btn t s')}${cmpBtn(k.id)}</div></article>`;
+}
+function breadcrumb(items){return `<nav class="crumb" aria-label="Sayfa yolu"><a href="#/">Ana Sayfa</a>${items.map(i=>' › '+(i[1]?`<a href="${i[1]}">${esc(i[0])}</a>`:`<span aria-current="page">${esc(i[0])}</span>`)).join('')}</nav>`}
+function pageHead(title,desc,crumbs,extra=''){return `<div class="phead"><div class="wrap">${breadcrumb(crumbs)}<h1>${title}</h1>${desc?`<p>${desc}</p>`:''}${extra}</div></div>`}
+const DISC=`<div class="note"><b>Önemli:</b> Bu site resmî bir devlet kurumu değildir. Burada hak kazanma kararı verilmez; yalnızca bilgilendirme ve yönlendirme yapılır. Güncel koşullar için her zaman kurumun kendi sayfasını kontrol et.</div>`;
+
+/* Takvim bileşeni */
+function evStatus(e){
+ const t=sod(new Date()),end=pd(e.e),st=pd(e.s);
+ if(end<t)return {k:'past',l:'Süresi geçti',c:'gr'};
+ if(st&&st>t){const d=Math.ceil((st-t)/864e5);return {k:'soon',l:d+' gün sonra başlıyor',c:'c'}}
+ const d=Math.ceil((end-t)/864e5);return {k:'act',l:d===0?'Son gün bugün':'Bitmesine '+d+' gün var',c:'g'};
+}
+function calHTML(y,m,evs,mini){
+ const first=new Date(y,m,1),startOff=(first.getDay()+6)%7,dim=new Date(y,m+1,0).getDate(),today=sod(new Date());
+ let h=`<div class="cal ${mini?'mini':''}" role="grid" aria-label="${fmtD(first,{month:'long',year:'numeric'})} takvimi">`+['Pzt','Sal','Çar','Per','Cum','Cmt','Paz'].map(d=>`<div class="dn" role="columnheader">${d}</div>`).join('');
+ for(let i=0;i<startOff;i++)h+='<div class="cd o" aria-hidden="true"></div>';
+ for(let d=1;d<=dim;d++){
+  const dt=new Date(y,m,d),isT=+dt===+today;
+  const here=evs.filter(e=>{const s=pd(e.s),en=pd(e.e);return s?(dt>=s&&dt<=en):+dt===+en});
+  const inR=here.some(e=>e.s&&pd(e.s)<dt&&dt<pd(e.e));
+  h+=`<div class="cd ${isT?'td':''} ${inR?'in':''}" role="gridcell"${isT?' aria-current="date"':''}><b>${d}</b>`+here.map(e=>{
+    const s=evStatus(e),isS=e.s&&+pd(e.s)===+dt,isE=+pd(e.e)===+dt;
+    if(!isS&&!isE)return '';
+    return `<button class="ev ${s.k}" data-act="evt" data-id="${esc(e.id)}" title="${esc(e.t)}">${isS?'Başlangıç':'Son gün'}: ${esc(e.t)}</button>`;
+  }).join('')+'</div>';
+ }
+ return h+'</div>';
+}
+function evModal(e){
+ const s=evStatus(e),k=KUR[e.kurum];
+ openModal(`<h2>${esc(e.t)}</h2><div class="row" style="margin-bottom:1rem"><span class="tg ${s.c}">${s.l}</span><span class="tg">${esc(CAT[e.cat]?.n||'')}</span></div>
+ <div class="kv"><div><small>Kurum</small>${esc(k?k.name:e.kurum)}</div><div><small>Başlangıç</small>${e.s?fmtD(pd(e.s)):'Doğrulanmadı'}</div><div><small>Son tarih</small>${fmtD(pd(e.e))} ${esc(e.saat||'')}</div><div><small>Kaynak</small>${esc(e.src)}</div><div><small>Son kontrol</small>${SON_KONTROL}</div><div><small>Not</small>${esc(e.not||'')}</div></div>
+ <p class="note" style="margin-top:1rem">Tarih bilgisi, ilgili dönemin duyurusuna dayanır. Güncel koşul ve saat için resmî sayfayı kontrol et.</p>
+ <div class="act" style="margin-top:1rem">${s.k!=='past'?ext(e.url,'Resmî başvuru sayfası','btn t'):ext(e.url,'Resmî sayfa','btn o')}<a class="btn p" href="#/basvurularim?kurum=${encodeURIComponent(k?k.name:'')}&ad=${encodeURIComponent(e.t)}&tarih=${e.e}" data-close>Başvurularıma ekle</a><button class="btn o" data-act="close">Kapat</button></div>`);
+}
+let calState={y:new Date().getFullYear(),m:new Date().getMonth()};
+function calWidget(id,evs,mini){
+ const root=document.getElementById(id);if(!root)return;
+ const st=root._st||(root._st={y:new Date().getFullYear(),m:new Date().getMonth()});
+ const draw=()=>{
+  root.innerHTML=`<div class="row" style="margin-bottom:1rem"><button class="ib" data-cal="prev" aria-label="Önceki ay">${ic('back')}</button><h3 style="margin:0;min-width:11rem;text-align:center" aria-live="polite">${fmtD(new Date(st.y,st.m,1),{month:'long',year:'numeric'})}</h3><button class="ib" data-cal="next" aria-label="Sonraki ay">${ic('arrow')}</button><span class="sp"></span><label class="sr" for="${id}-y">Yıl</label><select id="${id}-y" data-cal="year" style="width:auto">${[-2,-1,0,1,2].map(o=>{const y=new Date().getFullYear()+o;return `<option ${y===st.y?'selected':''}>${y}</option>`}).join('')}</select><button class="btn o s" data-cal="today">Bugün</button></div>`+calHTML(st.y,st.m,evs(),mini)+`<div class="legend" style="margin-top:.8rem"><span><i style="background:var(--teal)"></i>Başvuru açık</span><span><i style="background:var(--coral)"></i>Yakında başlıyor</span><span><i style="background:#9aa8b1"></i>Süresi geçmiş</span><span><i style="background:var(--petrol)"></i>Diğer</span></div>`;
+ };
+ root.onclick=ev=>{const b=ev.target.closest('[data-cal]');if(!b)return;const a=b.dataset.cal;if(a==='prev'){st.m--;if(st.m<0){st.m=11;st.y--}}else if(a==='next'){st.m++;if(st.m>11){st.m=0;st.y++}}else if(a==='today'){st.y=new Date().getFullYear();st.m=new Date().getMonth()}draw()};
+ root.onchange=ev=>{if(ev.target.dataset.cal==='year'){st.y=+ev.target.value;draw()}};
+ draw();
+}
+
+/* Modal */
+let lastFocus=null;
+function openModal(html){lastFocus=document.activeElement;$('#dlg').innerHTML=html+`<button class="ib" data-act="close" aria-label="Pencereyi kapat" style="position:absolute;top:12px;right:12px">${ic('x')}</button>`;$('#dlg').style.position='relative';$('#ov').classList.add('show');setTimeout(()=>{const f=$('#dlg input,#dlg textarea,#dlg select,#dlg a,#dlg button');f&&f.focus()},30)}
+function closeModal(){$('#ov').classList.remove('show');lastFocus&&lastFocus.focus&&lastFocus.focus()}
+
+/* ============================================================
+   BÖLÜM 5: SAYFALAR
+   ============================================================ */
+const allLinks=()=>{
+ const m=new Map(),add=(l,u)=>{if(u&&!m.has(u))m.set(u,l)};
+ KURUMLAR.forEach(k=>{add(k.name+' — resmî site',k.site);add(k.srcName,k.srcUrl);k.services.forEach(s=>add(k.short+' · '+s.n,s.u))});
+ TAKVIM.forEach(e=>add(e.t,e.url));GONULLU.forEach(g=>add(g.n,g.url));HAKLAR.forEach(h=>add('Hak konusu kaynağı · '+h.n,h.src));add('ASHB Hizmetler ve Başvuru Rehberi',U.rehber);
+ return [...m].map(([u,l])=>({u,l}));
+};
+const sortedByDate=()=>TAKVIM.filter(e=>pd(e.e)>=sod(new Date())).sort((a,b)=>pd(a.e)-pd(b.e));
+const heroArt=`<svg class="art" viewBox="0 0 400 400" role="img" aria-label="Kıvrılan bir yolun ışıklı bir kapıya çıktığını gösteren illüstrasyon"><defs><linearGradient id="gp" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#36A69A"/><stop offset="1" stop-color="#ffb4aa"/></linearGradient><radialGradient id="gl"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<circle cx="200" cy="200" r="170" fill="rgba(255,255,255,.06)"/><circle cx="200" cy="200" r="120" fill="rgba(255,255,255,.06)"/>
+<circle cx="300" cy="90" r="70" fill="url(#gl)"><animate attributeName="r" values="62;78;62" dur="5s" repeatCount="indefinite"/></circle>
+<path d="M60 350C130 340 90 270 170 250S300 240 280 170 300 110 300 100" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="30" stroke-linecap="round"/>
+<path d="M60 350C130 340 90 270 170 250S300 240 280 170 300 110 300 100" fill="none" stroke="url(#gp)" stroke-width="8" stroke-linecap="round" stroke-dasharray="14 18"><animate attributeName="stroke-dashoffset" from="0" to="-64" dur="3s" repeatCount="indefinite"/></path>
+<path d="M276 110v-34a24 24 0 0 1 48 0v34z" fill="#fff" opacity=".92"/><path d="M288 110v-32a12 12 0 0 1 24 0v32z" fill="#F2766B"/>
+<circle cx="60" cy="350" r="9" fill="#36A69A"/><circle cx="170" cy="250" r="7" fill="#fff"/><circle cx="280" cy="170" r="7" fill="#fff"/></svg>`;
+
+function pHome(){
+ const nUrl=allLinks().length;
+ const up=sortedByDate().slice(0,3);
+ const html=`
+<section class="hero"><div class="blob a"></div><div class="blob b"></div><div class="wrap hero-in">
+<div><span class="eyebrow">${ic('shield')} Bağımsız bilgilendirme ve yönlendirme platformu</span>
+<h1>Yalnız değilsin. <em>Bir yol mutlaka var.</em></h1>
+<p class="lead">İhtiyacın olan desteği keşfet, haklarını öğren ve sana yardımcı olabilecek kurumlara ulaş.</p>
+<div class="searchbox"><form class="f" role="search" id="hsf"><label for="hq" class="sr">Ne konuda destek arıyorsun?</label>${ic('search')}<input id="hq" type="search" placeholder="Ne konuda destek arıyorsun?" autocomplete="off" aria-controls="hsug" aria-expanded="false"><button class="btn c" type="submit">Ara</button></form><div class="sug" id="hsug" hidden role="listbox"></div></div>
+<div class="chips" aria-label="Örnek aramalar">${['Üniversite bursu arıyorum','Maddi destek almak istiyorum','Çocuğum için eğitim desteği arıyorum','Engelli haklarını öğrenmek istiyorum','Gönüllü olmak istiyorum'].map(t=>`<button class="chip" data-act="chip" data-q="${esc(t)}">${esc(t)}</button>`).join('')}</div>
+<div class="row" style="margin-top:1.6rem"><a class="btn c" href="#/destek-bul">${ic('search')} Destek Bul asistanını başlat</a><a class="btn w" href="#/kurum-rehberi">Kurum Rehberi</a></div></div>
+<div class="hero-art" aria-hidden="false">${heroArt}<a class="fchip" style="left:0;top:18%" href="#/kurum-rehberi?cat=egitim">${ic('cap')} Burs</a><a class="fchip" style="right:0;top:42%;animation-delay:-2s" href="#/haklarimi-bil">${ic('book')} Haklarım</a><a class="fchip" style="left:8%;bottom:6%;animation-delay:-4s" href="#/basvurularim">${ic('check')} Başvurularım</a></div></div>
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V30C240 0 480 0 720 25s480 30 720 5v30z" fill="var(--bg)"/></svg></section>
+<div class="wrap"><div class="stats reveal" role="list" aria-label="Platform içeriği (gerçek veri sayıları)">
+<div class="stat" role="listitem"><b data-count="${KURUMLAR.length}">0</b><span>doğrulanmış kurum ve hizmet kaydı</span></div>
+<div class="stat" role="listitem"><b data-count="${CATS.length}">0</b><span>destek kategorisi</span></div>
+<div class="stat" role="listitem"><b data-count="${REHBERLER.length+HAKLAR.length}">0</b><span>rehber ve hak konusu</span></div>
+<div class="stat" role="listitem"><b data-count="${nUrl}">0</b><span>resmî kaynak bağlantısı</span></div></div></div>
+
+<section class="sec"><div class="wrap"><div class="sec-h reveal"><div><span class="tag">Hızlı erişim</span><h2>İhtiyacın hangi alanda?</h2><p>Bir kategori seç; ilgili kurumları ve resmî bağlantıları göster.</p></div><a class="btn o" href="#/kurum-rehberi">Tüm kurumlar ${ic('arrow')}</a></div>
+<div class="bento">${CATS.map((c,i)=>`<a class="bt ${c.cls} reveal" href="#/kurum-rehberi?cat=${c.id}" style="transition-delay:${i*50}ms"><div><span class="ic">${ic(c.ic)}</span><h3>${esc(c.n)}</h3><p>${esc(c.d)}</p></div><span class="go">İncele ${ic('arrow')}</span><span class="ghost" aria-hidden="true">${ic(c.ic,'')}</span></a>`).join('')}</div></div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-h reveal"><div><span class="tag">Nasıl yardımcı olabiliriz?</span><h2>Üç adımda yönünü bul</h2></div></div>
+<div class="help"><a class="hc reveal" href="#/destek-bul"><span class="n">1</span><div><h3>İhtiyacımı belirlemek istiyorum</h3><p>Birkaç soruyla sana uygun olabilecek destek alanlarını bul.</p></div></a>
+<a class="hc reveal" href="#/kurum-rehberi"><span class="n">2</span><div><h3>Hangi kuruma başvuracağımı öğrenmek istiyorum</h3><p>Kurumları filtrele, karşılaştır, resmî sayfalarına git.</p></div></a>
+<a class="hc reveal" href="#/basvurularim"><span class="n">3</span><div><h3>Başvuru sürecimi düzenlemek istiyorum</h3><p>Başvurularını, son tarihleri ve notlarını tek yerde takip et.</p></div></a></div></div></section>
+
+<section class="sec" style="background:var(--mist)"><div class="wrap"><div class="sec-h reveal"><div><span class="tag">Öne çıkan rehberler</span><h2>Sık ihtiyaç duyulan başlıklar</h2></div><div class="railbtns"><button class="ib" data-act="rail" data-d="-1" aria-label="Sola kaydır">${ic('back')}</button><button class="ib" data-act="rail" data-d="1" aria-label="Sağa kaydır">${ic('arrow')}</button></div></div>
+<div class="rail" id="rail" tabindex="0" aria-label="Öne çıkan rehberler (yatay kaydırılır)">
+${[['Üniversite öğrencileri için burs rehberi','KYK ve TEV başvuru süreci, belge hazırlık listesi.','#/basvuru-rehberi?g=burs'],['Sosyal yardım başvurusu nasıl yapılır?','e-Devlet, SYDV ve resmî başvuru rehberi.','#/basvuru-rehberi?g=sosyal-yardim'],['Engelli bireylerin destek ve hakları','Kimlik kartı, evde bakım ön başvurusu ve haklar.','#/haklarimi-bil?h=engelli'],['Koruyucu aile sistemi nedir?','Sistem ve e-Devlet ilk görüşme talebi.','#/haklarimi-bil?h=koruyucu'],['Ücretsiz meslek edindirme kursları','İŞKUR ve MEB e-Yaygın kursları.','#/basvuru-rehberi?g=meslek'],['Destek Takvimi','Doğrulanmış burs tarihleri, ay ay.','#/takvim'],['Yakınımdaki destek noktaları','İlini seç; resmî dizinlere ulaş.','#/yakinimda']].map((g,i)=>`<a class="gc g${i}" href="${g[2]}"><span class="num" aria-hidden="true">${i+1}</span><div><h3>${g[0]}</h3><p>${g[1]}</p></div><span class="row" style="font-weight:800">Rehbere git ${ic('arrow')}</span></a>`).join('')}</div></div></section>
+
+<section class="sec"><div class="wrap"><div class="sec-h reveal"><div><span class="tag">Yol haritası</span><h2>İlk adımdan sonuca</h2><p>Yatay kaydırarak bütün adımları gör.</p></div></div>
+<div class="road reveal" tabindex="0" aria-label="Yol haritası (yatay kaydırılır)">${[['Belirle','Destek Bul asistanıyla ihtiyacını netleştir.'],['Keşfet','Kurum Rehberi\'nde filtrele, karşılaştır.'],['Hazırlan','Belge kontrol listesini işaretle.'],['Başvur','Kurumun resmî sayfasından başvur.'],['Takip et','Başvurularım ve takvimle süreci izle.']].map((r,i)=>`<div class="rs"><span class="dot">${i+1}</span><h3>${r[0]}</h3><p>${r[1]}</p></div>`).join('')}</div></div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap" style="display:grid;grid-template-columns:1fr 1fr;gap:1.4rem" id="hgrid">
+<div class="card reveal"><span class="tag" style="color:var(--teal-d);font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase">Yaklaşan doğrulanmış tarihler</span><h2 style="font-size:1.6rem;margin-top:.4rem">Destek Takvimi</h2>
+${up.length?up.map(e=>{const s=evStatus(e);return `<div class="svc"><div><b>${esc(e.t)}</b><br><small>Son tarih: ${fmtD(pd(e.e))} · ${esc(e.src)}</small></div><span class="tg ${s.c}">${s.l}</span></div>`}).join(''):'<div class="note g">Şu an takvimde doğrulanmış, süresi geçmemiş bir başvuru tarihi yok. Tarih uydurmuyoruz; resmî duyuruları izle.</div>'}
+<a class="btn p" style="margin-top:1rem" href="#/takvim">Takvimi aç ${ic('cal')}</a></div>
+<div class="card reveal"><span class="tag" style="color:var(--teal-d);font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase">Gerçek veriye dayalı dağılım</span><h2 style="font-size:1.6rem;margin-top:.4rem">Kategorilere göre kurum sayısı</h2>${catBars()}<p style="font-size:.8rem;color:var(--muted)">Bu grafik platformdaki kayıtlardan hesaplanır; kullanım veya başarı istatistiği değildir.</p></div></div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap"><div class="trust reveal"><div><span class="eyebrow">${ic('shield')} Güvenilir bilgi alanı</span><h2 style="margin-top:1rem">Bilgiye ulaşmak kadar, doğru bilgiye ulaşmak da önemlidir.</h2><p style="color:#cfe2ea">Bilgiler resmî kurum sayfalarına bağlanır. Her kayıtta kaynak ve son kontrol tarihi gösterilir; emin olmadığımız bilgiyi yazmayız.</p><div class="row"><a class="btn c" href="#/kaynaklar">Kaynaklarımız</a><button class="btn w" data-act="feedback">${ic('flag')} Güncel olmayan bilgiyi bildir</button></div></div>
+<ul><li>${ic('check')}<span>Her kurum için <b>resmî bağlantı</b></span></li><li>${ic('check')}<span>Her kayıtta <b>kaynak</b> ve <b>son kontrol: ${SON_KONTROL}</b></span></li><li>${ic('check')}<span>Tarih tahmin edilmez; <b>doğrulanmamış tarih gösterilmez</b></span></li><li>${ic('check')}<span>Kimlik, şifre, banka, gelir, sağlık bilgisi <b>istenmez</b></span></li></ul></div></div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-h reveal"><div><span class="tag">Acil durumlar</span><h2>Resmî yardım hatları</h2><p>Acil bir durumda bu site üzerinden işlem yapılamaz. Doğrudan ara.</p></div><a class="btn o" href="#/acil">Tümünü gör</a></div>
+<div class="hot reveal"><a href="tel:112"><b>112</b><small>Acil çağrı</small></a><a href="tel:183"><b>183</b><small>Sosyal destek hattı</small></a><a href="tel:144"><b>144</b><small>Sosyal yardım hattı</small></a><a href="tel:115"><b>115</b><small>YEDAM danışma</small></a><a href="tel:168"><b>168</b><small>Kızılay</small></a></div></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap"><p class="quote reveal">“Çünkü bazen bir insanın ihtiyacı olan tek şey, nereden başlayacağını bilmektir.”</p></div></section>`;
+ return {title:'Bir Çıkış Yolu Var — Doğru bilgi, doğru destek, yeni bir başlangıç',html,after(){
+  const inp=$('#hq'),sg=$('#hsug');
+  const show=()=>{const q=inp.value.trim();if(!q){sg.hidden=true;inp.setAttribute('aria-expanded','false');return}sg.innerHTML=sugHTML(q);sg.hidden=false;inp.setAttribute('aria-expanded','true')};
+  inp.addEventListener('input',debounce(show,80));
+  $('#hsf').addEventListener('submit',e=>{e.preventDefault();const q=inp.value.trim();if(q)location.hash='#/ara?q='+encodeURIComponent(q);else{inp.focus();toast('Aramak için bir şey yaz.')}});
+  document.addEventListener('click',e=>{if(!e.target.closest('.searchbox'))sg.hidden=true},{once:false});
+  inp.addEventListener('keydown',e=>{if(e.key==='Escape')sg.hidden=true;if(e.key==='ArrowDown'){const a=sg.querySelector('a');a&&(e.preventDefault(),a.focus())}});
+  sg.addEventListener('keydown',e=>{const as=$$('a',sg),i=as.indexOf(document.activeElement);if(e.key==='ArrowDown'){e.preventDefault();as[Math.min(i+1,as.length-1)].focus()}if(e.key==='ArrowUp'){e.preventDefault();i<=0?inp.focus():as[i-1].focus()}if(e.key==='Escape'){sg.hidden=true;inp.focus()}});
+  if(innerWidth<900)$('#hgrid').style.gridTemplateColumns='1fr';
+ }};
+}
+function catBars(){
+ const max=Math.max(...CATS.map(c=>KURUMLAR.filter(k=>k.cats.includes(c.id)).length));
+ return CATS.map(c=>{const n=KURUMLAR.filter(k=>k.cats.includes(c.id)).length;return `<div class="hbar"><span>${esc(c.n)}</span><span class="tr"><i data-w="${Math.round(n/max*100)}"></i></span><b>${n}</b></div>`}).join('');
+}
+function typeBars(){
+ const max=Math.max(...TYPES.map(t=>KURUMLAR.filter(k=>k.type===t).length));
+ return TYPES.map(t=>{const n=KURUMLAR.filter(k=>k.type===t).length;return `<div class="hbar"><span>${esc(t)}</span><span class="tr"><i data-w="${Math.round(n/max*100)}"></i></span><b>${n}</b></div>`}).join('');
+}
+
+/* ---- Arama sonuçları ---- */
+function pSearch(q){
+ const term=q.get('q')||'';const {res,partial}=searchAll(term);
+ const groups={};res.forEach(r=>(groups[r.t]=groups[r.t]||[]).push(r));
+ const html=pageHead('Arama sonuçları',term?`"${esc(term)}" için ${res.length} sonuç`:'Bir şey yaz ve ara.',[['Arama']])+`<div class="wrap pbody"><div class="card"><form role="search" id="sf" class="row"><label class="sr" for="sq">Ara</label><input id="sq" type="search" value="${esc(term)}" style="flex:1;min-width:200px" placeholder="Ne konuda destek arıyorsun?"><button class="btn p" type="submit">${ic('search')} Ara</button></form></div>
+ <div style="margin-top:1.4rem">${term&&!res.length?`<div class="card empty"><div class="big" aria-hidden="true">🧭</div><h2>Sonuç bulunamadı</h2><p>Farklı bir kelime dene ya da şu yollardan devam et:</p><div class="row" style="justify-content:center"><a class="btn p" href="#/destek-bul">Destek Bul asistanı</a><a class="btn o" href="#/kurum-rehberi">Kurum Rehberi</a><a class="btn o" href="#/acil">Resmî yardım hatları</a></div><div class="row" style="justify-content:center;margin-top:1rem">${CATS.map(c=>`<a class="tg" href="#/kurum-rehberi?cat=${c.id}">${esc(c.n)}</a>`).join('')}</div></div>`:''}
+ ${partial?'<div class="note g">Tam eşleşme bulunamadı; kısmi eşleşmeler gösteriliyor.</div><br>':''}
+ ${Object.entries(groups).map(([g,a])=>`<h2 style="font-size:1.2rem">${g}</h2><div class="grid" style="margin-bottom:1.6rem">${a.map(r=>`<a class="card lift reveal" style="text-decoration:none;color:var(--ink);display:flex;gap:.8rem;align-items:flex-start" href="${r.href}"><span class="tg">${ic(r.ic)}</span><span><b>${esc(r.title)}</b><br><small style="color:var(--muted)">${esc(r.sub)}</small></span></a>`).join('')}</div>`).join('')}</div></div>`;
+ return {title:'Arama',html,after(){$('#sf').addEventListener('submit',e=>{e.preventDefault();const v=$('#sq').value.trim();if(v)location.hash='#/ara?q='+encodeURIComponent(v)});$('#sq').focus()}};
+}
+
+/* ---- Destek Bul asistanı ---- */
+const W={step:0,a:{cat:'',who:'',city:'',durum:-1,tur:''}};
+function matchK(k,a){
+ if(!k.cats.includes(a.cat))return null;
+ if(k.city!=='Türkiye geneli'&&k.city!==a.city)return null;
+ const want=(DURUM[a.cat][a.durum]||[0,[]])[1];
+ const tagHit=k.tags.filter(t=>want.includes(t));
+ const kindHit=a.tur&&a.tur!=='fark'?k.kinds.includes(a.tur):false;
+ const reasons=[];
+ if(tagHit.length)reasons.push('seçtiğin durum ("'+DURUM[a.cat][a.durum][0]+'") ile ilgili');
+ if(kindHit)reasons.push('istediğin destek türü ('+KIND[a.tur]+') sunuyor');
+ reasons.push(CAT[a.cat].n+' alanında');
+ if(k.city!=='Türkiye geneli')reasons.push(k.city+' için yerel');
+ return {k,score:10+tagHit.length*6+(kindHit?4:0),strong:tagHit.length>0,reason:reasons.join('; ')};
+}
+function pDestek(){
+ const html=pageHead('İhtiyacını birlikte belirleyelim.','Birkaç soruyu yanıtla, sana uygun olabilecek destek alanlarını ve başvuru kaynaklarını keşfet.',[['Destek Bul']])+`<div class="wrap pbody"><div class="wiz"><div class="card steps" id="wsteps" aria-label="Adımlar"></div><div class="card" id="wbody" aria-live="polite"></div></div><div style="margin-top:1.4rem">${DISC}</div></div>`;
+ return {title:'Destek Bul',html,after(){renderWiz()}};
+}
+function renderWiz(){
+ const names=['İhtiyaç','Kimin için','Şehir','Durum','Destek türü'];
+ $('#wsteps').innerHTML=names.map((n,i)=>`<button class="stp ${W.step===i?'on':''} ${i<W.step?'done':''}" ${i<W.step?`data-act="wgo" data-i="${i}"`:'disabled aria-disabled="true"'} ${W.step===i?'aria-current="step"':''}><b>${i<W.step?ic('check'):i+1}</b><span>${n}</span></button>`).join('')+`<div class="bar" style="margin-top:.6rem" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="${Math.min(W.step,5)}"><i style="width:${Math.min(W.step,5)/5*100}%"></i></div>`;
+ const b=$('#wbody'),a=W.a;
+ const nav=(canNext)=>`<div class="row" style="margin-top:1rem">${W.step>0?`<button class="btn o" data-act="wback">${ic('back')} Geri</button>`:''}<span class="sp"></span><button class="btn p" data-act="wnext" ${canNext?'':'disabled'}>Devam ${ic('arrow')}</button></div>`;
+ const ch=(val,label,sel,icn,act)=>`<button class="ch ${sel?'sel':''}" data-act="${act}" data-v="${esc(val)}" aria-pressed="${sel}"><span class="ic">${ic(icn||'check')}</span><span>${esc(label)}</span></button>`;
+ if(W.step===0)b.innerHTML=`<h2>1/5 · Hangi konuda desteğe ihtiyacın var?</h2><div class="choices">${CATS.map(c=>ch(c.id,c.n,a.cat===c.id,c.ic,'wcat')).join('')}</div>${nav(!!a.cat)}`;
+ else if(W.step===1)b.innerHTML=`<h2>2/5 · Bu desteği kimin için arıyorsun?</h2><div class="choices">${[['kendim','Kendim için','users'],['yakin','Bir yakınım için','heart'],['baska','Başkası adına bilgi topluyorum','book']].map(x=>ch(x[0],x[1],a.who===x[0],x[2],'wwho')).join('')}</div>${a.who&&a.who!=='kendim'?'<div class="note g">Başkası adına başvururken yetki/vekâlet gibi kuralları kurumdan öğrenmelisin.</div>':''}${nav(!!a.who)}`;
+ else if(W.step===2)b.innerHTML=`<h2>3/5 · Hangi şehirde yaşıyorsun?</h2><p style="color:var(--muted)">İsteğe bağlı. Şehrini seçmezsen Türkiye geneli kaynaklar gösterilir. Yalnızca bu tarayıcıda, sonuçları süzmek için kullanılır; kaydedilmez.</p><label class="lab" for="wcity">Şehir</label><select id="wcity" data-act="wcity"><option value="">Şehrimi seçmek istemiyorum</option>${ILLER.map(c=>`<option ${a.city===c?'selected':''}>${c}</option>`).join('')}</select>${nav(true)}`;
+ else if(W.step===3)b.innerHTML=`<h2>4/5 · Durumunu en iyi hangisi anlatıyor?</h2><div class="choices">${DURUM[a.cat].map((d,i)=>ch(i,d[0],a.durum===i,'check','wdur')).join('')}</div>${nav(a.durum>=0)}`;
+ else if(W.step===4)b.innerHTML=`<h2>5/5 · Özellikle hangi tür desteğe ulaşmak istiyorsun?</h2><div class="choices">${TURLER.map(t=>ch(t[0],t[1],a.tur===t[0],'check','wtur')).join('')}${ch('fark','Fark etmez',a.tur==='fark','check','wtur')}</div><div class="row" style="margin-top:1rem"><button class="btn o" data-act="wback">${ic('back')} Geri</button><span class="sp"></span><button class="btn c" data-act="wnext" ${a.tur?'':'disabled'}>Sonuçları göster ${ic('search')}</button></div>`;
+ else{
+  const all=KURUMLAR.map(k=>matchK(k,a)).filter(Boolean).sort((x,y)=>y.score-x.score);
+  const strong=all.filter(x=>x.strong),rest=all.filter(x=>!x.strong);
+  const c=CAT[a.cat];
+  b.innerHTML=`<h2>Sonuçlar</h2><div class="row" style="margin-bottom:1rem"><span class="tg">${esc(c.n)}</span><span class="tg">${esc(DURUM[a.cat][a.durum][0])}</span>${a.city?`<span class="tg">${esc(a.city)}</span>`:''}<span class="tg">${esc(a.tur==='fark'?'Her tür destek':KIND[a.tur])}</span></div>${DISC}
+  ${all.length?`<p style="margin-top:1rem"><b>${all.length}</b> olası kaynak bulundu (${strong.length} tanesi durumunla doğrudan ilgili).</p>
+  ${strong.length?`<h3>Durumunla en ilgili olanlar</h3><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr))">${strong.map(x=>resultCard(x.k,x.reason)).join('')}</div>`:''}
+  ${rest.length?`<h3 style="margin-top:1.4rem">${esc(c.n)} alanındaki diğer kaynaklar</h3><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr))">${rest.map(x=>resultCard(x.k,x.reason)).join('')}</div>`:''}`
+  :`<div class="empty"><div class="big" aria-hidden="true">🧭</div><h3>Bu seçimlerle doğrudan eşleşen kayıt bulamadık</h3><p>Bu, desteğin olmadığı anlamına gelmez. Şunlarla devam edebilirsin:</p><div class="row" style="justify-content:center"><a class="btn p" href="#/kurum-rehberi?cat=${a.cat}">${esc(c.n)} kategorisi</a><a class="btn o" href="#/kurum-rehberi">Kurum Rehberi</a><a class="btn o" href="tel:183">ALO 183'ü ara</a><a class="btn o" href="#/acil">Resmî hatlar</a></div></div>`}
+  <div class="row" style="margin-top:1.4rem"><button class="btn o" data-act="wback">${ic('back')} Cevapları düzenle</button><button class="btn o" data-act="wreset">Baştan başla</button><button class="btn o" data-act="print">${ic('print')} Yazdır / PDF</button></div>`;
+ }
+}
+function wizAct(act,el){
+ const a=W.a;
+ if(act==='wcat'){if(a.cat!==el.dataset.v){a.durum=-1}a.cat=el.dataset.v}
+ else if(act==='wwho')a.who=el.dataset.v;
+ else if(act==='wcity'){a.city=el.value;return true}
+ else if(act==='wdur')a.durum=+el.dataset.v;
+ else if(act==='wtur')a.tur=el.dataset.v;
+ else if(act==='wnext'){W.step=Math.min(5,W.step+1);window.scrollTo({top:0,behavior:'smooth'})}
+ else if(act==='wback'){W.step=Math.max(0,W.step-1)}
+ else if(act==='wgo')W.step=+el.dataset.i;
+ else if(act==='wreset'){W.step=0;W.a={cat:'',who:'',city:'',durum:-1,tur:''}}
+ else return false;
+ renderWiz();return true;
+}
+
+/* ---- Kurum Rehberi ---- */
+const F={q:'',type:'',cats:[],city:'',aud:'',method:'',view:'grid'};
+function filterK(){
+ const q=norm(F.q).split(' ').filter(Boolean);
+ return KURUMLAR.filter(k=>{
+  if(F.type&&k.type!==F.type)return false;
+  if(F.cats.length&&!F.cats.some(c=>k.cats.includes(c)))return false;
+  if(F.city&&k.city!=='Türkiye geneli'&&k.city!==F.city)return false;
+  if(F.aud&&!k.aud.includes(F.aud))return false;
+  if(F.method&&!k.methods.includes(F.method))return false;
+  if(q.length){const h=norm(k.name+' '+k.short+' '+k.kw+' '+k.desc);if(!q.every(t=>tokMatch(h,t)))return false}
+  return true;
+ }).sort((a,b)=>a.name.localeCompare(b.name,'tr'));
+}
+function pKurumlar(q){
+ F.cats=q.get('cat')?[q.get('cat')]:[];if(!q.get('cat')&&!location.hash.includes('keep'))F.q=F.q;
+ const methods=[...new Set(KURUMLAR.flatMap(k=>k.methods))].sort((a,b)=>a.localeCompare(b,'tr'));
+ const html=pageHead('Kurum Rehberi','Türkiye\'deki sosyal destek kurumlarını ve resmî hizmet sayfalarını filtrele, karşılaştır.',[['Kurum Rehberi']])+`<div class="wrap pbody"><div class="split"><aside class="side card" aria-label="Filtreler"><div class="fg"><label for="fq">Kurum ara</label><input id="fq" type="search" value="${esc(F.q)}" placeholder="ör. burs, iskur, kadin"></div>
+ <div class="fg"><label for="ft">Kurum türü</label><select id="ft"><option value="">Tümü</option>${TYPES.map(t=>`<option ${F.type===t?'selected':''}>${t}</option>`).join('')}</select></div>
+ <fieldset class="fg" style="border:0;padding:0;margin:0 0 1rem"><legend class="lab">Destek kategorisi</legend><div class="opts">${CATS.map(c=>`<label class="opt"><input type="checkbox" class="fc" value="${c.id}" ${F.cats.includes(c.id)?'checked':''}> ${esc(c.n)}</label>`).join('')}</div></fieldset>
+ <div class="fg"><label for="fcity">Şehir</label><select id="fcity"><option value="">Tümü</option>${ILLER.map(c=>`<option ${F.city===c?'selected':''}>${c}</option>`).join('')}</select><small style="color:var(--muted)">Türkiye geneli kurumlar her şehirde gösterilir.</small></div>
+ <div class="fg"><label for="fa">Hedef kitle</label><select id="fa"><option value="">Tümü</option>${Object.entries(AUD).map(([k,v])=>`<option value="${k}" ${F.aud===k?'selected':''}>${v}</option>`).join('')}</select></div>
+ <div class="fg"><label for="fm">Başvuru yöntemi</label><select id="fm"><option value="">Tümü</option>${methods.map(t=>`<option ${F.method===t?'selected':''}>${t}</option>`).join('')}</select></div>
+ <button class="btn o" id="freset" style="width:100%">Filtreleri temizle</button></aside>
+ <div><div class="card row" style="margin-bottom:1rem"><b id="fcount" aria-live="polite"></b><span class="sp"></span><div class="row" role="group" aria-label="Görünüm"><button class="cpill" data-act="view" data-v="grid" aria-pressed="${F.view==='grid'}">Kart</button><button class="cpill" data-act="view" data-v="list" aria-pressed="${F.view==='list'}">Liste</button></div></div><div id="fres" class="grid ${F.view==='list'?'list':''}"></div></div></div></div>`;
+ return {title:'Kurum Rehberi',html,after(){
+  const draw=()=>{
+   const r=filterK();$('#fcount').textContent=r.length+' kurum / hizmet bulundu';
+   $('#fres').className='grid '+(F.view==='list'?'list':'');
+   $('#fres').innerHTML=r.length?r.map(k=>kurumCard(k)).join(''):`<div class="card empty" style="grid-column:1/-1"><div class="big" aria-hidden="true">🔎</div><h3>Bu filtrelerle sonuç yok</h3><p>Filtreleri gevşet ya da şunlara bak:</p><div class="row" style="justify-content:center"><button class="btn p" id="fclear">Filtreleri temizle</button><a class="btn o" href="#/destek-bul">Destek Bul asistanı</a><a class="btn o" href="#/acil">Resmî hatlar</a></div></div>`;
+   revealAll();const c=$('#fclear');c&&c.addEventListener('click',()=>$('#freset').click());
+   const qs=new URLSearchParams();if(F.cats.length===1)qs.set('cat',F.cats[0]);history.replaceState(null,'','#/kurum-rehberi'+(qs.toString()?'?'+qs:''));
+  };
+  window._drawK=draw;
+  $('#fq').addEventListener('input',debounce(e=>{F.q=e.target.value;draw()},100));
+  $('#ft').onchange=e=>{F.type=e.target.value;draw()};$('#fcity').onchange=e=>{F.city=e.target.value;draw()};$('#fa').onchange=e=>{F.aud=e.target.value;draw()};$('#fm').onchange=e=>{F.method=e.target.value;draw()};
+  $$('.fc').forEach(c=>c.onchange=()=>{F.cats=$$('.fc:checked').map(x=>x.value);draw()});
+  $('#freset').onclick=()=>{Object.assign(F,{q:'',type:'',cats:[],city:'',aud:'',method:''});$('#fq').value='';$('#ft').value='';$('#fcity').value='';$('#fa').value='';$('#fm').value='';$$('.fc').forEach(c=>c.checked=false);draw();toast('Filtreler temizlendi')};
+  draw();
+ }};
+}
+function pKurum(id){
+ const k=KUR[id];if(!k)return pNotFound();
+ const rel=KURUMLAR.filter(x=>x.id!==k.id&&x.cats.some(c=>k.cats.includes(c))).slice(0,3);
+ const ev=TAKVIM.filter(e=>e.kurum===k.id);
+ const html=pageHead(esc(k.name),esc(k.type)+' · '+esc(k.city),[['Kurum Rehberi','#/kurum-rehberi'],[k.short]])+`<div class="wrap pbody"><div class="dgrid"><div>
+ <div class="pane ours"><h3>${ic('pin')} Bizim hazırladığımız özet <span class="tg g">Platform notu</span></h3><p>${esc(k.desc)}</p>
+  <h4>Kimlere yönelik?</h4><p>${k.aud.map(a=>`<span class="tg">${esc(AUD[a])}</span>`).join(' ')}</p>
+  <h4>Başvuru süreci (genel çerçeve)</h4><ol class="stlist">${k.process.map(s=>`<li><span>${esc(s)}</span></li>`).join('')}</ol>
+  <h4>Başvuru koşulları</h4><p>${esc(k.cond)}</p><h4>Gerekli belgeler</h4><p>${esc(k.docs)}</p>
+  <h4>İlgili destek alanları</h4><p>${catTags(k)}</p></div>
+ <div class="pane off"><h3>${ic('shield')} Kurumun kendi kaynakları <span class="tg">Resmî</span></h3><p style="font-size:.9rem">Aşağıdaki hizmetlerin resmî tanımı, koşulları ve başvuru ekranları kurumun kendi sayfalarındadır. Kurum metinlerini kopyalamıyoruz; doğrudan kaynağa gidiyorsun.</p>
+  ${k.services.map(s=>`<div class="svc"><div><b>${esc(s.n)}</b><br><span class="tg gr">${esc(KIND[s.k])}</span></div>${ext(s.u,s.k==='basvuru'?'Resmî sayfaya git':'Aç',s.k==='basvuru'?'btn t s':'btn o s')}</div>`).join('')}</div>
+ <div class="pane ours"><h3>${ic('cal')} Tarih bilgisi</h3>${ev.length?ev.map(e=>{const s=evStatus(e);return `<div class="svc"><div><b>${esc(e.t)}</b><br><small>${e.s?fmtD(pd(e.s))+' – ':'Bitiş: '}${fmtD(pd(e.e))} · Kaynak: ${esc(e.src)}</small></div><span class="tg ${s.c}">${s.l}</span></div>`}).join(''):'<p>Doğrulanmış güncel başvuru tarihi yok. Tarih için resmî sayfayı kontrol et.</p>'}</div>
+ ${rel.length?`<h3>İlgili diğer kurumlar</h3><div class="grid">${rel.map(x=>kurumCard(x)).join('')}</div>`:''}</div>
+ <aside class="side"><div class="card"><div class="kv"><div><small>Resmî web sitesi</small>${ext(k.site,'Siteyi aç','btn t')}</div>
+ ${k.phones.length?`<div><small>Telefon (doğrulanmış)</small>${k.phones.map(p=>`<a class="btn o s" style="margin:.2rem" href="tel:${p.t}">${ic('phone')} ${esc(p.n)}: ${telTxt(p.t)}</a>`).join('')}</div>`:''}
+ <div><small>Başvuru yöntemi</small>${esc(k.methods.join(', '))}</div><div><small>Kaynak</small>${ext(k.srcUrl,esc(k.srcName),'btn o s')}</div><div><small>Son kontrol</small>${SON_KONTROL}</div></div>
+ <div class="act" style="margin-top:1rem">${favBtn('k:'+k.id,k.name)}${cmpBtn(k.id)}<button class="ib" data-act="share" data-t="${esc(k.name)}" data-u="#/kurum/${k.id}" aria-label="Paylaş">${ic('share')}</button><button class="ib" data-act="print" aria-label="Yazdır">${ic('print')}</button></div>
+ <a class="btn p" style="width:100%;margin-top:1rem" href="#/basvurularim?kurum=${encodeURIComponent(k.name)}">${ic('plus')} Başvurularıma ekle</a>
+ <button class="btn o" style="width:100%;margin-top:.6rem" data-act="feedback" data-ctx="${esc(k.name)}">${ic('flag')} Bilgi güncel değil mi? Bildir</button></div>${DISC}</aside></div></div>`;
+ return {title:k.name,html};
+}
+
+/* ---- Başvuru Rehberi ---- */
+function pRehber(q){
+ const g=GR[q.get('g')]||REHBERLER[0];const chk=ST.chk[g.id]||[];
+ const done=g.docs.filter((_,i)=>chk[i]).length;
+ const html=pageHead('Başvuru sürecinde ne yapman gerektiğini bil.','Adım adım rehberler ve etkileşimli hazırlık listeleri. Resmî belge listesi için kurumun sayfasına bak.',[['Başvuru Rehberi']])+`<div class="wrap pbody"><div class="split"><aside class="side card"><div class="tabs" role="tablist" aria-label="Rehberler">${REHBERLER.map(x=>`<button role="tab" aria-selected="${x.id===g.id}" data-act="rehber" data-id="${x.id}">${ic(x.ic)} ${esc(x.n)}</button>`).join('')}</div></aside>
+ <div id="gbody"><div class="card"><div class="row"><h2 style="margin:0">${esc(g.n)} rehberi</h2><span class="sp"></span>${favBtn('g:'+g.id,g.n)}<button class="ib" data-act="share" data-t="${esc(g.n)} rehberi" data-u="#/basvuru-rehberi?g=${g.id}" aria-label="Paylaş">${ic('share')}</button><button class="ib" data-act="print" aria-label="Yazdır veya PDF olarak kaydet" title="Yazdır / PDF">${ic('print')}</button></div>
+ <h3 style="margin-top:1.4rem">Adımlar</h3><ol class="stlist">${g.steps.map(s=>`<li><span>${esc(s)}</span></li>`).join('')}</ol>
+ <h3>Hazırlık kontrol listesi</h3><p style="color:var(--muted);font-size:.9rem">Genel bir hazırlık listesidir; kurumun istediği resmî belgeler başvuru sayfasında yazar.</p>
+ <div class="row" style="margin-bottom:.6rem"><b id="gprog">${done}/${g.docs.length} tamamlandı</b></div><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${g.docs.length}" aria-valuenow="${done}" id="gbar"><i style="width:${done/g.docs.length*100}%"></i></div>
+ <ul class="cl" style="margin-top:1rem">${g.docs.map((d,i)=>`<li><label><input type="checkbox" data-act="chk" data-g="${g.id}" data-i="${i}" ${chk[i]?'checked':''}><span>${esc(d)}</span></label></li>`).join('')}</ul>
+ <div class="note g" style="margin-top:1rem">${esc(g.note)}</div>
+ <h3 style="margin-top:1.4rem">Resmî bağlantılar</h3>${g.kurum.map(id=>{const k=KUR[id];const main=k.services.find(s=>s.k==='basvuru')||k.services[0];return `<div class="svc"><div><b>${esc(k.name)}</b><br><small>${esc(main.n)}</small></div><div class="row"><a class="btn o s" href="#/kurum/${k.id}">Kurum sayfası</a>${ext(main.u,'Resmî sayfa','btn t s')}</div></div>`}).join('')}
+ ${g.id==='sosyal-yardim'?`<div class="svc"><div><b>ASHB Hizmetler ve Başvuru Rehberi</b><br><small>Resmî rehber</small></div>${ext(U.rehber,'Aç','btn t s')}</div>`:''}
+ <div class="row" style="margin-top:1rem"><a class="btn p" href="#/basvurularim?ad=${encodeURIComponent(g.n)}">${ic('plus')} Başvurularıma ekle</a><button class="btn o" data-act="feedback" data-ctx="${esc(g.n)} rehberi">${ic('flag')} Bilgi güncel değil mi?</button></div></div></div></div></div>`;
+ return {title:g.n+' rehberi',html};
+}
+
+/* ---- Başvurularım ---- */
+function appDays(a){if(!a.tarih)return null;return Math.ceil((pd(a.tarih)-sod(new Date()))/864e5)}
+function dayTag(a){const d=appDays(a);if(d===null)return '';if(a.durum>=2)return `<span class="tg gr">${fmtD(pd(a.tarih))}</span>`;if(d<0)return `<span class="tg gr">Süresi geçti · ${fmtD(pd(a.tarih))}</span>`;return `<span class="tg ${d<=7?'c':'g'}">${d===0?'Son gün bugün':d+' gün kaldı'} · ${fmtD(pd(a.tarih))}</span>`}
+function pApps(q){
+ const pre={kurum:q.get('kurum')||'',ad:q.get('ad')||'',tarih:q.get('tarih')||''};
+ const html=pageHead('Başvurularım','Kendi başvurularını ekle, durumlarını güncelle, son tarihleri takip et. Veriler yalnızca bu tarayıcıda (localStorage) saklanır; hesap veya sunucu yoktur.',[['Başvurularım']])+`<div class="wrap pbody"><div id="appstats"></div>
+ <div class="split" style="margin-top:1.4rem"><aside class="side card"><h3 id="ftitle">Yeni başvuru ekle</h3><form id="af" novalidate><input type="hidden" id="aid">
+ <div class="fg"><label for="ak">Kurum adı</label><input id="ak" type="text" list="klist" required value="${esc(pre.kurum)}" maxlength="120"><datalist id="klist">${KURUMLAR.map(k=>`<option value="${esc(k.name)}">`).join('')}</datalist></div>
+ <div class="fg"><label for="an">Başvuru adı</label><input id="an" type="text" required value="${esc(pre.ad)}" maxlength="140"></div>
+ <div class="row2"><div class="fg"><label for="at">Son tarih</label><input id="at" type="date" value="${esc(pre.tarih)}"></div><div class="fg"><label for="ad">Durum</label><select id="ad">${DUR.map((d,i)=>`<option value="${i}">${d}</option>`).join('')}</select></div></div>
+ <div class="fg"><label for="ano">Notun</label><textarea id="ano" rows="3" maxlength="400" placeholder="ör. belgeleri hazırla"></textarea></div>
+ <div class="note" style="font-size:.82rem;margin-bottom:1rem">T.C. kimlik no, şifre, banka veya sağlık bilgisi yazma.</div>
+ <div class="row"><button class="btn p" type="submit">${ic('check')} <span id="fbtn">Kaydet</span></button><button class="btn o" type="button" id="fcancel" hidden>Vazgeç</button></div><p id="aerr" role="alert" style="color:var(--coral-d);font-weight:700"></p></form>
+ <hr style="border:0;border-top:1px solid var(--line);margin:1rem 0"><div class="row"><button class="btn o s" data-act="exp">${ic('download')} Dışa aktar</button><label class="btn o s" style="cursor:pointer">${ic('upload')} İçe aktar<input type="file" id="imp" accept="application/json" class="sr"></label></div></aside>
+ <div><div class="kan" id="kan" tabindex="0" aria-label="Başvuru durumları (yatay kaydırılır)"></div></div></div>
+ <section style="margin-top:2rem"><h2>Zaman çizelgesi</h2><div class="tl" id="tl" tabindex="0"></div></section>
+ <section style="margin-top:1rem"><h2>Takvim görünümü</h2><div class="card"><div id="appcal"></div></div></section></div>`;
+ return {title:'Başvurularım',html,after(){drawApps();
+  $('#af').addEventListener('submit',e=>{e.preventDefault();
+   const k=$('#ak').value.trim(),n=$('#an').value.trim(),t=$('#at').value,d=+$('#ad').value,no=$('#ano').value.trim(),err=$('#aerr');
+   if(!k||!n){err.textContent='Kurum adı ve başvuru adı zorunludur.';return}
+   if([k,n,no].some(f=>/(?<!\d)\d{11}(?!\d)/.test(f.replace(/[\s.\-]/g,'')))||/(sifre|şifre|iban|parola)/i.test(k+' '+n+' '+no)){err.textContent='Kimlik numarası, şifre veya banka bilgisi gibi hassas veri yazma. Lütfen kaldır.';return}
+   err.textContent='';const id=$('#aid').value;
+   if(id){const a=ST.apps.find(x=>x.id===id);Object.assign(a,{kurum:k,ad:n,tarih:t,durum:d,not:no});toast('Başvuru güncellendi')}
+   else{ST.apps.push({id:'a'+Date.now().toString(36),kurum:k,ad:n,tarih:t,durum:d,not:no});toast('Başvuru eklendi')}
+   saveApps();e.target.reset();$('#aid').value='';$('#ftitle').textContent='Yeni başvuru ekle';$('#fbtn').textContent='Kaydet';$('#fcancel').hidden=true;drawApps();history.replaceState(null,'','#/basvurularim');
+  });
+  $('#fcancel').onclick=()=>{$('#af').reset();$('#aid').value='';$('#ftitle').textContent='Yeni başvuru ekle';$('#fbtn').textContent='Kaydet';$('#fcancel').hidden=true};
+  $('#imp').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);if(!Array.isArray(d))throw 0;const ok=d.filter(x=>x&&typeof x.kurum==='string'&&typeof x.ad==='string').map(x=>({id:'a'+Math.random().toString(36).slice(2,9),kurum:x.kurum.slice(0,120),ad:x.ad.slice(0,140),tarih:/^\d{4}-\d\d-\d\d$/.test(x.tarih||'')?x.tarih:'',durum:Math.min(4,Math.max(0,+x.durum||0)),not:String(x.not||'').slice(0,400)}));ST.apps.push(...ok);saveApps();drawApps();toast(ok.length+' başvuru içe aktarıldı')}catch(err){toast('Dosya okunamadı: geçerli bir dışa aktarım dosyası seç.')}};r.readAsText(f);e.target.value=''};
+ }};
+}
+function drawApps(){
+ const A=ST.apps;
+ $('#appstats').innerHTML=`<div class="card"><div class="row"><h2 style="margin:0;font-size:1.3rem">Genel durum</h2><span class="sp"></span><span class="tg">${A.length} başvuru</span></div><div class="steps5" style="margin:1rem 0">${DUR.map((d,i)=>`<i class="${A.some(a=>a.durum===i)?'on':''}" title="${d}"></i>`).join('')}</div>${DUR.map((d,i)=>{const n=A.filter(a=>a.durum===i).length;return `<div class="hbar"><span>${d}</span><span class="tr"><i data-w="${A.length?Math.round(n/A.length*100):0}"></i></span><b>${n}</b></div>`}).join('')}${A.length?'':'<p style="color:var(--muted)">Henüz başvuru eklemedin. Soldaki formla başla veya bir rehberden "Başvurularıma ekle"yi kullan.</p>'}</div>`;
+ $('#kan').innerHTML=DUR.map((d,i)=>{const list=A.filter(a=>a.durum===i);return `<div class="col" aria-label="${d}"><h4>${d}<span class="tg">${list.length}</span></h4>${list.map(a=>`<div class="ac"><b>${esc(a.ad)}</b><span style="color:var(--muted)">${esc(a.kurum)}</span><div style="margin:.4rem 0">${dayTag(a)}</div>${a.not?`<p style="font-size:.82rem;margin:.3rem 0">${esc(a.not)}</p>`:''}<div class="steps5" aria-hidden="true">${DUR.map((_,j)=>`<i class="${j<=a.durum?'on':''}"></i>`).join('')}</div><label class="sr" for="s${a.id}">Durum</label><select id="s${a.id}" data-act="astat" data-id="${a.id}">${DUR.map((x,j)=>`<option value="${j}" ${j===a.durum?'selected':''}>${x}</option>`).join('')}</select><div class="row" style="margin-top:.5rem"><button class="btn o s" data-act="aedit" data-id="${a.id}">Düzenle</button><button class="btn o s" data-act="adel" data-id="${a.id}">${ic('trash')} Sil</button></div></div>`).join('')||'<p style="color:var(--muted);font-size:.85rem;padding:.4rem">Bu durumda başvuru yok.</p>'}</div>`}).join('');
+ const dated=A.filter(a=>a.tarih).sort((a,b)=>a.tarih.localeCompare(b.tarih));
+ $('#tl').innerHTML=dated.length?dated.map(a=>{const d=appDays(a);return `<div class="tli ${d<0||a.durum>=2?'late':d<=7?'soon':''}"><div class="card"><b>${fmtD(pd(a.tarih))}</b><br>${esc(a.ad)}<br><small>${esc(a.kurum)} · ${DUR[a.durum]}</small></div></div>`}).join(''):'<p style="color:var(--muted)">Son tarihli bir başvuru eklediğinde burada yatay zaman çizelgesi görünür.</p>';
+ calWidget('appcal',()=>ST.apps.filter(a=>a.tarih).map(a=>({id:'a_'+a.id,t:a.ad,kurum:a.kurum,cat:'',s:'',e:a.tarih,url:'',src:'Senin kaydın',mine:true})),false);
+ animateBars();
+}
+
+/* ---- Haklarımı Bil ---- */
+function pHaklar(q){
+ const open=q.get('h');
+ const flips=[['Sosyal inceleme nedir?','Kişinin veya ailenin yaşam koşullarının görüşme ve değerlendirmeyle ortaya konulmasıdır. Kesin hak kazanma garantisi vermez.'],['Evde bakım hizmeti nedir?','Bakım ihtiyacı olan kişilerin evlerinde desteklenmesine yönelik hizmettir. Engelliler için e-Devlet ön başvurusu vardır; sonuç yetkili birimin değerlendirmesine bağlıdır.'],['Sosyal hizmet merkezi ne yapar?','Aile, çocuk, engelli ve yaşlılara yönelik sosyal hizmetleri yerelde yürüten birimdir. İletişim bilgileri resmî dizindedir.']];
+ const html=pageHead('Haklarını bilmek, doğru desteğe ulaşmanın ilk adımıdır.','Sade ve anlaşılır bilgi. Hukuki ve idari konularda kesin hüküm vermeyiz; resmî kaynağa yönlendiririz.',[['Haklarımı Bil']])+`<div class="wrap pbody"><div class="card" style="margin-bottom:1.4rem"><h2>Bilgi kartları <small style="font-size:.8rem;color:var(--muted)">(çevirmek için tıkla)</small></h2><div class="hlist">${flips.map((f,i)=>`<button class="flip" aria-pressed="false" data-act="flip" aria-label="Kartı çevir: ${esc(f[0])}"><div class="in2"><div class="fc fr"><h3>${esc(f[0])}</h3><span>Cevap için dokun ${ic('arrow')}</span></div><div class="fc bk"><p style="margin:0">${esc(f[1])}</p></div></div></button>`).join('')}</div></div>
+ ${DISC}<div class="grid" style="margin-top:1.4rem;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr))">${HAKLAR.map(h=>`<article class="card reveal" id="h-${h.id}"><div class="row"><span class="tg">${ic('book')} Konu</span><span class="sp"></span>${favBtn('h:'+h.id,h.n)}</div><h3 style="margin-top:.6rem">${esc(h.n)}</h3><p>${esc(h.s)}</p>
+  <details ${open===h.id?'open':''}><summary style="cursor:pointer;font-weight:800;color:var(--teal-d)">Detaylı bilgi</summary><p style="margin-top:.6rem">${esc(h.d)}</p><p style="font-size:.85rem"><b>İlgili kurumlar:</b> ${h.k.map(id=>`<a href="#/kurum/${id}">${esc(KUR[id].short)}</a>`).join(', ')}</p><div class="row">${ext(h.src,'Resmî kaynak','btn t s')}<a class="btn o s" href="#/basvuru-rehberi?g=${h.g}">İlgili başvuru rehberi</a></div><p style="font-size:.78rem;color:var(--muted);margin-top:.6rem">Son kontrol: ${SON_KONTROL}. Güncel hukuki bilgi için resmî mevzuata bak.</p></details></article>`).join('')}</div></div>`;
+ return {title:'Haklarımı Bil',html,after(){if(open){const e=$('#h-'+open);e&&setTimeout(()=>e.scrollIntoView({behavior:'smooth',block:'center'}),150)}}};
+}
+
+/* ---- Takvim ---- */
+function pTakvim(){
+ const list=[...TAKVIM].sort((a,b)=>pd(a.e)-pd(b.e));
+ const html=pageHead('Destek Takvimi','Yalnızca resmî duyurularla doğrulanmış tarihler gösterilir. Tarihi doğrulanmamış hiçbir programa tarih eklenmez; süresi geçenler güncel gibi gösterilmez.',[['Destek Takvimi']])+`<div class="wrap pbody"><div class="split c340"><div class="card"><div id="bigcal"></div></div><aside class="side"><div class="card"><h3>Başvuru listesi</h3>${list.map(e=>{const s=evStatus(e);return `<div class="svc" style="display:block"><div class="row"><b>${esc(e.t)}</b></div><div class="row" style="margin:.3rem 0"><span class="tg ${s.c}">${s.l}</span><span class="tg">${esc(CAT[e.cat].n)}</span></div><small>${e.s?fmtD(pd(e.s))+' – ':'Bitiş: '}${fmtD(pd(e.e))} · ${esc(KUR[e.kurum].name)}</small><div class="row" style="margin-top:.4rem"><button class="btn o s" data-act="evt" data-id="${e.id}">Ayrıntı</button>${ext(e.url,'Resmî','btn t s')}</div></div>`}).join('')}</div><div class="note"><b>Tarihi olmayan programlar:</b> Diğer kurumların (ör. SYDV yardımları, İŞKUR kursları) başvuruları yıl boyu ya da duyuruya göre açılır; doğrulanmış tarih olmadığı için takvime konmadı. Bilgi için ilgili <a href="#/kurum-rehberi">kurum sayfasına</a> bak. Son kontrol: ${SON_KONTROL}.</div></aside></div></div>`;
+ return {title:'Destek Takvimi',html,after(){calWidget('bigcal',()=>TAKVIM,false)}};
+}
+
+/* ---- Yakınımda ---- */
+function pNear(q){
+ const sel=q.get('il')||'';
+ const html=pageHead('Yakınımdaki Destek Noktaları','İlini seç; resmî birim dizinlerine ve harita aramalarına ulaş. Adresi doğrulanmamış hiçbir kurum haritada işaretlenmez.',[['Yakınımdaki Destek Noktaları']])+`<div class="wrap pbody"><div class="card"><label class="lab" for="il">Şehir seç (konum izni gerekmez)</label><select id="il" style="max-width:340px"><option value="">Şehir seç…</option>${ILLER.map(c=>`<option ${sel===c?'selected':''}>${c}</option>`).join('')}</select></div><div id="nres" style="margin-top:1.4rem"></div>
+ <div class="note" style="margin-top:1.4rem"><b>Neden işaretli harita yok?</b> Adres ve telefonlar kurumların resmî dizinlerinde il il yayımlanır ve değişebilir. Doğrulanmamış adresi yanlış göstermek yerine seni doğrudan güncel resmî listeye gönderiyoruz.</div></div>`;
+ return {title:'Yakınımdaki Destek Noktaları',html,after(){
+  const draw=()=>{const c=$('#il').value,box=$('#nres');if(!c){box.innerHTML='<div class="card empty"><div class="big" aria-hidden="true">🗺️</div><h3>Başlamak için bir şehir seç</h3></div>';return}
+   const mq=t=>encodeURIComponent(t+' '+c);
+   const dirs=[['Sosyal Hizmet Merkezleri (SHM)',U.shmDir,'Aile, çocuk, engelli ve yaşlılara yönelik yerel hizmetler.','Sosyal Hizmet Merkezi'],['Sosyal Yardımlaşma ve Dayanışma Vakıfları (SYDV)',U.sydvDir,'Sosyal yardım başvurusu için yerel birimler.','Sosyal Yardımlaşma ve Dayanışma Vakfı'],['Şiddet Önleme ve İzleme Merkezleri (ŞÖNİM)',U.sonimDir,'Şiddetten korunma ve destek. Acil durumda 112.','Şiddet Önleme ve İzleme Merkezi'],['Aile ve Sosyal Hizmetler İl Müdürlükleri',U.tasraDir,'Her ilin il müdürlüğü iletişim bilgileri.','Aile ve Sosyal Hizmetler İl Müdürlüğü']];
+   box.innerHTML=`<h2>${esc(c)} için resmî dizinler</h2><div class="grid">${dirs.map(d=>`<div class="card lift"><h3>${d[0]}</h3><p>${d[2]}</p><div class="row">${ext(d[1],'Resmî dizini aç','btn t s')}<a class="btn o s" href="https://www.openstreetmap.org/search?query=${mq(d[3])}" target="_blank" rel="noopener noreferrer">${ic('map')} OpenStreetMap'te ara<span class="sr"> (yeni sekmede açılır)</span></a><a class="btn o s" href="https://www.google.com/maps/search/?api=1&query=${mq(d[3])}" target="_blank" rel="noopener noreferrer">Google Haritalar<span class="sr"> (yeni sekmede açılır)</span></a></div></div>`).join('')}</div>
+   <h3 style="margin-top:1.6rem">${esc(c)} ve çevresinde geçerli kayıtlar</h3><div class="grid">${KURUMLAR.filter(k=>k.city===c).map(k=>kurumCard(k)).join('')||`<div class="card" style="grid-column:1/-1"><p>${esc(c)} için bu platformda şehre özel doğrulanmış bir kurum kaydı yok. Belediyenin sosyal hizmetler birimi için belediyenin resmî sitesine bak; yukarıdaki dizinler her ilde geçerlidir.</p></div>`}</div>
+   <div class="row" style="margin-top:1rem"><a class="btn o" href="#/kurum-rehberi">Türkiye geneli kurumlar</a><a class="btn o" href="#/acil">Resmî yardım hatları</a></div>`;revealAll()};
+  $('#il').onchange=()=>{history.replaceState(null,'','#/yakinimda'+($('#il').value?'?il='+encodeURIComponent($('#il').value):''));draw()};draw();
+ }};
+}
+
+/* ---- Gönüllü Ol ---- */
+const GF={cat:'',city:''};
+function pGonullu(){
+ const html=pageHead('İyiliğin bir parçası ol.','Gönüllülük fırsatlarını keşfet. Burada başvuru yapılmaz; kurumun resmî sayfasına yönlendirilirsin.',[['Gönüllü Ol']])+`<div class="wrap pbody"><div class="card"><div class="row" role="group" aria-label="İlgi alanı"><button class="cpill" data-act="gcat" data-v="" aria-pressed="${GF.cat===''}">Tümü</button>${GCAT.map(c=>`<button class="cpill" data-act="gcat" data-v="${c[0]}" aria-pressed="${GF.cat===c[0]}">${c[1]}</button>`).join('')}</div><div class="row" style="margin-top:1rem"><label class="lab" for="gc" style="margin:0">Şehir</label><select id="gc" style="max-width:260px"><option value="">Tümü (Türkiye geneli)</option>${ILLER.map(c=>`<option ${GF.city===c?'selected':''}>${c}</option>`).join('')}</select></div></div><div id="gres" style="margin-top:1.4rem"></div></div>`;
+ return {title:'Gönüllü Ol',html,after(){
+  const draw=()=>{let r=GONULLU.filter(g=>(!GF.cat||g.cats.includes(GF.cat))&&(!GF.city||g.city==='Türkiye geneli'||g.city===GF.city));
+   $('#gres').innerHTML=r.length?`<div class="grid">${r.map(g=>`<article class="card lift reveal"><div class="row"><span class="tg g">${ic('sprout')} ${esc(g.alan)}</span></div><h3 style="margin-top:.6rem">${esc(g.n)}</h3><div class="kv" style="font-size:.88rem"><div><small>Katılım koşulları</small>${esc(g.kosul)}</div><div><small>Yaş sınırı</small>${esc(g.yas)}</div><div><small>Şehir</small>${esc(g.city)}</div><div><small>Kaynak tarihi</small>${SON_KONTROL}</div></div><div class="act" style="margin-top:1rem">${ext(g.url,'Resmî sayfaya git','btn t s')}${favBtn('v:'+g.id,g.n)}</div></article>`).join('')}</div>`
+   :`<div class="card empty"><div class="big" aria-hidden="true">🌱</div><h3>Bu alanda henüz doğrulanmış bir kurum eklemedik</h3><p>Uydurma kayıt göstermiyoruz. Genel gönüllülük platformlarına bakabilirsin:</p><div class="row" style="justify-content:center">${ext(U.gy,'Gönüllü Yüz Bİz','btn t')}${ext(U.iyilik,'İyilik Var','btn t')}<button class="btn o" data-act="feedback" data-ctx="Gönüllülük önerisi">Kurum öner</button></div></div>`;
+   revealAll()};
+  draw();window._drawG=draw;$('#gc').onchange=e=>{GF.city=e.target.value;draw()};
+ }};
+}
+
+/* ---- Karşılaştır / Favoriler ---- */
+function pCompare(){
+ const ks=ST.cmp.map(id=>KUR[id]).filter(Boolean);
+ const html=pageHead('Karşılaştır','2–3 kurumu veya hizmeti yan yana incele.',[['Karşılaştır']])+`<div class="wrap pbody">${ks.length<2?`<div class="card empty"><div class="big" aria-hidden="true">⚖️</div><h2>Karşılaştırmak için en az 2 kurum seç</h2><p>Kurum kartlarındaki "Karşılaştır" düğmesini kullan (en fazla 3).</p><a class="btn p" href="#/kurum-rehberi">Kurum Rehberi</a></div>`:`<div class="card cmp"><table><caption class="sr">Kurum karşılaştırma tablosu</caption><thead><tr><th scope="col">Özellik</th>${ks.map(k=>`<th scope="col" style="position:static;background:var(--navy);color:#fff;text-transform:none;font-size:1rem">${esc(k.name)}</th>`).join('')}</tr></thead><tbody>
+ ${[['Kimler başvurabilir?',k=>k.aud.map(a=>AUD[a]).join(', ')],['Başvuru koşulları',k=>k.cond],['Destek türü',k=>k.kinds.map(x=>KIND[x]).join(', ')],['Başvuru tarihi',k=>{const e=nextDate(k);return e?e.t+': '+(e.s?fmtD(pd(e.s))+' – ':'bitiş ')+fmtD(pd(e.e)):'Doğrulanmış tarih yok'}],['Başvuru yöntemi',k=>k.methods.join(', ')],['Şehir',k=>k.city],['Son kontrol',()=>SON_KONTROL]].map(r=>`<tr><th scope="row">${r[0]}</th>${ks.map(k=>`<td>${esc(r[1](k))}</td>`).join('')}</tr>`).join('')}
+ <tr><th scope="row">Resmî site</th>${ks.map(k=>`<td>${ext(k.site,'Aç','btn t s')}</td>`).join('')}</tr><tr><th scope="row">İşlem</th>${ks.map(k=>`<td><button class="btn o s" data-act="cmp" data-id="${k.id}">Çıkar</button></td>`).join('')}</tr></tbody></table></div>`}</div>`;
+ return {title:'Karşılaştır',html};
+}
+function pFav(){
+ const ids=[...ST.fav];const ks=ids.filter(i=>i.startsWith('k:')).map(i=>KUR[i.slice(2)]).filter(Boolean),gs=ids.filter(i=>i.startsWith('g:')).map(i=>GR[i.slice(2)]).filter(Boolean),hs=ids.filter(i=>i.startsWith('h:')).map(i=>HAKLAR.find(h=>h.id===i.slice(2))).filter(Boolean),vs=ids.filter(i=>i.startsWith('v:')).map(i=>GONULLU.find(h=>h.id===i.slice(2))).filter(Boolean);
+ const total=ks.length+gs.length+hs.length+vs.length;
+ const html=pageHead('Favorilerim','Kaydettiklerin yalnızca bu tarayıcıda saklanır.',[['Favorilerim']])+`<div class="wrap pbody">${total?'':`<div class="card empty"><div class="big" aria-hidden="true">⭐</div><h2>Henüz favorin yok</h2><p>Kurumlara, rehberlere ve konulara yıldız ekleyebilirsin.</p><a class="btn p" href="#/kurum-rehberi">Kurumlara göz at</a></div>`}
+ ${ks.length?`<h2>Kurumlar</h2><div class="grid">${ks.map(k=>kurumCard(k)).join('')}</div>`:''}${gs.length?`<h2 style="margin-top:2rem">Rehberler</h2><div class="grid">${gs.map(g=>`<div class="card lift"><h3>${esc(g.n)}</h3><div class="act"><a class="btn p s" href="#/basvuru-rehberi?g=${g.id}">Rehberi aç</a>${favBtn('g:'+g.id,g.n)}</div></div>`).join('')}</div>`:''}${hs.length?`<h2 style="margin-top:2rem">Hak konuları</h2><div class="grid">${hs.map(h=>`<div class="card lift"><h3>${esc(h.n)}</h3><p>${esc(h.s)}</p><div class="act"><a class="btn p s" href="#/haklarimi-bil?h=${h.id}">Aç</a>${favBtn('h:'+h.id,h.n)}</div></div>`).join('')}</div>`:''}${vs.length?`<h2 style="margin-top:2rem">Gönüllülük</h2><div class="grid">${vs.map(g=>`<div class="card lift"><h3>${esc(g.n)}</h3><div class="act">${ext(g.url,'Resmî sayfa','btn t s')}${favBtn('v:'+g.id,g.n)}</div></div>`).join('')}</div>`:''}</div>`;
+ return {title:'Favorilerim',html};
+}
+
+/* ---- SSS, Hakkımızda, Kaynaklar, Gizlilik, Erişilebilirlik, İletişim, Acil ---- */
+const SSS=[
+['Sosyal yardım almak için nereye başvurulur?',`Sosyal yardım başvuruları e-Devlet'teki Sosyal Yardım Başvuru Hizmeti ya da bulunduğun yerdeki SYDV üzerinden yapılabilir. Ayrıntı: <a href="#/basvuru-rehberi?g=sosyal-yardim">Sosyal yardım rehberi</a>. Başvurunun sonucu bu sitede değil, yetkili kurumlarca belirlenir.`],
+['Üniversite bursları nereden takip edilir?',`KYK (e-Devlet), TEV (Obigenç), bazı belediyeler (ör. İBB) ve kendi üniversiten burs duyuruları yayımlar. Doğrulanmış tarihler için <a href="#/takvim">Destek Takvimi</a>'ne bak.`],
+['Öğrenci belgesi nasıl alınır?',`Öğrenci belgesi genellikle e-Devlet üzerinden ya da okulunun öğrenci işleri biriminden alınır; hangi yolun geçerli olduğunu okulunun duyurusundan doğrula. Bu sitede belge verilmez veya istenmez. <a href="#/kurum/edevlet">e-Devlet sayfası</a>`],
+['Sosyal Yardımlaşma ve Dayanışma Vakfı nedir?',`İhtiyaç sahibi kişilere sosyal yardım sağlayan yerel birimlerdir. İletişim dizini için <a href="#/kurum/sydv">SYDV sayfası</a>.`],
+['Engelli bireyler hangi desteklerden yararlanabilir?',`Engelli kimlik kartı, evde bakım ön başvurusu ve yerel sosyal hizmet merkezleri başlıca başlangıç noktalarıdır. Kesin liste ve koşullar için resmî sayfalar: <a href="#/haklarimi-bil?h=engelli">Engelli hakları</a>.`],
+['Koruyucu aile olmak için nereye başvurulur?',`Resmî koruyucu aile sayfasından şartlara bakılır ve e-Devlet üzerinden ilk görüşme talebi oluşturulabilir. <a href="#/kurum/koruyucu">Koruyucu aile</a>`],
+['Gönüllülük için hangi kurumlarla iletişime geçilir?',`AFAD, Kızılay, Gönüllü Yüz Bİz, Yeşilay, TEMA gibi kuruluşların kendi sayfalarından. <a href="#/gonullu-ol">Gönüllü Ol</a>`],
+['Başvuru belgeleri nereden öğrenilir?',`Her kurumun kendi başvuru sayfasından ve duyurusundan. Rehberlerimizdeki liste genel bir hazırlık listesidir; resmî liste yerine geçmez.`],
+['Bu site resmî bir kurum mu?',`Hayır. Bağımsız bir bilgilendirme ve yönlendirme platformudur; başvuru almaz, hak kazanma kararı vermez, acil durum işlemi yapmaz.`],
+['Kişisel verilerim saklanıyor mu?',`Hiçbir sunucuya veri gönderilmez. Favoriler, başvuru notları ve ayarlar yalnızca senin tarayıcında saklanır. <a href="#/gizlilik">Gizlilik</a>`]];
+function pSSS(){
+ return {title:'Sık Sorulan Sorular',html:pageHead('Sık sorulan sorular','Kısa cevaplar ve doğru yönlendirmeler.',[['SSS']])+`<div class="wrap pbody" style="max-width:860px">${SSS.map((q,i)=>`<details class="q reveal"><summary>${esc(q[0])}${ic('down')}</summary><div class="a">${q[1]}</div></details>`).join('')}<div class="card" style="margin-top:1.4rem">Cevabı bulamadın mı? <a href="#/iletisim">İletişim / geri bildirim</a> veya <a href="#/acil">resmî hatlar</a>.</div></div>`};
+}
+function pAbout(){
+ return {title:'Hakkımızda',html:pageHead('Hakkımızda','',[['Hakkımızda']])+`<div class="wrap pbody"><div class="dgrid"><div class="card" style="font-size:1.1rem"><p>Bir insanın ihtiyaç duyduğu desteğe ulaşamaması, o desteğin olmadığı anlamına gelmez. Bazen doğru kurumu bulmak, bazen hangi hakka sahip olduğunu öğrenmek, bazen de ilk adımı nereden atacağını bilmek zordur.</p><p>Bir Çıkış Yolu Var, sosyal desteklere ve haklara erişimi kolaylaştırmak amacıyla oluşturulmuş bağımsız bir bilgilendirme ve yönlendirme platformudur.</p><p>Amacımız insanların ihtiyaç duydukları bilgiye daha kolay ulaşmasını sağlamak, farklı kurumların sunduğu hizmetleri anlaşılır hâle getirmek ve sosyal destek mekanizmalarıyla bireyler arasında bir köprü oluşturmaktır.</p><p><b>Çünkü doğru bilgiye erişmek de bir ihtiyaçtır.</b></p><p class="quote" style="text-align:left;margin:1.4rem 0 0;font-size:1.2rem">“Çünkü bazen bir insanın ihtiyacı olan tek şey, nereden başlayacağını bilmektir.”</p></div><aside class="side"><div class="card"><h3>İlkelerimiz</h3><ul class="cl">${['Resmî kaynaklara bağlan','Tarih ve koşul uydurma','Hak kazanma kararı verme','Hassas veri isteme','Acil durumda resmî kanala yönlendir'].map(x=>`<li><label style="cursor:default">${ic('check')}<span>${x}</span></label></li>`).join('')}</ul></div>${DISC}</aside></div></div>`};
+}
+function pSources(){
+ const links=allLinks();
+ return {title:'Kaynaklarımız',html:pageHead('Kaynaklarımız','Bu sitedeki her bağlantı resmî ya da ilgili kurumun kendi sayfasına gider. Son kaynak kontrolü: '+SON_KONTROL+'.',[['Kaynaklarımız']])+`<div class="wrap pbody"><div class="split c2"><div class="card"><h3>Kategorilere göre kayıt</h3>${catBars()}</div><div class="card"><h3>Kurum türlerine göre kayıt</h3>${typeBars()}</div></div>
+ <div class="card" style="margin-top:1.4rem"><div class="row"><h2 style="margin:0">Bağlantı denetimi <small style="font-size:.85rem;color:var(--muted)">(${links.length} bağlantı)</small></h2><span class="sp"></span><button class="btn p" data-act="check">${ic('check')} Bağlantıları denetle</button></div><p style="color:var(--muted);font-size:.9rem">Denetim, tarayıcından her adrese ulaşılıp ulaşılmadığına bakar. Tarayıcı güvenliği nedeniyle sayfa içeriğini okuyamaz; "yanıt alındı" yalnızca adresin cevap verdiğini gösterir. Asıl doğrulama kaynak sayfasının açılıp içeriğin doğru olmasıdır — "Aç" ile bakabilirsin.</p><div id="lklist">${links.map((l,i)=>`<div class="lk"><b>${esc(l.l)}</b><span class="u">${esc(l.u)}</span><span class="st" id="lk${i}" aria-live="polite"></span>${ext(l.u,'Aç','btn o s')}</div>`).join('')}</div></div>
+ <div class="card" style="margin-top:1.4rem"><h3>Veriyi güncelleme</h3><p>Kurumlar, hizmetler, takvim ve gönüllülük kayıtları sayfa kodunun başındaki <code>KURUMLAR</code>, <code>TAKVIM</code>, <code>GONULLU</code> dizilerinde tutulur. Yeni kayıt eklemek için aynı alanları (id, name, cats, aud, methods, city, services, site, srcName, srcUrl…) doldurmak yeterlidir. Her kayıt için resmî sayfayı kontrol edip <code>SON_KONTROL</code> tarihini güncelle.</p></div></div>`,after(){window._links=links}};
+}
+function pPrivacy(){
+ return {title:'Gizlilik ve veri güvenliği',html:pageHead('Gizlilik ve veri güvenliği','',[['Gizlilik']])+`<div class="wrap pbody" style="max-width:860px"><div class="card"><h2>Kısaca</h2><ul><li>Bu site <b>hiçbir sunucuya veri göndermez</b>; kullanıcı hesabı yoktur.</li><li>Favoriler, başvuru notları, kontrol listesi ve erişilebilirlik ayarları yalnızca <b>senin tarayıcında</b> (localStorage) saklanır. Tarayıcı verilerini silersen kaybolur.</li><li>T.C. kimlik numarası, şifre, banka, gelir veya sağlık bilgisi <b>istenmez</b>; not alanına yazarsan uyarı alırsın.</li><li>Resmî sayfalara giden bağlantılar yeni sekmede açılır; o sitelerin gizlilik kuralları kendilerine aittir. Giriş bilgilerini yalnızca o resmî sayfaya gir.</li><li>Yazı tipi Google Fonts'tan yüklenir; bu istek tarayıcından yapılır.</li></ul><h3>Verilerini silmek</h3><button class="btn o" data-act="wipe">${ic('trash')} Bu tarayıcıdaki tüm verilerimi sil</button></div></div>`};
+}
+function pAccess(){
+ return {title:'Erişilebilirlik',html:pageHead('Erişilebilirlik','Herkesin kullanabilmesi tasarımın temel parçasıdır.',[['Erişilebilirlik']])+`<div class="wrap pbody" style="max-width:860px"><div class="card"><ul><li>Yazı boyutunu büyütme / küçültme, yüksek kontrast, koyu tema, altı çizili bağlantılar, okumayı kolaylaştıran yazı, hareket azaltma.</li><li>Tam klavye ile gezinme, belirgin odak göstergesi, "içeriğe geç" bağlantısı.</li><li>Ekran okuyucular için etiketler, canlı bölge duyuruları, anlamlı başlık yapısı.</li><li>Sistem "hareketi azalt" tercihine saygı.</li><li>Kısayollar: <kbd>Ctrl</kbd>+<kbd>K</kbd> arama, <kbd>Esc</kbd> pencereleri kapatır.</li></ul><button class="btn p" data-act="a11y">${ic('access')} Erişilebilirlik ayarlarını aç</button></div></div>`};
+}
+function pContact(){
+ return {title:'İletişim',html:pageHead('İletişim ve geri bildirim','Bir bilginin güncel olmadığını mı fark ettin? Bildir.',[['İletişim']])+`<div class="wrap pbody" style="max-width:860px"><div class="card"><p>Bu bağımsız bir bilgilendirme platformudur; başvurunu alamaz ve kişisel destek veremez. Destek için <a href="#/acil">resmî hatlara</a> ulaşabilirsin.</p><button class="btn p" data-act="feedback">${ic('flag')} Geri bildirim / güncel olmayan bilgiyi bildir</button>${ST.fb.length?`<h3 style="margin-top:1.4rem">Bu tarayıcıda kayıtlı bildirimlerin</h3>${ST.fb.map(f=>`<div class="svc"><div><b>${esc(f.ctx||'Genel')}</b><br><small>${esc(f.d)} · ${esc(f.msg)}</small></div></div>`).join('')}`:''}</div></div>`};
+}
+function pEmergency(){
+ const H=[['112','Acil çağrı (ambulans, polis, itfaiye)',null],['183','ALO 183 Sosyal Destek Hattı',U.alo183],['05493810183','ALO 183 işaret dili hattı',U.alo183],['144','ALO 144 Sosyal Yardım Hattı',U.alo144],['115','YEDAM — Yeşilay Danışmanlık',U.yedam],['168','Kızılay Çağrı Merkezi',U.kizilay],['4447587','İŞKUR Çağrı Merkezi',U.iskur],['153','Alo 153 (İstanbul Büyükşehir Belediyesi)',U.ibb],['4440472','ALO GSB (Gençlik ve Spor Bakanlığı)',U.gsb],['4440838','TEV',U.tev]];
+ return {title:'Resmî yardım hatları',html:pageHead('Acil durum ve resmî yardım hatları','Acil bir durumda bu site üzerinden işlem yapılamaz. Doğrudan aşağıdaki resmî hatları ara.',[['Acil durum']])+`<div class="wrap pbody"><div class="note"><b>Tehlikedeysen:</b> önce <a href="tel:112"><b>112</b></a>'yi ara.</div><div class="grid" style="margin-top:1.4rem">${H.map(h=>`<div class="card lift"><div class="big-num">${telTxt(h[0])}</div><p style="margin:.4rem 0 1rem">${esc(h[1])}</p><div class="row"><a class="btn c s" href="tel:${h[0]}">${ic('phone')} Ara</a>${h[2]?ext(h[2],'Resmî sayfa'):''}</div></div>`).join('')}</div>${DISC}</div>`};
+}
+function pNotFound(){return {title:'Sayfa bulunamadı',html:pageHead('Sayfa bulunamadı','Aradığın sayfa yok ya da taşınmış.',[['404']])+`<div class="wrap pbody"><div class="card empty"><div class="big" aria-hidden="true">🧭</div><h2>Yolunu birlikte bulalım</h2><div class="row" style="justify-content:center"><a class="btn p" href="#/">Ana sayfa</a><a class="btn o" href="#/destek-bul">Destek Bul</a><a class="btn o" href="#/kurum-rehberi">Kurum Rehberi</a></div></div></div>`}}
+
+/* ============================================================
+   BÖLÜM 6: ERİŞİLEBİLİRLİK PANELİ, GERİ BİLDİRİM, OLAYLAR, YÖNLENDİRME
+   ============================================================ */
+function a11yHTML(){
+ const s=ST.set,row=(k,l,d)=>`<div class="sw"><div><b>${l}</b><br><small style="color:var(--muted)">${d}</small></div><button class="tgl" data-act="set" data-k="${k}" aria-pressed="${!!s[k]}" aria-label="${l}"></button></div>`;
+ $('#a11y').innerHTML=`<div class="row"><h2 style="margin:0;font-size:1.3rem">Erişilebilirlik</h2><span class="sp"></span><button class="ib" data-act="a11y" aria-label="Paneli kapat">${ic('x')}</button></div>
+ <div class="sw"><div><b>Yazı boyutu</b><br><small style="color:var(--muted)">%${s.fs}</small></div><div class="row"><button class="btn o s" data-act="fs" data-d="-10" aria-label="Yazıyı küçült">A−</button><button class="btn o s" data-act="fs" data-d="10" aria-label="Yazıyı büyüt">A+</button><button class="btn o s" data-act="fs" data-d="0">Sıfırla</button></div></div>
+ ${row('theme','Koyu tema','Göz yorgunluğunu azaltır')}${row('hc','Yüksek kontrast','Siyah-beyaz yüksek kontrast')}${row('ul','Bağlantıların altını çiz','Bağlantıları daha belirgin yapar')}${row('dys','Okumayı kolaylaştır','Geniş harf ve satır aralığı')}${row('nomo','Hareketi azalt','Animasyonları kapatır')}
+ <p style="font-size:.85rem;color:var(--muted);margin-top:1rem">Klavye: Tab ile ilerle, Enter ile aç, Esc ile kapat, Ctrl+K ile ara. Ayarlar bu tarayıcıda saklanır.</p><button class="btn o" style="width:100%" data-act="setreset">Tüm ayarları sıfırla</button>`;
+ const t=$('[data-k=theme]');t&&t.setAttribute('aria-pressed',String(s.theme==='dark'));
+}
+function toggleA11y(force){const p=$('#a11y'),on=force??!p.classList.contains('show');p.classList.toggle('show',on);p.setAttribute('aria-hidden',String(!on));if(on){a11yHTML();setTimeout(()=>p.querySelector('button').focus(),50)}}
+function feedbackModal(ctx){
+ openModal(`<h2>Bilgi güncel değil mi?</h2><p style="color:var(--muted)">Neyin eski veya hatalı olduğunu yaz. Kişisel bilgi yazma. Gerçek bir sunucuya veri gönderilmez: e-posta uygulamanda hazır bir mesaj açılır ya da bu tarayıcıda yerel olarak kaydedilir.</p>
+ <form id="fbf"><div class="fg"><label for="fbc">Konu / kurum</label><input id="fbc" type="text" value="${esc(ctx||'')}" maxlength="140"></div><div class="fg"><label for="fbm">Mesajın</label><textarea id="fbm" rows="4" required maxlength="600"></textarea></div><p id="fbe" role="alert" style="color:var(--coral-d);font-weight:700"></p>
+ <div class="row"><button class="btn p" type="submit" data-m="mail">${ic('share')} E-posta ile hazırla</button><button class="btn o" type="submit" data-m="local">Bu tarayıcıda kaydet (demo)</button></div></form>`);
+ $('#fbf').addEventListener('submit',e=>{e.preventDefault();const m=$('#fbm').value.trim(),c=$('#fbc').value.trim();
+  if(!m){$('#fbe').textContent='Lütfen mesajını yaz.';return}
+  if(/(?<!\d)\d{11}(?!\d)/.test(m.replace(/[\s.\-]/g,''))){$('#fbe').textContent='Kimlik numarası gibi kişisel bilgi yazma.';return}
+  const mode=e.submitter&&e.submitter.dataset.m;
+  if(mode==='mail'){location.href='mailto:'+encodeURIComponent(CONTACT_EMAIL).replace('%40','@')+'?subject='+encodeURIComponent('Bir Çıkış Yolu Var — Güncel olmayan bilgi: '+c)+'&body='+encodeURIComponent(m+'\n\nSayfa: '+location.href);toast('E-posta uygulaman açılıyor…');closeModal()}
+  else{ST.fb.push({ctx:c,msg:m,d:new Date().toLocaleDateString('tr-TR')});store.set('fb',ST.fb);closeModal();toast('Bildirimin bu tarayıcıda kaydedildi. Teşekkürler!')}
+ });
+}
+function confirmModal(msg,onYes){openModal(`<h2>Emin misin?</h2><p>${esc(msg)}</p><div class="row"><button class="btn c" id="cy">Evet, sil</button><button class="btn o" data-act="close">Vazgeç</button></div>`);$('#cy').onclick=()=>{closeModal();onYes()}}
+function shareIt(title,hash){
+ const url=location.href.split('#')[0]+hash;
+ if(navigator.share){navigator.share({title,url}).catch(()=>{})}
+ else{const done=()=>toast('Bağlantı kopyalandı');if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(url).then(done,()=>fallback());else fallback();
+  function fallback(){const t=document.createElement('textarea');t.value=url;document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(e){prompt('Bağlantıyı kopyala:',url)}t.remove()}}
+}
+function updateTray(){
+ const t=$('#tray'),n=ST.cmp.length;t.classList.toggle('show',n>0);
+ t.innerHTML=n?`${ic('scale')}<b>${n}/3 seçildi</b><a class="btn c s" href="#/karsilastir">Karşılaştır</a><button class="btn w s" data-act="cmpclear">Temizle</button>`:'';
+}
+function updateBadges(){
+ const f=$('#favlink');f.innerHTML=ic('star')+(ST.fav.size?`<span class="b">${ST.fav.size}</span>`:'');
+}
+function animateBars(){requestAnimationFrame(()=>$$('.tr i[data-w]').forEach(i=>i.style.width=i.dataset.w+'%'))}
+let io;
+function revealAll(){
+ if(!('IntersectionObserver' in window)){$$('.reveal').forEach(e=>e.classList.add('in'));return}
+ io=io||new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+ $$('.reveal:not(.in)').forEach(e=>io.observe(e));
+}
+function counters(){
+ $$('[data-count]').forEach(el=>{const to=+el.dataset.count;if(ST.set.nomo||matchMedia('(prefers-reduced-motion:reduce)').matches){el.textContent=to;return}
+  const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){o.disconnect();const t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/1200);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}});o.observe(el)});
+}
+const MENU=[['#/','Ana Sayfa','home'],['#/kurum-rehberi','Kurum Rehberi','kurum-rehberi'],['#/basvuru-rehberi','Başvuru Rehberi','basvuru-rehberi'],['#/haklarimi-bil','Haklarımı Bil','haklarimi-bil'],['#/gonullu-ol','Gönüllü Ol','gonullu-ol'],['#/hakkimizda','Hakkımızda','hakkimizda']];
+const MORE=[['#/basvurularim','Başvurularım','check'],['#/takvim','Destek Takvimi','cal'],['#/yakinimda','Yakınımdaki Destek Noktaları','pin'],['#/karsilastir','Karşılaştır','scale'],['#/favoriler','Favorilerim','star'],['#/sss','Sık Sorulan Sorular','info'],['#/acil','Resmî yardım hatları','phone']];
+function buildNav(){
+ $('#menu').innerHTML=MENU.map(m=>`<a class="l ${m[2]==='destek-bul'?'':''}" href="${m[0]}" data-r="${m[2]}">${m[1]}</a>`).join('')+`<div class="dd" id="dd"><button aria-expanded="false" aria-haspopup="true" data-act="dd">Araçlar ${ic('down')}</button><div class="pn">${MORE.map(m=>`<a href="${m[0]}" data-r="${m[0].slice(2)}">${ic(m[2])} ${m[1]}</a>`).join('')}</div></div><a class="btn c" href="#/destek-bul" style="margin-left:.4rem;white-space:nowrap">${ic('search')} Destek Bul</a>`;
+ $$('.ib[data-act=search]').forEach(b=>b.innerHTML=ic('search'));$('[data-act=a11y]').innerHTML=ic('access');$('[data-act=burger]').innerHTML=ic('menu');$('#totop').innerHTML=ic('up');
+}
+function setActive(name){
+ $$('#menu a.l').forEach(a=>{a.dataset.r===name?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+}
+/* Arama penceresi (Ctrl+K) */
+function openSearch(){
+ openModal(`<h2>Ara</h2><form id="gsf" role="search"><label class="sr" for="gsq">Ne konuda destek arıyorsun?</label><input id="gsq" type="search" placeholder="Ne konuda destek arıyorsun?" autocomplete="off"></form><div class="sug" id="gsug" style="position:static;box-shadow:none;max-height:50vh;margin-top:.6rem"></div>`);
+ const i=$('#gsq');i.addEventListener('input',debounce(()=>{$('#gsug').innerHTML=sugHTML(i.value.trim())},80));
+ $('#gsf').addEventListener('submit',e=>{e.preventDefault();const v=i.value.trim();if(v){closeModal();location.hash='#/ara?q='+encodeURIComponent(v)}});
+ $('#gsug').addEventListener('click',e=>{if(e.target.closest('a'))closeModal()});
+}
+/* Bağlantı denetimi */
+async function checkLinks(){
+ const L=window._links||allLinks();let i=0;const btn=$('[data-act=check]');btn.disabled=true;
+ const one=async()=>{while(i<L.length){const n=i++,el=$('#lk'+n);if(!el)continue;el.innerHTML='<span class="spin"></span>';
+  try{const c=new AbortController(),t=setTimeout(()=>c.abort(),9000);await fetch(L[n].u,{mode:'no-cors',cache:'no-store',signal:c.signal});clearTimeout(t);el.className='st ok';el.textContent='✓ yanıt alındı'}catch(e){el.className='st bad';el.textContent='✗ ulaşılamadı'}}};
+ await Promise.all([one(),one(),one(),one()]);btn.disabled=false;
+ const bad=$$('.st.bad').length;toast(bad?bad+' bağlantıya ulaşılamadı (ağınız veya site engellemiş olabilir). Elle "Aç" ile dene.':'Tüm bağlantılar yanıt verdi.');
+}
+
+/* Olay yönetimi (tek noktadan) */
+document.addEventListener('click',e=>{
+ const el=e.target.closest('[data-act]');
+ const dd=$('#dd');if(dd&&!e.target.closest('#dd'))dd.classList.remove('open');
+ if(e.target.closest('#menu a, .ov [data-close]')){$('#menu').classList.remove('open');$('[data-act=burger]').setAttribute('aria-expanded','false');if(e.target.closest('[data-close]'))closeModal()}
+ if(e.target.id==='ov')closeModal();
+ if(!el)return;
+ const act=el.dataset.act,id=el.dataset.id;
+ if(wizAct(act,el))return;
+ switch(act){
+  case 'burger':{const m=$('#menu'),o=m.classList.toggle('open');el.setAttribute('aria-expanded',String(o));break}
+  case 'dd':{const d=$('#dd'),o=d.classList.toggle('open');el.setAttribute('aria-expanded',String(o));break}
+  case 'search':openSearch();break;
+  case 'a11y':toggleA11y();break;
+  case 'close':closeModal();break;
+  case 'chip':{location.hash='#/ara?q='+encodeURIComponent(el.dataset.q);break}
+  case 'rail':{const r=$('#rail');r.scrollBy({left:el.dataset.d*340,behavior:'smooth'});break}
+  case 'fav':{const on=!ST.fav.has(id);on?ST.fav.add(id):ST.fav.delete(id);saveFav();$$(`[data-act=fav][data-id="${CSS.escape(id)}"]`).forEach(b=>{b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on))});updateBadges();toast(on?'Favorilere eklendi':'Favorilerden çıkarıldı');if(location.hash.startsWith('#/favoriler'))route();break}
+  case 'cmp':{const i=ST.cmp.indexOf(id);if(i>=0)ST.cmp.splice(i,1);else if(ST.cmp.length>=3){toast('En fazla 3 kurum karşılaştırabilirsin.');break}else ST.cmp.push(id);saveCmp();$$(`[data-act=cmp][data-id="${id}"]`).forEach(b=>{b.setAttribute('aria-pressed',String(ST.cmp.includes(id)));const s=b.querySelector('span');if(s)s.textContent=ST.cmp.includes(id)?'Seçildi':'Karşılaştır'});updateTray();if(location.hash.startsWith('#/karsilastir'))route();break}
+  case 'cmpclear':ST.cmp=[];saveCmp();updateTray();$$('[data-act=cmp]').forEach(b=>{b.setAttribute('aria-pressed','false');const s=b.querySelector('span');if(s)s.textContent='Karşılaştır'});if(location.hash.startsWith('#/karsilastir'))route();break;
+  case 'share':shareIt(el.dataset.t,el.dataset.u);break;
+  case 'print':window.print();break;
+  case 'feedback':feedbackModal(el.dataset.ctx||'');break;
+  case 'view':F.view=el.dataset.v;$$('[data-act=view]').forEach(b=>b.setAttribute('aria-pressed',String(b===el)));window._drawK&&window._drawK();break;
+  case 'rehber':location.hash='#/basvuru-rehberi?g='+id;break;
+  case 'chk':{const g=el.dataset.g,i=+el.dataset.i;ST.chk[g]=ST.chk[g]||[];ST.chk[g][i]=el.checked;saveChk();const n=GR[g].docs.filter((_,j)=>ST.chk[g][j]).length,t=GR[g].docs.length;$('#gprog').textContent=n+'/'+t+' tamamlandı';$('#gbar i').style.width=n/t*100+'%';$('#gbar').setAttribute('aria-valuenow',n);if(n===t)toast('Hazırlık listesini tamamladın. Şimdi resmî sayfadan başvurabilirsin.');break}
+  case 'aedit':{const a=ST.apps.find(x=>x.id===id);$('#aid').value=a.id;$('#ak').value=a.kurum;$('#an').value=a.ad;$('#at').value=a.tarih;$('#ad').value=a.durum;$('#ano').value=a.not;$('#ftitle').textContent='Başvuruyu düzenle';$('#fbtn').textContent='Güncelle';$('#fcancel').hidden=false;$('#ak').focus();$('#af').scrollIntoView({behavior:'smooth',block:'center'});break}
+  case 'adel':confirmModal('Bu başvuruyu silmek istiyor musun? Bu işlem geri alınamaz.',()=>{ST.apps=ST.apps.filter(x=>x.id!==id);saveApps();drawApps();toast('Başvuru silindi')});break;
+  case 'exp':{const b=new Blob([JSON.stringify(ST.apps,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='basvurularim.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000);toast('Dışa aktarıldı');break}
+  case 'evt':{const ev=TAKVIM.find(x=>x.id===id);if(ev)evModal(ev);else if(id.startsWith('a_')){const a=ST.apps.find(x=>'a_'+x.id===id);if(a)openModal(`<h2>${esc(a.ad)}</h2><div class="kv"><div><small>Kurum</small>${esc(a.kurum)}</div><div><small>Son tarih</small>${fmtD(pd(a.tarih))}</div><div><small>Durum</small>${DUR[a.durum]}</div><div><small>Notun</small>${esc(a.not||'—')}</div></div><div class="act" style="margin-top:1rem"><button class="btn o" data-act="close">Kapat</button></div>`)}break}
+  case 'flip':el.setAttribute('aria-pressed',String(el.getAttribute('aria-pressed')!=='true'));break;
+  case 'gcat':GF.cat=el.dataset.v;$$('[data-act=gcat]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===GF.cat)));window._drawG&&window._drawG();break;
+  case 'check':checkLinks();break;
+  case 'set':{const k=el.dataset.k;if(k==='theme')ST.set.theme=ST.set.theme==='dark'?'light':'dark';else ST.set[k]=!ST.set[k];saveSet();applySettings();a11yHTML();break}
+  case 'fs':{const d=+el.dataset.d;ST.set.fs=d===0?100:Math.min(150,Math.max(80,ST.set.fs+d));saveSet();applySettings();a11yHTML();break}
+  case 'setreset':ST.set={theme:'light',hc:false,ul:false,dys:false,nomo:false,fs:100};saveSet();applySettings();a11yHTML();toast('Ayarlar sıfırlandı');break;
+  case 'wipe':confirmModal('Bu tarayıcıda saklanan favoriler, başvurular, ayarlar ve bildirimlerin silinsin mi?',()=>{try{Object.keys(localStorage).filter(k=>k.startsWith('bcyv_')).forEach(k=>localStorage.removeItem(k))}catch(e){}ST.fav=new Set();ST.apps=[];ST.chk={};ST.cmp=[];ST.fb=[];ST.set={theme:'light',hc:false,ul:false,dys:false,nomo:false,fs:100};applySettings();updateBadges();updateTray();toast('Tüm yerel veriler silindi')});break;
+ }
+});
+document.addEventListener('change',e=>{const el=e.target.closest('[data-act]');if(!el)return;if(el.dataset.act==='wcity'){wizAct('wcity',el)}
+ if(el.dataset.act==='astat'){const a=ST.apps.find(x=>x.id===el.dataset.id);a.durum=+el.value;saveApps();drawApps();toast('Durum güncellendi: '+DUR[a.durum])}});
+document.addEventListener('keydown',e=>{
+ if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openSearch()}
+ else if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();openSearch()}
+ else if(e.key==='Escape'){if($('#ov').classList.contains('show'))closeModal();else if($('#a11y').classList.contains('show'))toggleA11y(false);$('#menu').classList.remove('open')}
+ if(e.key==='Tab'&&$('#ov').classList.contains('show')){const f=$$('#dlg a,#dlg button,#dlg input,#dlg select,#dlg textarea').filter(x=>!x.disabled&&x.offsetParent!==null);if(f.length){const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}}
+});
+$('#totop').addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+addEventListener('scroll',()=>{const h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);$('#prog').style.width=(p*100)+'%';$('#totop').classList.toggle('show',h.scrollTop>600)},{passive:true});
+addEventListener('offline',()=>toast('Çevrimdışısın: harici resmî bağlantılar açılmayabilir.'));
+addEventListener('online',()=>toast('Tekrar çevrimiçisin.'));
+
+/* Yönlendirici */
+const ROUTES={
+ home:()=>pHome(),ara:q=>pSearch(q),'destek-bul':()=>pDestek(),'kurum-rehberi':q=>pKurumlar(q),kurum:(q,s)=>pKurum(s[1]),'basvuru-rehberi':q=>pRehber(q),basvurularim:q=>pApps(q),
+ 'haklarimi-bil':q=>pHaklar(q),takvim:()=>pTakvim(),yakinimda:q=>pNear(q),'gonullu-ol':()=>pGonullu(),karsilastir:()=>pCompare(),favoriler:()=>pFav(),sss:()=>pSSS(),
+ hakkimizda:()=>pAbout(),kaynaklar:()=>pSources(),gizlilik:()=>pPrivacy(),erisilebilirlik:()=>pAccess(),iletisim:()=>pContact(),acil:()=>pEmergency(),notfound:()=>pNotFound()
+};
+function route(){
+ const raw=(location.hash.slice(1)||'/'),[path,qs]=raw.split('?'),q=new URLSearchParams(qs||''),seg=path.split('/').filter(Boolean),name=seg[0]||'home';
+ if(name==='destek-bul'&&W.step>=5&&!location.hash.includes('keep')){/* sonuç ekranı korunur */}
+ let out;try{out=(ROUTES[name]||ROUTES.notfound)(q,seg)}catch(err){console.error(err);out=pNotFound()}
+ const app=$('#app');app.innerHTML=out.html;app.classList.remove('page-in');void app.offsetWidth;app.classList.add('page-in');
+ document.title=out.title.includes('Bir Çıkış')?out.title:out.title+' — Bir Çıkış Yolu Var';
+ window.scrollTo(0,0);setActive(name==='kurum'?'kurum-rehberi':name);$('#menu').classList.remove('open');$('[data-act=burger]').setAttribute('aria-expanded','false');
+ out.after&&out.after();revealAll();counters();animateBars();updateTray();updateBadges();
+ const h=app.querySelector('h1');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}
+}
+addEventListener('hashchange',route);
+
+/* Başlat */
+(function init(){
+ applySettings();buildIndex();buildNav();$('#lastcheck').textContent=SON_KONTROL;
+ ST.cmp=ST.cmp.filter(id=>KUR[id]);ST.fav=new Set([...ST.fav].filter(x=>typeof x==='string'));
+ route();
+})();
+</script>
+</body>
+</html>
